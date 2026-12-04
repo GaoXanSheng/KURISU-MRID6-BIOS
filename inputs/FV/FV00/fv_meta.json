@@ -1,0 +1,11439 @@
+{
+ "fv_off": 4096,
+ "fv_len": 23896064,
+ "hdrlen": 72,
+ "n_ffs": 341,
+ "fv_guid": "00000000-0000-0000-0000-000000000000",
+ "fv_attr": 851711,
+ "entries": [
+  {
+   "idx": 0,
+   "off": 72,
+   "size": 140,
+   "guid": "fc510ee7-ffdc-11d4-bd41-0080c73c8881",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 116,
+     "hdr": 4
+    }
+   ],
+   "file": "000_T02_fc510ee7_fc510ee7-ffdc-11d4-bd41-0080c73c8881.raw"
+  },
+  {
+   "idx": 1,
+   "off": 216,
+   "size": 1562,
+   "guid": "b8192ead-cb81-4712-ac86-ca44d1b19265",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DisableUsbSmiMode",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "001_T07_DisableUsbSmiMode_b8192ead-cb81-4712-ac86-ca44d1b19265.pe32x"
+  },
+  {
+   "idx": 2,
+   "off": 1784,
+   "size": 83166,
+   "guid": "d6a2cb7f-6a18-4e2f-b43b-9920a733700a",
+   "type": 5,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DxeCore",
+   "secs": [
+    {
+     "type": 16,
+     "size": 83108,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "002_T05_DxeCore_d6a2cb7f-6a18-4e2f-b43b-9920a733700a.pe32x"
+  },
+  {
+   "idx": 3,
+   "off": 84952,
+   "size": 1898,
+   "guid": "c8339973-a563-4561-b858-d8476f9defc4",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Metronome",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1796,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "003_T07_Metronome_c8339973-a563-4561-b858-d8476f9defc4.pe32x"
+  },
+  {
+   "idx": 4,
+   "off": 86856,
+   "size": 24686,
+   "guid": "b601f8c4-43b7-4784-95b1-f4226cb40cee",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "RuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "004_T07_RuntimeDxe_b601f8c4-43b7-4784-95b1-f4226cb40cee.pe32x"
+  },
+  {
+   "idx": 5,
+   "off": 111544,
+   "size": 1830,
+   "guid": "f099d67f-71ae-4c36-b2a3-dceb0eb2b7d8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "WatchdogTimer",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1700,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "005_T07_WatchdogTimer_f099d67f-71ae-4c36-b2a3-dceb0eb2b7d8.pe32x"
+  },
+  {
+   "idx": 6,
+   "off": 113376,
+   "size": 6714,
+   "guid": "00160f8d-2b35-4df2-bbe0-b272a8d631f0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FirmwarePerformanceDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 6564,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 50,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "006_T07_FirmwarePerformanceDxe_00160f8d-2b35-4df2-bbe0-b272a8d631f0.pe32x"
+  },
+  {
+   "idx": 7,
+   "off": 120096,
+   "size": 42498,
+   "guid": "9b680fce-ad6b-4f3a-b60b-f59899003443",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DevicePathDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 42404,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "007_T07_DevicePathDxe_9b680fce-ad6b-4f3a-b60b-f59899003443.pe32x"
+  },
+  {
+   "idx": 8,
+   "off": 162600,
+   "size": 14230,
+   "guid": "13ac6dd0-73d0-11d4-b06b-00aa00bd6de7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EbcDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14148,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "008_T07_EbcDxe_13ac6dd0-73d0-11d4-b06b-00aa00bd6de7.pe32x"
+  },
+  {
+   "idx": 9,
+   "off": 176832,
+   "size": 32910,
+   "guid": "2fa2a6da-11d5-4dc3-999a-749648b03c56",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PiSmmIpl",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "009_T07_PiSmmIpl_2fa2a6da-11d5-4dc3-999a-749648b03c56.pe32x"
+  },
+  {
+   "idx": 10,
+   "off": 209744,
+   "size": 53314,
+   "guid": "e94f54cd-81eb-47ed-aec3-856f5dc157a9",
+   "type": 13,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PiSmmCore",
+   "secs": [
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "010_T0D_PiSmmCore_e94f54cd-81eb-47ed-aec3-856f5dc157a9.pe32x"
+  },
+  {
+   "idx": 11,
+   "off": 263064,
+   "size": 20646,
+   "guid": "79cd78d8-6edc-4978-bd02-3299c387ab17",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "StatusCodeHandlerSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "011_T0A_StatusCodeHandlerSmm_79cd78d8-6edc-4978-bd02-3299c387ab17.pe32x"
+  },
+  {
+   "idx": 12,
+   "off": 283712,
+   "size": 28842,
+   "guid": "044310ab-77fd-402a-af1a-87d4120e7329",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FirmwarePerformanceSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 50,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "012_T0A_FirmwarePerformanceSmm_044310ab-77fd-402a-af1a-87d4120e7329.pe32x"
+  },
+  {
+   "idx": 13,
+   "off": 312560,
+   "size": 32922,
+   "guid": "2d59f041-53a4-40d0-a6cd-844dc0dfef17",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmS3SaveState",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "013_T0A_SmmS3SaveState_2d59f041-53a4-40d0-a6cd-844dc0dfef17.pe32x"
+  },
+  {
+   "idx": 14,
+   "off": 345488,
+   "size": 28802,
+   "guid": "33fb3535-f15e-4c17-b303-5eb94595ecb6",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmLockBox",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "014_T0A_SmmLockBox_33fb3535-f15e-4c17-b303-5eb94595ecb6.pe32x"
+  },
+  {
+   "idx": 15,
+   "off": 374296,
+   "size": 11406,
+   "guid": "51ccf399-4fdf-4e55-a45b-e123f84d456a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ConPlatformDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 11332,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "015_T07_ConPlatformDxe_51ccf399-4fdf-4e55-a45b-e123f84d456a.pe32x"
+  },
+  {
+   "idx": 16,
+   "off": 385704,
+   "size": 7642,
+   "guid": "79e4a61c-ed73-4312-94fe-e3e7563362a9",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PrintDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7556,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "016_T07_PrintDxe_79e4a61c-ed73-4312-94fe-e3e7563362a9.pe32x"
+  },
+  {
+   "idx": 17,
+   "off": 393352,
+   "size": 8002,
+   "guid": "6b38f7b4-ad98-40e9-9093-aca2b5a253c4",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DiskIoDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 7940,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "017_T07_DiskIoDxe_6b38f7b4-ad98-40e9-9093-aca2b5a253c4.pe32x"
+  },
+  {
+   "idx": 18,
+   "off": 401360,
+   "size": 1578,
+   "guid": "8faad0a7-02b4-432f-8f5c-b880965d8b41",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmCommunicationBufferDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 56,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "018_T07_SmmCommunicationBufferDxe_8faad0a7-02b4-432f-8f5c-b880965d8b41.pe32x"
+  },
+  {
+   "idx": 19,
+   "off": 402944,
+   "size": 10714,
+   "guid": "e622443c-284e-4b47-a984-fd66b482dac0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootManagerPolicyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 10532,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "019_T07_BootManagerPolicyDxe_e622443c-284e-4b47-a984-fd66b482dac0.pe32x"
+  },
+  {
+   "idx": 20,
+   "off": 413664,
+   "size": 1906,
+   "guid": "c10194e7-deb2-4af4-9eee-bffde4d7d4c7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TimestampDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1796,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "020_T07_TimestampDxe_c10194e7-deb2-4af4-9eee-bffde4d7d4c7.pe32x"
+  },
+  {
+   "idx": 21,
+   "off": 415576,
+   "size": 87290,
+   "guid": "1a1e4886-9517-440e-9fde-3be44cee2136",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CpuDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 87172,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "021_T07_CpuDxe_1a1e4886-9517-440e-9fde-3be44cee2136.pe32x"
+  },
+  {
+   "idx": 22,
+   "off": 502872,
+   "size": 2394,
+   "guid": "a19b1fe7-c1bc-49f8-875f-54a5d542443f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CpuIo2Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2308,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "022_T07_CpuIo2Dxe_a19b1fe7-c1bc-49f8-875f-54a5d542443f.pe32x"
+  },
+  {
+   "idx": 23,
+   "off": 505272,
+   "size": 24702,
+   "guid": "a47ee2d8-f60e-42fd-8e58-7bd65ee4c29b",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CpuIo2Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "023_T0A_CpuIo2Smm_a47ee2d8-f60e-42fd-8e58-7bd65ee4c29b.pe32x"
+  },
+  {
+   "idx": 24,
+   "off": 529976,
+   "size": 86190,
+   "guid": "a3ff0ef5-0c28-42f5-b544-8c7de1e80014",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PiSmmCpuDxeSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 86020,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "024_T0A_PiSmmCpuDxeSmm_a3ff0ef5-0c28-42f5-b544-8c7de1e80014.pe32x"
+  },
+  {
+   "idx": 25,
+   "off": 616168,
+   "size": 2962,
+   "guid": "4d2e57ee-0e3f-44dd-93c4-d3b57e96945d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CpuS3DataDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2852,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "025_T07_CpuS3DataDxe_4d2e57ee-0e3f-44dd-93c4-d3b57e96945d.pe32x"
+  },
+  {
+   "idx": 26,
+   "off": 619136,
+   "size": 24742,
+   "guid": "e21f35a8-42ff-4050-82d6-93f7cdfa7073",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PiSmmCommunicationSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "026_T0A_PiSmmCommunicationSmm_e21f35a8-42ff-4050-82d6-93f7cdfa7073.pe32x"
+  },
+  {
+   "idx": 27,
+   "off": 643880,
+   "size": 5158,
+   "guid": "b981a835-6ee8-4f4c-ae0b-210aa0bfbf01",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "RngDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "027_T07_RngDxe_b981a835-6ee8-4f4c-ae0b-210aa0bfbf01.pe32x"
+  },
+  {
+   "idx": 28,
+   "off": 649040,
+   "size": 28118,
+   "guid": "961578fe-b6b7-44c3-af35-6bc705cd2b1f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Fat",
+   "secs": [
+    {
+     "type": 16,
+     "size": 28068,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 12,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "028_T07_Fat_961578fe-b6b7-44c3-af35-6bc705cd2b1f.pe32x"
+  },
+  {
+   "idx": 29,
+   "off": 677160,
+   "size": 28846,
+   "guid": "cb4ce667-ed8d-4a66-b437-ea6a970f2e48",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmResetSystem",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "029_T0A_SmmResetSystem_cb4ce667-ed8d-4a66-b437-ea6a970f2e48.pe32x"
+  },
+  {
+   "idx": 30,
+   "off": 706008,
+   "size": 20642,
+   "guid": "ad92822b-30c8-49b1-8af3-63ccdf19b07f",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DxeSmmIoLibSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "030_T0C_DxeSmmIoLibSmm_ad92822b-30c8-49b1-8af3-63ccdf19b07f.pe32x"
+  },
+  {
+   "idx": 31,
+   "off": 726656,
+   "size": 28826,
+   "guid": "d93ce3d8-a7eb-4730-8c8e-cc466a9ecc3c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ReportStatusCodeRouterRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 70,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "031_T07_ReportStatusCodeRouterRuntimeDxe_d93ce3d8-a7eb-4730-8c8e-cc466a9ecc3c.pe32x"
+  },
+  {
+   "idx": 32,
+   "off": 755488,
+   "size": 6070,
+   "guid": "7c380900-1b96-4615-978e-89e02e2c89d0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DebugDriverDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5956,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "032_T07_DebugDriverDxe_7c380900-1b96-4615-978e-89e02e2c89d0.pe32x"
+  },
+  {
+   "idx": 33,
+   "off": 761560,
+   "size": 104372,
+   "guid": "80cf7257-87ab-47f9-a3fe-d50b76d89541",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PcdSmmDxe",
+   "secs": [
+    {
+     "type": 25,
+     "size": 63060,
+     "hdr": 4
+    },
+    {
+     "type": 28,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 6,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 252,
+     "hdr": 4
+    }
+   ],
+   "file": "033_T0C_PcdSmmDxe_80cf7257-87ab-47f9-a3fe-d50b76d89541.pe32x"
+  },
+  {
+   "idx": 34,
+   "off": 865936,
+   "size": 22950,
+   "guid": "76504df8-9d28-4099-8ec8-5a67cbe886b0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EsataBootControlDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 22756,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "034_T07_EsataBootControlDxe_76504df8-9d28-4099-8ec8-5a67cbe886b0.pe32x"
+  },
+  {
+   "idx": 35,
+   "off": 888888,
+   "size": 28830,
+   "guid": "a6885402-d022-4b0e-a509-4711b90f2a39",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ReportStatusCodeRouterSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 56,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "035_T0A_ReportStatusCodeRouterSmm_a6885402-d022-4b0e-a509-4711b90f2a39.pe32x"
+  },
+  {
+   "idx": 36,
+   "off": 917720,
+   "size": 28806,
+   "guid": "378d7b65-8da9-4773-b6e4-a47826a833e1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PcRtc",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 16,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "036_T07_PcRtc_378d7b65-8da9-4773-b6e4-a47826a833e1.pe32x"
+  },
+  {
+   "idx": 37,
+   "off": 946528,
+   "size": 217230,
+   "guid": "4ac99a7c-1dcf-4a51-8f06-5eedfe8a8864",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CryptoServiceRuntimeDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 217092,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "037_T0C_CryptoServiceRuntimeDxe_4ac99a7c-1dcf-4a51-8f06-5eedfe8a8864.pe32x"
+  },
+  {
+   "idx": 38,
+   "off": 1163760,
+   "size": 20078,
+   "guid": "ad416ce3-a483-45b1-94c2-4b4e4d575562",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TcgMor",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 19908,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "038_T07_TcgMor_ad416ce3-a483-45b1-94c2-4b4e4d575562.pe32x"
+  },
+  {
+   "idx": 39,
+   "off": 1183840,
+   "size": 12282,
+   "guid": "8376bdca-5e03-4735-951a-4a74141e5886",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TrEEConfigDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12100,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "039_T07_TrEEConfigDxe_8376bdca-5e03-4735-951a-4a74141e5886.pe32x"
+  },
+  {
+   "idx": 40,
+   "off": 1196128,
+   "size": 20822,
+   "guid": "3d64f384-ca32-42c6-a629-42a494b2cb4a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TpmCapsuleDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "040_T07_TpmCapsuleDxe_3d64f384-ca32-42c6-a629-42a494b2cb4a.pe32x"
+  },
+  {
+   "idx": 41,
+   "off": 1216952,
+   "size": 19494,
+   "guid": "a5683620-7998-4bb2-a377-1c1e31e1e215",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TcgDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 19396,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "041_T07_TcgDxe_a5683620-7998-4bb2-a377-1c1e31e1e215.pe32x"
+  },
+  {
+   "idx": 42,
+   "off": 1236448,
+   "size": 33306,
+   "guid": "96107c8e-9490-4767-9d0d-5590f1f6e1fc",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PhysicalPresenceDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 166,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 33028,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "042_T07_PhysicalPresenceDxe_96107c8e-9490-4767-9d0d-5590f1f6e1fc.pe32x"
+  },
+  {
+   "idx": 43,
+   "off": 1269760,
+   "size": 25702,
+   "guid": "42293093-76b9-4482-8c02-3befdea9b35d",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TcgSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 930,
+     "hdr": 4
+    }
+   ],
+   "file": "043_T0A_TcgSmm_42293093-76b9-4482-8c02-3befdea9b35d.pe32x"
+  },
+  {
+   "idx": 44,
+   "off": 1295464,
+   "size": 24702,
+   "guid": "2892389c-fbe9-43d7-b9fc-6c5d90d18456",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TisDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "044_T0C_TisDxe_2892389c-fbe9-43d7-b9fc-6c5d90d18456.pe32x"
+  },
+  {
+   "idx": 45,
+   "off": 1320168,
+   "size": 40354,
+   "guid": "fdff263d-5f68-4591-87ba-b768f445a9af",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Tcg2Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40164,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "045_T07_Tcg2Dxe_fdff263d-5f68-4591-87ba-b768f445a9af.pe32x"
+  },
+  {
+   "idx": 46,
+   "off": 1360528,
+   "size": 44498,
+   "guid": "edb396e3-2ddc-4396-bca5-1202d3005aea",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Tcg2PhysicalPresenceDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 44260,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "046_T07_Tcg2PhysicalPresenceDxe_edb396e3-2ddc-4396-bca5-1202d3005aea.pe32x"
+  },
+  {
+   "idx": 47,
+   "off": 1405032,
+   "size": 34863,
+   "guid": "44a20657-10b8-4049-a148-acd8812af257",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Tcg2Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1919,
+     "hdr": 4
+    }
+   ],
+   "file": "047_T0A_Tcg2Smm_44a20657-10b8-4049-a148-acd8812af257.pe32x"
+  },
+  {
+   "idx": 48,
+   "off": 1439896,
+   "size": 20726,
+   "guid": "2707e46d-dbd7-41c2-9c04-c9fdb8bad86c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "JpegDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20612,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "048_T07_JpegDecoderDxe_2707e46d-dbd7-41c2-9c04-c9fdb8bad86c.pe32x"
+  },
+  {
+   "idx": 49,
+   "off": 1460624,
+   "size": 9202,
+   "guid": "adcca887-5330-414a-81a1-5b578146a397",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TgaDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9092,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "049_T07_TgaDecoderDxe_adcca887-5330-414a-81a1-5b578146a397.pe32x"
+  },
+  {
+   "idx": 50,
+   "off": 1469832,
+   "size": 8274,
+   "guid": "a8f634a5-28f1-4456-a9d5-7e24b99bdb65",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PcxDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8164,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "050_T07_PcxDecoderDxe_a8f634a5-28f1-4456-a9d5-7e24b99bdb65.pe32x"
+  },
+  {
+   "idx": 51,
+   "off": 1478112,
+   "size": 14418,
+   "guid": "1353de63-b74a-4bef-80fd-2c5cfa83040b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "GifDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14308,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "051_T07_GifDecoderDxe_1353de63-b74a-4bef-80fd-2c5cfa83040b.pe32x"
+  },
+  {
+   "idx": 52,
+   "off": 1492536,
+   "size": 10066,
+   "guid": "a9f634a5-29f1-4456-a9d5-6e24b88bdb65",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BmpDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9956,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "052_T07_BmpDecoderDxe_a9f634a5-29f1-4456-a9d5-6e24b88bdb65.pe32x"
+  },
+  {
+   "idx": 53,
+   "off": 1502608,
+   "size": 26130,
+   "guid": "c1d5258b-f61a-4c02-9293-a005beb3eaa1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PngDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 26020,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "053_T07_PngDecoderDxe_c1d5258b-f61a-4c02-9293-a005beb3eaa1.pe32x"
+  },
+  {
+   "idx": 54,
+   "off": 1528744,
+   "size": 236394,
+   "guid": "fc5c7020-1a48-4198-9be2-ead5abc8cf2f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BdsDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 184,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 236100,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "054_T07_BdsDxe_fc5c7020-1a48-4198-9be2-ead5abc8cf2f.pe32x"
+  },
+  {
+   "idx": 55,
+   "off": 1765144,
+   "size": 15078,
+   "guid": "2d6bb83d-84a2-404a-b4ca-3e7ac0efb3d2",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootOptionPolicyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14884,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "055_T07_BootOptionPolicyDxe_2d6bb83d-84a2-404a-b4ca-3e7ac0efb3d2.pe32x"
+  },
+  {
+   "idx": 56,
+   "off": 1780224,
+   "size": 37082,
+   "guid": "4c862fc6-0e54-4e36-8c8f-ff6f3167951f",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FaultTolerantWriteLiteDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 56,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "056_T0C_FaultTolerantWriteLiteDxe_4c862fc6-0e54-4e36-8c8f-ff6f3167951f.pe32x"
+  },
+  {
+   "idx": 57,
+   "off": 1817312,
+   "size": 98562,
+   "guid": "cbd2e4d5-7068-4ff5-b462-9822b4ad8d60",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "VariableRuntimeDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 98308,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "057_T0C_VariableRuntimeDxe_cbd2e4d5-7068-4ff5-b462-9822b4ad8d60.pe32x"
+  },
+  {
+   "idx": 58,
+   "off": 1915880,
+   "size": 16206,
+   "guid": "0872e0a5-6d38-4567-964c-7a3b48053a4f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FdmInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 16100,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "058_T07_FdmInitDxe_0872e0a5-6d38-4567-964c-7a3b48053a4f.pe32x"
+  },
+  {
+   "idx": 59,
+   "off": 1932088,
+   "size": 12486,
+   "guid": "760f874e-b8cb-405e-aa32-a46ae2f3d680",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "VariableDefaultUpdate",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12324,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "059_T07_VariableDefaultUpdate_760f874e-b8cb-405e-aa32-a46ae2f3d680.pe32x"
+  },
+  {
+   "idx": 60,
+   "off": 1944576,
+   "size": 51274,
+   "guid": "f80697e9-7fd6-4665-8646-88e33ef71dfc",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecurityStubDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 51140,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "060_T07_SecurityStubDxe_f80697e9-7fd6-4665-8646-88e33ef71dfc.pe32x"
+  },
+  {
+   "idx": 61,
+   "off": 1995856,
+   "size": 24726,
+   "guid": "22fbd744-ca98-4f6d-9882-954201312da0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2OVarCheckRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "061_T07_H2OVarCheckRuntimeDxe_22fbd744-ca98-4f6d-9882-954201312da0.pe32x"
+  },
+  {
+   "idx": 62,
+   "off": 2020584,
+   "size": 24754,
+   "guid": "ad608272-d07f-4964-801e-7bd3b7888652",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MonotonicCounterRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "062_T07_MonotonicCounterRuntimeDxe_ad608272-d07f-4964-801e-7bd3b7888652.pe32x"
+  },
+  {
+   "idx": 63,
+   "off": 2045344,
+   "size": 27126,
+   "guid": "9622e42c-8e38-4a08-9e8f-54f784652f6b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AcpiSupportDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27012,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "063_T07_AcpiSupportDxe_9622e42c-8e38-4a08-9e8f-54f784652f6b.pe32x"
+  },
+  {
+   "idx": 64,
+   "off": 2072472,
+   "size": 19934,
+   "guid": "cb933912-df8f-4305-b1f9-7b44fa11395c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AcpiPlatform",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 19716,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "064_T07_AcpiPlatform_cb933912-df8f-4305-b1f9-7b44fa11395c.pe32x"
+  },
+  {
+   "idx": 65,
+   "off": 2092408,
+   "size": 65926,
+   "guid": "fa20568b-548b-4b2b-81ef-1ba08d4a3cec",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootScriptExecutorDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 65764,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "065_T07_BootScriptExecutorDxe_fa20568b-548b-4b2b-81ef-1ba08d4a3cec.pe32x"
+  },
+  {
+   "idx": 66,
+   "off": 2158336,
+   "size": 13130,
+   "guid": "bdce85bb-fbaa-4f4e-9264-501a2c249581",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "S3SaveStateDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12996,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "066_T07_S3SaveStateDxe_bdce85bb-fbaa-4f4e-9264-501a2c249581.pe32x"
+  },
+  {
+   "idx": 67,
+   "off": 2171472,
+   "size": 9626,
+   "guid": "2bded685-f733-455f-a840-43a22b791fb3",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AcpiS3SaveDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "067_T07_AcpiS3SaveDxe_2bded685-f733-455f-a840-43a22b791fb3.pe32x"
+  },
+  {
+   "idx": 68,
+   "off": 2181104,
+   "size": 18346,
+   "guid": "b8e62775-bb0a-43f0-a843-5be8b14f8ccd",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootGraphicsResourceTableDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 18244,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 62,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "068_T07_BootGraphicsResourceTableDxe_b8e62775-bb0a-43f0-a843-5be8b14f8ccd.pe32x"
+  },
+  {
+   "idx": 69,
+   "off": 2199456,
+   "size": 7646,
+   "guid": "ed92eae0-c31c-4824-8802-35595efa8287",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "WpbtDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 7588,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "069_T07_WpbtDxe_ed92eae0-c31c-4824-8802-35595efa8287.pe32x"
+  },
+  {
+   "idx": 70,
+   "off": 2207104,
+   "size": 11222,
+   "guid": "6903a447-cb4f-45f6-89a2-7e7e2f9ee14c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "InstallMsdm",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 11044,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "070_T07_InstallMsdm_6903a447-cb4f-45f6-89a2-7e7e2f9ee14c.pe32x"
+  },
+  {
+   "idx": 71,
+   "off": 2218328,
+   "size": 6730,
+   "guid": "f56e697b-3ef8-471d-3ef8-6b6636a6f2f8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "InstallWsmtDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 6596,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "071_T07_InstallWsmtDxe_f56e697b-3ef8-471d-3ef8-6b6636a6f2f8.pe32x"
+  },
+  {
+   "idx": 72,
+   "off": 2225064,
+   "size": 7014,
+   "guid": "b147cd7e-17d3-4d66-ab39-472b1da659c1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UefiTableDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 6884,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "072_T07_UefiTableDxe_b147cd7e-17d3-4d66-ab39-472b1da659c1.pe32x"
+  },
+  {
+   "idx": 73,
+   "off": 2232080,
+   "size": 21294,
+   "guid": "3dc82376-637b-40a6-a8fc-a565417f2c38",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Ps2KeyboardDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 21220,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "073_T07_Ps2KeyboardDxe_3dc82376-637b-40a6-a8fc-a565417f2c38.pe32x"
+  },
+  {
+   "idx": 74,
+   "off": 2253376,
+   "size": 14534,
+   "guid": "202a2b0e-9a31-4812-b291-8747df152439",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Ps2MouseDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 14468,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "074_T07_Ps2MouseDxe_202a2b0e-9a31-4812-b291-8747df152439.pe32x"
+  },
+  {
+   "idx": 75,
+   "off": 2267912,
+   "size": 65186,
+   "guid": "93b80004-9fb3-11d4-9a3a-0090273fc14d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PciBusDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 65124,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "075_T07_PciBusDxe_93b80004-9fb3-11d4-9a3a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 76,
+   "off": 2333104,
+   "size": 17546,
+   "guid": "93b80003-9fb3-11d4-9a3a-0090273fc14d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "IsaSerialDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 17476,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "076_T07_IsaSerialDxe_93b80003-9fb3-11d4-9a3a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 77,
+   "off": 2350656,
+   "size": 86268,
+   "guid": "3acc966d-8e33-45c6-b4fe-62724bcd15a9",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AhciBusDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 86020,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 96,
+     "hdr": 4
+    }
+   ],
+   "file": "077_T0C_AhciBusDxe_3acc966d-8e33-45c6-b4fe-62724bcd15a9.pe32x"
+  },
+  {
+   "idx": 78,
+   "off": 2436928,
+   "size": 73886,
+   "guid": "5be3bdf4-53cf-46a3-a6a9-73c34a6e5ee3",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "NvmExpressDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 73732,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "078_T0C_NvmExpressDxe_5be3bdf4-53cf-46a3-a6a9-73c34a6e5ee3.pe32x"
+  },
+  {
+   "idx": 79,
+   "off": 2510816,
+   "size": 53390,
+   "guid": "bdfe430e-8f2a-4db0-9991-6f856594777e",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EhciDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "079_T0C_EhciDxe_bdfe430e-8f2a-4db0-9991-6f856594777e.pe32x"
+  },
+  {
+   "idx": 80,
+   "off": 2564208,
+   "size": 61582,
+   "guid": "356c2b12-3124-4451-bf66-b502d88a0074",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "XhciDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 61444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "080_T0C_XhciDxe_356c2b12-3124-4451-bf66-b502d88a0074.pe32x"
+  },
+  {
+   "idx": 81,
+   "off": 2625792,
+   "size": 57586,
+   "guid": "31fd7eaf-80a7-435e-8e0a-3f185f8667dd",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbCoreDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 57348,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "081_T0C_UsbCoreDxe_31fd7eaf-80a7-435e-8e0a-3f185f8667dd.pe32x"
+  },
+  {
+   "idx": 82,
+   "off": 2683384,
+   "size": 53394,
+   "guid": "240612b7-a063-11d4-9a3a-0090273fc14d",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbBusDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "082_T0C_UsbBusDxe_240612b7-a063-11d4-9a3a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 83,
+   "off": 2736784,
+   "size": 24722,
+   "guid": "b40612b9-a063-11d4-9a3a-0090273fc14d",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbBotDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "083_T0C_UsbBotDxe_b40612b9-a063-11d4-9a3a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 84,
+   "off": 2761512,
+   "size": 24722,
+   "guid": "a3527d16-e6cc-42f5-badb-bf3de177742b",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbCbiDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "084_T0C_UsbCbiDxe_a3527d16-e6cc-42f5-badb-bf3de177742b.pe32x"
+  },
+  {
+   "idx": 85,
+   "off": 2786240,
+   "size": 17426,
+   "guid": "9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbMassStorageDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 17348,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "085_T07_UsbMassStorageDxe_9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e.pe32x"
+  },
+  {
+   "idx": 86,
+   "off": 2803672,
+   "size": 53466,
+   "guid": "2d2e62cf-9ecf-43b7-8219-94e7fc713dfe",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbKbDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "086_T0C_UsbKbDxe_2d2e62cf-9ecf-43b7-8219-94e7fc713dfe.pe32x"
+  },
+  {
+   "idx": 87,
+   "off": 2857144,
+   "size": 41110,
+   "guid": "2d2e62aa-9ecf-43b7-8219-94e7fc713dfe",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbMouseDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "087_T0C_UsbMouseDxe_2d2e62aa-9ecf-43b7-8219-94e7fc713dfe.pe32x"
+  },
+  {
+   "idx": 88,
+   "off": 2898256,
+   "size": 18274,
+   "guid": "47f48c99-cb23-4cf8-9d7d-ce7c86ef22a3",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UsbTouchPanelDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 238,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17956,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "088_T07_UsbTouchPanelDxe_47f48c99-cb23-4cf8-9d7d-ce7c86ef22a3.pe32x"
+  },
+  {
+   "idx": 89,
+   "off": 2916536,
+   "size": 45246,
+   "guid": "bdfe5faa-2a35-44bb-b17a-8084d4e2b9e9",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FvbServicesRuntimeDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 45060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "089_T0C_FvbServicesRuntimeDxe_bdfe5faa-2a35-44bb-b17a-8084d4e2b9e9.pe32x"
+  },
+  {
+   "idx": 90,
+   "off": 2961784,
+   "size": 37030,
+   "guid": "74d936fa-d8bd-4633-b64d-6424bdd23d24",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FwBlockServiceSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "090_T0C_FwBlockServiceSmm_74d936fa-d8bd-4633-b64d-6424bdd23d24.pe32x"
+  },
+  {
+   "idx": 91,
+   "off": 2998816,
+   "size": 41118,
+   "guid": "b0c2372b-9393-4cbc-9caf-53913c9dce29",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FlashDeviceFvbRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 54,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "091_T07_FlashDeviceFvbRuntimeDxe_b0c2372b-9393-4cbc-9caf-53913c9dce29.pe32x"
+  },
+  {
+   "idx": 92,
+   "off": 3039936,
+   "size": 12022,
+   "guid": "1967dd9b-b72c-4328-8c80-d4acfc83fdf8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PciHotPlugDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 11876,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "092_T07_PciHotPlugDxe_1967dd9b-b72c-4328-8c80-d4acfc83fdf8.pe32x"
+  },
+  {
+   "idx": 93,
+   "off": 3051960,
+   "size": 24754,
+   "guid": "4fb2ce1f-1a3a-42e3-bd0c-7b84f954189a",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AcpiCallbacksSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "093_T0A_AcpiCallbacksSmm_4fb2ce1f-1a3a-42e3-bd0c-7b84f954189a.pe32x"
+  },
+  {
+   "idx": 94,
+   "off": 3076720,
+   "size": 132266,
+   "guid": "06b5947e-ff53-457d-98bc-c5abc777fd5a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SetupMouseDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 132100,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "094_T07_SetupMouseDxe_06b5947e-ff53-457d-98bc-c5abc777fd5a.pe32x"
+  },
+  {
+   "idx": 95,
+   "off": 3208992,
+   "size": 9446,
+   "guid": "27beda18-ae2b-43c2-af6b-74952441de28",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MonitorKeyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9316,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "095_T07_MonitorKeyDxe_27beda18-ae2b-43c2-af6b-74952441de28.pe32x"
+  },
+  {
+   "idx": 96,
+   "off": 3218440,
+   "size": 45218,
+   "guid": "cc1baa36-11eb-45cc-9adc-7565e273ac70",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PnpSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 45060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "096_T0C_PnpSmm_cc1baa36-11eb-45cc-9adc-7565e273ac70.pe32x"
+  },
+  {
+   "idx": 97,
+   "off": 3263664,
+   "size": 24762,
+   "guid": "6069277b-246b-45d5-bd6d-81820e10c11f",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CommonSmiCallBackSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "097_T0A_CommonSmiCallBackSmm_6069277b-246b-45d5-bd6d-81820e10c11f.pe32x"
+  },
+  {
+   "idx": 98,
+   "off": 3288432,
+   "size": 89026,
+   "guid": "f9d88642-0737-49bc-81b5-6889cd57d9ea",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmbiosDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 88868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "098_T07_SmbiosDxe_f9d88642-0737-49bc-81b5-6889cd57d9ea.pe32x"
+  },
+  {
+   "idx": 99,
+   "off": 3377464,
+   "size": 9942,
+   "guid": "d27fed59-abb4-4fed-bead-2a878c7e4a7e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmbiosMeasurementDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9796,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "099_T07_SmbiosMeasurementDxe_d27fed59-abb4-4fed-bead-2a878c7e4a7e.pe32x"
+  },
+  {
+   "idx": 100,
+   "off": 3387408,
+   "size": 107630,
+   "guid": "348c4d62-bfbd-4882-9ece-c80bb1c4783b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HiiDatabase",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 107524,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "100_T07_HiiDatabase_348c4d62-bfbd-4882-9ece-c80bb1c4783b.pe32x"
+  },
+  {
+   "idx": 101,
+   "off": 3495040,
+   "size": 10686,
+   "guid": "68b09391-751f-46ff-a4d6-71b8502f52ab",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "KeyboardLayoutDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 10532,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "101_T07_KeyboardLayoutDxe_68b09391-751f-46ff-a4d6-71b8502f52ab.pe32x"
+  },
+  {
+   "idx": 102,
+   "off": 3505728,
+   "size": 98702,
+   "guid": "e8571188-00c1-4ed4-b14e-e38451351ec4",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HddPassword",
+   "secs": [
+    {
+     "type": 28,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 166,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 98308,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "102_T0C_HddPassword_e8571188-00c1-4ed4-b14e-e38451351ec4.pe32x"
+  },
+  {
+   "idx": 103,
+   "off": 3604432,
+   "size": 45318,
+   "guid": "42fcb444-b881-49d8-a6e9-5a1695fc9f3e",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SysPassword",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 45060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "103_T0C_SysPassword_42fcb444-b881-49d8-a6e9-5a1695fc9f3e.pe32x"
+  },
+  {
+   "idx": 104,
+   "off": 3649752,
+   "size": 45202,
+   "guid": "70d57d67-7f05-494d-a014-b75d7345b700",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "StorageSecurityCommandDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 45060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 56,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "104_T0C_StorageSecurityCommandDxe_70d57d67-7f05-494d-a014-b75d7345b700.pe32x"
+  },
+  {
+   "idx": 105,
+   "off": 3694960,
+   "size": 14098,
+   "guid": "9c452f5c-6200-4aa6-8068-f44b4f36d41e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2OKeyDescDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 13988,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "105_T07_H2OKeyDescDxe_9c452f5c-6200-4aa6-8068-f44b4f36d41e.pe32x"
+  },
+  {
+   "idx": 106,
+   "off": 3709064,
+   "size": 96,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 107,
+   "off": 3709160,
+   "size": 76274,
+   "guid": "531aed6e-3dee-45eb-8df1-b70adb1f885d",
+   "type": 7,
+   "attr": 16,
+   "state": 248,
+   "pad": false,
+   "name": "TrueTypeDecoderDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 76164,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "107_T07_TrueTypeDecoderDxe_531aed6e-3dee-45eb-8df1-b70adb1f885d.pe32x"
+  },
+  {
+   "idx": 108,
+   "off": 3785440,
+   "size": 12102,
+   "guid": "cd3bafb6-50fb-4fe8-8e4e-ab74d2c1a600",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EnglishDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 256,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 11780,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "108_T07_EnglishDxe_cd3bafb6-50fb-4fe8-8e4e-ab74d2c1a600.pe32x"
+  },
+  {
+   "idx": 109,
+   "off": 3797544,
+   "size": 18402,
+   "guid": "38a0ec22-fbe7-4911-8bc1-176e0d6c1dbd",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "IsaAcpiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 18276,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "109_T07_IsaAcpiDxe_38a0ec22-fbe7-4911-8bc1-176e0d6c1dbd.pe32x"
+  },
+  {
+   "idx": 110,
+   "off": 3815952,
+   "size": 37070,
+   "guid": "408edcec-cf6d-477c-a5a8-b4844e3de281",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ConSplitterDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 36996,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "110_T07_ConSplitterDxe_408edcec-cf6d-477c-a5a8-b4844e3de281.pe32x"
+  },
+  {
+   "idx": 111,
+   "off": 3853024,
+   "size": 24790,
+   "guid": "cccb0c28-4b24-11d5-9a5a-0090273fc14d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "GraphicsConsoleDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 256,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24452,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "111_T07_GraphicsConsoleDxe_cccb0c28-4b24-11d5-9a5a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 112,
+   "off": 3877816,
+   "size": 8502,
+   "guid": "b5f33fb5-66d5-4901-baf1-f0c774fc6588",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "VgaDriverPolicyDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 8420,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "112_T07_VgaDriverPolicyDxe_b5f33fb5-66d5-4901-baf1-f0c774fc6588.pe32x"
+  },
+  {
+   "idx": 113,
+   "off": 3886320,
+   "size": 9230,
+   "guid": "2818256a-6bdb-4871-993c-95315854012e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EdidOverrideDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 9156,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "113_T07_EdidOverrideDxe_2818256a-6bdb-4871-993c-95315854012e.pe32x"
+  },
+  {
+   "idx": 114,
+   "off": 3895552,
+   "size": 16586,
+   "guid": "1fa1f39e-feff-4aae-bd7b-38a070a3b609",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PartitionDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 16516,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "114_T07_PartitionDxe_1fa1f39e-feff-4aae-bd7b-38a070a3b609.pe32x"
+  },
+  {
+   "idx": 115,
+   "off": 3912144,
+   "size": 15170,
+   "guid": "eec9bc9a-2907-4d59-8b86-d1ec67de62e1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "GenericMemoryTestDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 15044,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "115_T07_GenericMemoryTestDxe_eec9bc9a-2907-4d59-8b86-d1ec67de62e1.pe32x"
+  },
+  {
+   "idx": 116,
+   "off": 3927320,
+   "size": 18598,
+   "guid": "b7358beb-6a52-4d50-98f9-7edd70b4b320",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CommonPciPlatformDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 18436,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "116_T07_CommonPciPlatformDxe_b7358beb-6a52-4d50-98f9-7edd70b4b320.pe32x"
+  },
+  {
+   "idx": 117,
+   "off": 3945920,
+   "size": 24978,
+   "guid": "c7d4f4e3-daea-40b0-8846-f4caf3135ce8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BiosProtectDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "117_T07_BiosProtectDxe_c7d4f4e3-daea-40b0-8846-f4caf3135ce8.pe32x"
+  },
+  {
+   "idx": 118,
+   "off": 3970904,
+   "size": 41102,
+   "guid": "c7ea9f94-1547-44f0-863f-563eae79e1c0",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "TianoCompressSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "118_T0A_TianoCompressSmm_c7ea9f94-1547-44f0-863f-563eae79e1c0.pe32x"
+  },
+  {
+   "idx": 119,
+   "off": 4012008,
+   "size": 4010,
+   "guid": "0541150c-e33b-4daf-a263-02e4bb4bf1cf",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecurityErrorHandlingDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 3876,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 54,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "119_T07_SecurityErrorHandlingDxe_0541150c-e33b-4daf-a263-02e4bb4bf1cf.pe32x"
+  },
+  {
+   "idx": 120,
+   "off": 4016024,
+   "size": 36526,
+   "guid": "6b1ab225-2e47-4a61-8ff5-b8ea42ee3ea8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecureFlashDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36356,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "120_T07_SecureFlashDxe_6b1ab225-2e47-4a61-8ff5-b8ea42ee3ea8.pe32x"
+  },
+  {
+   "idx": 121,
+   "off": 4052552,
+   "size": 853,
+   "guid": "9f4f421c-ce02-42c1-92fb-cf26c52b9526",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 829,
+     "hdr": 4
+    }
+   ],
+   "file": "121_T02_9f4f421c_9f4f421c-ce02-42c1-92fb-cf26c52b9526.raw"
+  },
+  {
+   "idx": 122,
+   "off": 4053408,
+   "size": 245974,
+   "guid": "42857f0a-13f2-4b21-8a23-53d3f714b840",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CapsuleRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 245764,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "122_T07_CapsuleRuntimeDxe_42857f0a-13f2-4b21-8a23-53d3f714b840.pe32x"
+  },
+  {
+   "idx": 123,
+   "off": 4299384,
+   "size": 58166,
+   "guid": "043df38f-32e1-4893-911f-37a7fe91f723",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CapsuleProcessorDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 57988,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "123_T07_CapsuleProcessorDxe_043df38f-32e1-4893-911f-37a7fe91f723.pe32x"
+  },
+  {
+   "idx": 124,
+   "off": 4357552,
+   "size": 44242,
+   "guid": "3bd2ed18-9d72-4208-9d8a-4be274e6ed69",
+   "type": 9,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CapsuleUpdateApp",
+   "secs": [
+    {
+     "type": 16,
+     "size": 44164,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "124_T09_CapsuleUpdateApp_3bd2ed18-9d72-4208-9d8a-4be274e6ed69.pe32x"
+  },
+  {
+   "idx": 125,
+   "off": 4401800,
+   "size": 2958,
+   "guid": "ff626da9-17ee-4949-a8b8-b10fa0044e9f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EsrtFmpDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2852,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "125_T07_EsrtFmpDxe_ff626da9-17ee-4949-a8b8-b10fa0044e9f.pe32x"
+  },
+  {
+   "idx": 126,
+   "off": 4404760,
+   "size": 17122,
+   "guid": "13863f79-d94b-4205-bb0f-e4e06aaa5a4e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DelayUefiRaidOprom",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 16964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "126_T07_DelayUefiRaidOprom_13863f79-d94b-4205-bb0f-e4e06aaa5a4e.pe32x"
+  },
+  {
+   "idx": 127,
+   "off": 4421888,
+   "size": 28802,
+   "guid": "4b28e4c7-ff36-4e10-93cf-a82159e777c5",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ResetSystemRuntimeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "127_T07_ResetSystemRuntimeDxe_4b28e4c7-ff36-4e10-93cf-a82159e777c5.pe32x"
+  },
+  {
+   "idx": 128,
+   "off": 4450696,
+   "size": 17266,
+   "guid": "a2811523-56ba-4765-a1ac-ad36f1920aa1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "StringTransformDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17124,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "128_T07_StringTransformDxe_a2811523-56ba-4765-a1ac-ad36f1920aa1.pe32x"
+  },
+  {
+   "idx": 129,
+   "off": 4467968,
+   "size": 10798,
+   "guid": "3935b0a1-a182-4887-bc56-675528e78877",
+   "type": 9,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SetupUtilityApp",
+   "secs": [
+    {
+     "type": 16,
+     "size": 10724,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "129_T09_SetupUtilityApp_3935b0a1-a182-4887-bc56-675528e78877.pe32x"
+  },
+  {
+   "idx": 130,
+   "off": 4478768,
+   "size": 122578,
+   "guid": "847bc3fe-b974-446d-9449-5ad5412e993b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootManagerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 122340,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "130_T07_BootManagerDxe_847bc3fe-b974-446d-9449-5ad5412e993b.pe32x"
+  },
+  {
+   "idx": 131,
+   "off": 4601352,
+   "size": 490246,
+   "guid": "167cc1f7-f4ab-46cc-8773-6278056c14eb",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BootMaintDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 489988,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "131_T07_BootMaintDxe_167cc1f7-f4ab-46cc-8773-6278056c14eb.pe32x"
+  },
+  {
+   "idx": 132,
+   "off": 5091600,
+   "size": 403362,
+   "guid": "e4ed28fd-13c1-40c4-b55a-c5260771a2cf",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DeviceManagerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 403172,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "132_T07_DeviceManagerDxe_e4ed28fd-13c1-40c4-b55a-c5260771a2cf.pe32x"
+  },
+  {
+   "idx": 133,
+   "off": 5494968,
+   "size": 21082,
+   "guid": "ebf8ed7c-0dd1-4787-84f1-f48d537dcacf",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DriverHealthManagerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20804,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 50,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "133_T07_DriverHealthManagerDxe_ebf8ed7c-0dd1-4787-84f1-f48d537dcacf.pe32x"
+  },
+  {
+   "idx": 134,
+   "off": 5516056,
+   "size": 107254,
+   "guid": "5f53f1de-e647-425d-8b59-2ddee19e8c76",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecureBootMgrDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 107012,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "134_T07_SecureBootMgrDxe_5f53f1de-e647-425d-8b59-2ddee19e8c76.pe32x"
+  },
+  {
+   "idx": 135,
+   "off": 5623312,
+   "size": 1001178,
+   "guid": "931f77d1-10fe-48bf-ab72-773d389e3faa",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 1001154,
+     "hdr": 4
+    }
+   ],
+   "file": "135_T02_931f77d1_931f77d1-10fe-48bf-ab72-773d389e3faa.raw"
+  },
+  {
+   "idx": 136,
+   "off": 6624496,
+   "size": 27757,
+   "guid": "771f77d1-13af-48bf-2584-773d389e33ca",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 27733,
+     "hdr": 4
+    }
+   ],
+   "file": "136_T02_771f77d1_771f77d1-13af-48bf-2584-773d389e33ca.raw"
+  },
+  {
+   "idx": 137,
+   "off": 6652256,
+   "size": 42206,
+   "guid": "96dce314-3628-4256-a02e-3b10c61d85fd",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 42182,
+     "hdr": 4
+    }
+   ],
+   "file": "137_T02_96dce314_96dce314-3628-4256-a02e-3b10c61d85fd.raw"
+  },
+  {
+   "idx": 138,
+   "off": 6694464,
+   "size": 33264,
+   "guid": "931f00d1-10fe-48bf-ab72-773d389e3fda",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 33240,
+     "hdr": 4
+    }
+   ],
+   "file": "138_T02_931f00d1_931f00d1-10fe-48bf-ab72-773d389e3fda.raw"
+  },
+  {
+   "idx": 139,
+   "off": 6727728,
+   "size": 66492,
+   "guid": "2132d258-dcb6-42e9-a243-064a9568d512",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 66468,
+     "hdr": 4
+    }
+   ],
+   "file": "139_T02_2132d258_2132d258-dcb6-42e9-a243-064a9568d512.raw"
+  },
+  {
+   "idx": 140,
+   "off": 6794224,
+   "size": 16766,
+   "guid": "eca2ae9e-7594-4901-871c-449da1a11660",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 16708,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "140_T07_I2cDxe_eca2ae9e-7594-4901-871c-449da1a11660.pe32x"
+  },
+  {
+   "idx": 141,
+   "off": 6810992,
+   "size": 21954,
+   "guid": "69f04f6e-bccf-45f8-894e-2c68088f94ff",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cKbDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 21892,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "141_T07_I2cKbDxe_69f04f6e-bccf-45f8-894e-2c68088f94ff.pe32x"
+  },
+  {
+   "idx": 142,
+   "off": 6832952,
+   "size": 15110,
+   "guid": "220e57c8-4e71-493f-91b8-0f7f820a1da2",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cMouseDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 15044,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "142_T07_I2cMouseDxe_220e57c8-4e71-493f-91b8-0f7f820a1da2.pe32x"
+  },
+  {
+   "idx": 143,
+   "off": 6848064,
+   "size": 17746,
+   "guid": "03068297-dda5-4ccd-bbfa-7e09ae025177",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cTouchPanelDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 17668,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "143_T07_I2cTouchPanelDxe_03068297-dda5-4ccd-bbfa-7e09ae025177.pe32x"
+  },
+  {
+   "idx": 144,
+   "off": 6865816,
+   "size": 82114,
+   "guid": "87c2106e-8790-459d-bd44-2ef32a68c3f9",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "IhisiServicesSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 81924,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "144_T0A_IhisiServicesSmm_87c2106e-8790-459d-bd44-2ef32a68c3f9.pe32x"
+  },
+  {
+   "idx": 145,
+   "off": 6947936,
+   "size": 28814,
+   "guid": "a8913ec1-c00c-4c3a-a245-077c0ca35738",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AspmOverrideDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "145_T0C_AspmOverrideDxe_a8913ec1-c00c-4c3a-a245-077c0ca35738.pe32x"
+  },
+  {
+   "idx": 146,
+   "off": 6976752,
+   "size": 12866,
+   "guid": "240612b5-a063-11d4-9a3a-0090273fc14d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "IsaBusDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 12804,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "146_T07_IsaBusDxe_240612b5-a063-11d4-9a3a-0090273fc14d.pe32x"
+  },
+  {
+   "idx": 147,
+   "off": 6989624,
+   "size": 7918,
+   "guid": "53bcc14f-c24f-434c-b294-8ed2d4cc1860",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DataHubDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7812,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "147_T07_DataHubDxe_53bcc14f-c24f-434c-b294-8ed2d4cc1860.pe32x"
+  },
+  {
+   "idx": 148,
+   "off": 6997544,
+   "size": 1466,
+   "guid": "ca515306-00ce-4032-874e-11b755ff6866",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DataHubStdErrDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1348,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "148_T07_DataHubStdErrDxe_ca515306-00ce-4032-874e-11b755ff6866.pe32x"
+  },
+  {
+   "idx": 149,
+   "off": 6999016,
+   "size": 24726,
+   "guid": "e503ca98-b63e-4592-9bcd-5a4452355134",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmResourceCheckDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "149_T0C_SmmResourceCheckDxe_e503ca98-b63e-4592-9bcd-5a4452355134.pe32x"
+  },
+  {
+   "idx": 150,
+   "off": 7023744,
+   "size": 49454,
+   "guid": "6a0f22e8-69ee-4f1c-9336-69863fd96ee9",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecurityEventDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 49156,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "150_T0C_SecurityEventDxe_6a0f22e8-69ee-4f1c-9336-69863fd96ee9.pe32x"
+  },
+  {
+   "idx": 151,
+   "off": 7073200,
+   "size": 2966469,
+   "guid": "0e8b5f41-6845-484d-8d53-efa3174d0a0c",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 2966445,
+     "hdr": 4
+    }
+   ],
+   "file": "151_T02_0e8b5f41_0e8b5f41-6845-484d-8d53-efa3174d0a0c.raw"
+  },
+  {
+   "idx": 152,
+   "off": 10039672,
+   "size": 2358,
+   "guid": "a2760074-ed4c-4719-8382-c942cbf16d85",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DisplayTypeDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2244,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "152_T07_DisplayTypeDxe_a2760074-ed4c-4719-8382-c942cbf16d85.pe32x"
+  },
+  {
+   "idx": 153,
+   "off": 10042032,
+   "size": 8046,
+   "guid": "6ad37609-a9f9-4587-9023-7820e10f5b7a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HiiLayoutPkgDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 256,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7716,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "153_T07_HiiLayoutPkgDxe_6ad37609-a9f9-4587-9023-7820e10f5b7a.pe32x"
+  },
+  {
+   "idx": 154,
+   "off": 10050080,
+   "size": 214494,
+   "guid": "9e5daeb4-4b91-4466-9ebe-81c7e4401e6d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2OFormBrowserDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 214276,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "154_T07_H2OFormBrowserDxe_9e5daeb4-4b91-4466-9ebe-81c7e4401e6d.pe32x"
+  },
+  {
+   "idx": 155,
+   "off": 10264576,
+   "size": 104,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 156,
+   "off": 10264680,
+   "size": 60330,
+   "guid": "a622ab73-1e7f-43c8-a465-0d5b267f1a37",
+   "type": 7,
+   "attr": 16,
+   "state": 248,
+   "pad": false,
+   "name": "MicrowindowsDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 60228,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "156_T07_MicrowindowsDxe_a622ab73-1e7f-43c8-a465-0d5b267f1a37.pe32x"
+  },
+  {
+   "idx": 157,
+   "off": 10325016,
+   "size": 3323162,
+   "guid": "7b3f16be-79cd-4a78-a27e-b329b1df500d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2ODisplayEngineLocalMetroDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 3322884,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 64,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "157_T07_H2ODisplayEngineLocalMetroDxe_7b3f16be-79cd-4a78-a27e-b329b1df500d.pe32x"
+  },
+  {
+   "idx": 158,
+   "off": 13648184,
+   "size": 81442,
+   "guid": "11bfbeb0-fe77-4362-84fb-4f961e7bb2ed",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2OFormDialogDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 220,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 80996,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "158_T07_H2OFormDialogDxe_11bfbeb0-fe77-4362-84fb-4f961e7bb2ed.pe32x"
+  },
+  {
+   "idx": 159,
+   "off": 13729632,
+   "size": 8334,
+   "guid": "c613ec78-63ed-4b93-acd4-54b3d4ccc268",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "NetworkLockerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8196,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "159_T07_NetworkLockerDxe_c613ec78-63ed-4b93-acd4-54b3d4ccc268.pe32x"
+  },
+  {
+   "idx": 160,
+   "off": 13737968,
+   "size": 16714,
+   "guid": "9c7ccb02-9154-4864-9e4b-dc0487e37660",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DhcpDummyDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 16644,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "160_T07_DhcpDummyDxe_9c7ccb02-9154-4864-9e4b-dc0487e37660.pe32x"
+  },
+  {
+   "idx": 161,
+   "off": 13754688,
+   "size": 31702,
+   "guid": "f0f1588e-9028-4eb8-8031-f233b48ea0b7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PxeDummyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 238,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 31396,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "161_T07_PxeDummyDxe_f0f1588e-9028-4eb8-8031-f233b48ea0b7.pe32x"
+  },
+  {
+   "idx": 162,
+   "off": 13786392,
+   "size": 27038,
+   "guid": "a2f436ea-a127-4ef8-957c-8048606ff670",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SnpDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 26980,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "162_T07_SnpDxe_a2f436ea-a127-4ef8-957c-8048606ff670.pe32x"
+  },
+  {
+   "idx": 163,
+   "off": 13813432,
+   "size": 2646,
+   "guid": "a210f973-229d-4f4d-aa37-9895e6c9eaba",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DpcDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2564,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "163_T07_DpcDxe_a210f973-229d-4f4d-aa37-9895e6c9eaba.pe32x"
+  },
+  {
+   "idx": 164,
+   "off": 13816080,
+   "size": 32478,
+   "guid": "025bbfc7-e6a9-4b8b-82ad-6815a1aeaf4a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MnpDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 32420,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "164_T07_MnpDxe_025bbfc7-e6a9-4b8b-82ad-6815a1aeaf4a.pe32x"
+  },
+  {
+   "idx": 165,
+   "off": 13848560,
+   "size": 73490,
+   "guid": "9fb1a1f3-3b71-4324-b39a-745cbb015fff",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Ip4Dxe",
+   "secs": [
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 73380,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "165_T07_Ip4Dxe_9fb1a1f3-3b71-4324-b39a-745cbb015fff.pe32x"
+  },
+  {
+   "idx": 166,
+   "off": 13922056,
+   "size": 33790,
+   "guid": "6d6963ab-906d-4a65-a7ca-bd40e5d6af2b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Udp4Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 33732,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "166_T07_Udp4Dxe_6d6963ab-906d-4a65-a7ca-bd40e5d6af2b.pe32x"
+  },
+  {
+   "idx": 167,
+   "off": 13955848,
+   "size": 38306,
+   "guid": "94734718-0bbc-47fb-96a5-ee7a5ae6a2ad",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Dhcp4Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 38244,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "167_T07_Dhcp4Dxe_94734718-0bbc-47fb-96a5-ee7a5ae6a2ad.pe32x"
+  },
+  {
+   "idx": 168,
+   "off": 13994160,
+   "size": 35522,
+   "guid": "dc3641b8-2fa8-4ed3-bc1f-f9962a03454b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Mtftp4Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 35460,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "168_T07_Mtftp4Dxe_dc3641b8-2fa8-4ed3-bc1f-f9962a03454b.pe32x"
+  },
+  {
+   "idx": 169,
+   "off": 14029688,
+   "size": 13182,
+   "guid": "529d3f93-e8e9-4e73-b1e1-bdf6a9d50113",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ArpDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 13124,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "169_T07_ArpDxe_529d3f93-e8e9-4e73-b1e1-bdf6a9d50113.pe32x"
+  },
+  {
+   "idx": 170,
+   "off": 14042872,
+   "size": 102418,
+   "guid": "5bedb5cc-d830-4eb2-8742-2d4cc9b54f2c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Ip6Dxe",
+   "secs": [
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 102308,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "170_T07_Ip6Dxe_5bedb5cc-d830-4eb2-8742-2d4cc9b54f2c.pe32x"
+  },
+  {
+   "idx": 171,
+   "off": 14145296,
+   "size": 33246,
+   "guid": "d912c7bc-f098-4367-92ba-e911083c7b0e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Udp6Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 33188,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "171_T07_Udp6Dxe_d912c7bc-f098-4367-92ba-e911083c7b0e.pe32x"
+  },
+  {
+   "idx": 172,
+   "off": 14178544,
+   "size": 38114,
+   "guid": "95e3669d-34be-4775-a651-7ea41b69d89e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Dhcp6Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 38052,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "172_T07_Dhcp6Dxe_95e3669d-34be-4775-a651-7ea41b69d89e.pe32x"
+  },
+  {
+   "idx": 173,
+   "off": 14216664,
+   "size": 36546,
+   "guid": "99f03b99-98d8-49dd-a8d3-3219d0ffe41e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Mtftp6Dxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 36484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "173_T07_Mtftp6Dxe_99f03b99-98d8-49dd-a8d3-3219d0ffe41e.pe32x"
+  },
+  {
+   "idx": 174,
+   "off": 14253216,
+   "size": 69802,
+   "guid": "b95e9fda-26de-48d2-8807-1f9107ac5e3a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UefiPxeBcDxe",
+   "secs": [
+    {
+     "type": 16,
+     "size": 69732,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "174_T07_UefiPxeBcDxe_b95e9fda-26de-48d2-8807-1f9107ac5e3a.pe32x"
+  },
+  {
+   "idx": 175,
+   "off": 14323024,
+   "size": 12594,
+   "guid": "69125d01-f951-47e9-9583-ef6a27af703e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SpiAccessDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "175_T07_SpiAccessDxe_69125d01-f951-47e9-9583-ef6a27af703e.pe32x"
+  },
+  {
+   "idx": 176,
+   "off": 14335624,
+   "size": 37034,
+   "guid": "30add18d-e143-4329-a977-b49a659573ad",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SpiAccessSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "176_T0A_SpiAccessSmm_30add18d-e143-4329-a977-b49a659573ad.pe32x"
+  },
+  {
+   "idx": 177,
+   "off": 14372664,
+   "size": 40858,
+   "guid": "9b0ff2c0-e245-11e1-8eff-d0df9a35c106",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ChipsetSvcDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "177_T07_ChipsetSvcDxe_9b0ff2c0-e245-11e1-8eff-d0df9a35c106.pe32x"
+  },
+  {
+   "idx": 178,
+   "off": 14413528,
+   "size": 28806,
+   "guid": "d359de86-0a1b-47bc-95d2-1d1f8fff0ad8",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ChipsetSvcSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "178_T0A_ChipsetSvcSmm_d359de86-0a1b-47bc-95d2-1d1f8fff0ad8.pe32x"
+  },
+  {
+   "idx": 179,
+   "off": 14442336,
+   "size": 2509602,
+   "guid": "fe3542fe-c1d3-4ef8-657c-8048606ff670",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SetupUtility",
+   "secs": [
+    {
+     "type": 19,
+     "size": 202,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2509252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "179_T07_SetupUtility_fe3542fe-c1d3-4ef8-657c-8048606ff670.pe32x"
+  },
+  {
+   "idx": 180,
+   "off": 16951944,
+   "size": 1957634,
+   "guid": "ff189b79-f558-4b6a-8a78-6fcd2b4b0e3c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FrontPageDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1957380,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "180_T07_FrontPageDxe_ff189b79-f558-4b6a-8a78-6fcd2b4b0e3c.pe32x"
+  },
+  {
+   "idx": 181,
+   "off": 18909584,
+   "size": 5790,
+   "guid": "ec2beeca-e84a-445b-869b-f7a73c96f58a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "LegacyRegion2Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5636,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "181_T07_LegacyRegion2Dxe_ec2beeca-e84a-445b-869b-f7a73c96f58a.pe32x"
+  },
+  {
+   "idx": 182,
+   "off": 18915376,
+   "size": 32086,
+   "guid": "2383608e-c6d0-4e3e-858d-45dfac3543d5",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PciHostBridge",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 31940,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "182_T07_PciHostBridge_2383608e-c6d0-4e3e-858d-45dfac3543d5.pe32x"
+  },
+  {
+   "idx": 183,
+   "off": 18947464,
+   "size": 4442,
+   "guid": "c4700dab-41b6-4fdf-ccaa-e39736fff2ba",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cPlatformSpecificDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 4292,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 50,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "183_T07_I2cPlatformSpecificDxe_c4700dab-41b6-4fdf-ccaa-e39736fff2ba.pe32x"
+  },
+  {
+   "idx": 184,
+   "off": 18951912,
+   "size": 12662,
+   "guid": "440c38b7-ed16-49ea-9669-317ef906635d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "I2cMasterDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12516,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "184_T07_I2cMasterDxe_440c38b7-ed16-49ea-9669-317ef906635d.pe32x"
+  },
+  {
+   "idx": 185,
+   "off": 18964576,
+   "size": 13754,
+   "guid": "3d2f8940-a850-4543-b294-9b0bd0e750c7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HstiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 13636,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "185_T07_HstiDxe_3d2f8940-a850-4543-b294-9b0bd0e750c7.pe32x"
+  },
+  {
+   "idx": 186,
+   "off": 18978336,
+   "size": 10578,
+   "guid": "0325b5a1-0937-4a4f-b8af-ec3f80ee6b35",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SataControllerLite",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 10436,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "186_T07_SataControllerLite_0325b5a1-0937-4a4f-b8af-ec3f80ee6b35.pe32x"
+  },
+  {
+   "idx": 187,
+   "off": 18988920,
+   "size": 7814,
+   "guid": "84d4ad5b-1702-442e-bdd8-57e1196111e5",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmAccessDxe2",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7684,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "187_T07_SmmAccessDxe2_84d4ad5b-1702-442e-bdd8-57e1196111e5.pe32x"
+  },
+  {
+   "idx": 188,
+   "off": 18996736,
+   "size": 17530,
+   "guid": "12aedbea-392d-4e2a-8789-5f6dc6b23661",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "OemBadgingSupportDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17284,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "188_T07_OemBadgingSupportDxe_12aedbea-392d-4e2a-8789-5f6dc6b23661.pe32x"
+  },
+  {
+   "idx": 189,
+   "off": 19014272,
+   "size": 1078,
+   "guid": "f11757e2-1d21-47bb-9e07-04c60da00eca",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UnexpectedIrqWA",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "189_T07_UnexpectedIrqWA_f11757e2-1d21-47bb-9e07-04c60da00eca.pe32x"
+  },
+  {
+   "idx": 190,
+   "off": 19015352,
+   "size": 49330,
+   "guid": "7b7b65b6-e350-4139-8fe4-665772d32a47",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "IhisiSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 49156,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "190_T0A_IhisiSmm_7b7b65b6-e350-4139-8fe4-665772d32a47.pe32x"
+  },
+  {
+   "idx": 191,
+   "off": 19064688,
+   "size": 28874,
+   "guid": "e4d932f4-31c9-4075-8fa3-4030f7eb767a",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmPlatform",
+   "secs": [
+    {
+     "type": 28,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "191_T0A_SmmPlatform_e4d932f4-31c9-4075-8fa3-4030f7eb767a.pe32x"
+  },
+  {
+   "idx": 192,
+   "off": 19093568,
+   "size": 33031,
+   "guid": "7e374e25-8e01-4fee-87f2-390c23c606cd",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 169,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 280,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 68,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 60,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 64,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 378,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 84,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 384,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 75,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 31395,
+     "hdr": 4
+    }
+   ],
+   "file": "192_T02_7e374e25_7e374e25-8e01-4fee-87f2-390c23c606cd.ffs"
+  },
+  {
+   "idx": 193,
+   "off": 19126600,
+   "size": 22698,
+   "guid": "94edd12a-419b-447f-9434-9b3b70783903",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DxePlatform",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 22500,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "193_T07_DxePlatform_94edd12a-419b-447f-9434-9b3b70783903.pe32x"
+  },
+  {
+   "idx": 194,
+   "off": 19149304,
+   "size": 2274,
+   "guid": "a94b6fba-bb07-4a98-8749-a860d6eb7724",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "LegacyBiosPlatformHookDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2084,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 56,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "194_T07_LegacyBiosPlatformHookDxe_a94b6fba-bb07-4a98-8749-a860d6eb7724.pe32x"
+  },
+  {
+   "idx": 195,
+   "off": 19151584,
+   "size": 24722,
+   "guid": "cfd5d6b3-3c21-4f15-b0e8-088f0128890d",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "OemInt15CallbackSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "195_T0A_OemInt15CallbackSmm_cfd5d6b3-3c21-4f15-b0e8-088f0128890d.pe32x"
+  },
+  {
+   "idx": 196,
+   "off": 19176312,
+   "size": 1510,
+   "guid": "4de67e0a-162c-4999-a5b8-ba0e5d43284c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CmosChecksum",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1380,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "196_T07_CmosChecksum_4de67e0a-162c-4999-a5b8-ba0e5d43284c.pe32x"
+  },
+  {
+   "idx": 197,
+   "off": 19177824,
+   "size": 44572,
+   "guid": "10c87a4f-4e30-43ca-ae70-20c6713bb3b9",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 44548,
+     "hdr": 4
+    }
+   ],
+   "file": "197_T02_10c87a4f_10c87a4f-4e30-43ca-ae70-20c6713bb3b9.raw"
+  },
+  {
+   "idx": 198,
+   "off": 19222400,
+   "size": 82292,
+   "guid": "a8dafb9b-3529-4e87-8584-ecdb6a5b78b6",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 82244,
+     "hdr": 4
+    }
+   ],
+   "file": "198_T07_a8dafb9b_a8dafb9b-3529-4e87-8584-ecdb6a5b78b6.pe32x"
+  },
+  {
+   "idx": 199,
+   "off": 19304696,
+   "size": 45250,
+   "guid": "bfeee587-ce44-4906-9964-72f4c5ad7cb7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DynamicHotKeyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 44996,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "199_T07_DynamicHotKeyDxe_bfeee587-ce44-4906-9964-72f4c5ad7cb7.pe32x"
+  },
+  {
+   "idx": 200,
+   "off": 19349952,
+   "size": 10554,
+   "guid": "2345fb4d-0b26-4a14-aa2e-f7b955154495",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "StibpFeatureDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 202,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 10276,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "200_T07_StibpFeatureDxe_2345fb4d-0b26-4a14-aa2e-f7b955154495.pe32x"
+  },
+  {
+   "idx": 201,
+   "off": 19360512,
+   "size": 25626,
+   "guid": "81e68098-6f95-4ce8-aa8f-a7ffc89e0b9d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdGopConfigDrvDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 25412,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "201_T07_AmdGopConfigDrvDxe_81e68098-6f95-4ce8-aa8f-a7ffc89e0b9d.pe32x"
+  },
+  {
+   "idx": 202,
+   "off": 19386144,
+   "size": 24726,
+   "guid": "53ad0657-8a74-4358-9f32-04ab4b5a0b92",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecureFlashEspFlagSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "202_T0A_SecureFlashEspFlagSmm_53ad0657-8a74-4358-9f32-04ab4b5a0b92.pe32x"
+  },
+  {
+   "idx": 203,
+   "off": 19410872,
+   "size": 184,
+   "guid": "1a1e2341-a2fb-42c7-8d17-3073d08eb21d",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 160,
+     "hdr": 4
+    }
+   ],
+   "file": "203_T02_1a1e2341_1a1e2341-a2fb-42c7-8d17-3073d08eb21d.raw"
+  },
+  {
+   "idx": 204,
+   "off": 19411056,
+   "size": 210,
+   "guid": "dd6569a7-e455-4ee5-b2ba-ecda84acbc99",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 186,
+     "hdr": 4
+    }
+   ],
+   "file": "204_T02_dd6569a7_dd6569a7-e455-4ee5-b2ba-ecda84acbc99.raw"
+  },
+  {
+   "idx": 205,
+   "off": 19411272,
+   "size": 77,
+   "guid": "a9943829-a25a-4b94-ac0b-99dd37099f76",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 53,
+     "hdr": 4
+    }
+   ],
+   "file": "205_T02_a9943829_a9943829-a25a-4b94-ac0b-99dd37099f76.raw"
+  },
+  {
+   "idx": 206,
+   "off": 19411352,
+   "size": 24794,
+   "guid": "bc05dc37-9da0-4050-9728-f34ddb01e301",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SpiLockSmi",
+   "secs": [
+    {
+     "type": 28,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "206_T0A_SpiLockSmi_bc05dc37-9da0-4050-9728-f34ddb01e301.pe32x"
+  },
+  {
+   "idx": 207,
+   "off": 19436152,
+   "size": 7538,
+   "guid": "bc05dc37-9da0-4050-9728-f34ddb01e200",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BiosRegionLockEntry",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7396,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "207_T07_BiosRegionLockEntry_bc05dc37-9da0-4050-9728-f34ddb01e200.pe32x"
+  },
+  {
+   "idx": 208,
+   "off": 19443696,
+   "size": 6554,
+   "guid": "697cfa95-b1f2-4ed7-a0d2-7ac6e47b3c99",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HybridGraphicsDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 6436,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "208_T07_HybridGraphicsDxe_697cfa95-b1f2-4ed7-a0d2-7ac6e47b3c99.pe32x"
+  },
+  {
+   "idx": 209,
+   "off": 19450256,
+   "size": 20662,
+   "guid": "d684fb08-8b0e-4caf-8cff-1ea386279809",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HybridGraphicsSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "209_T0C_HybridGraphicsSmm_d684fb08-8b0e-4caf-8cff-1ea386279809.pe32x"
+  },
+  {
+   "idx": 210,
+   "off": 19470920,
+   "size": 8901,
+   "guid": "828c7930-d180-4a11-90a2-cac747b33918",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 8877,
+     "hdr": 4
+    }
+   ],
+   "file": "210_T02_828c7930_828c7930-d180-4a11-90a2-cac747b33918.raw"
+  },
+  {
+   "idx": 211,
+   "off": 19479824,
+   "size": 9326,
+   "guid": "a761fee1-3847-4315-b74b-065762ba1bf5",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 9302,
+     "hdr": 4
+    }
+   ],
+   "file": "211_T02_a761fee1_a761fee1-3847-4315-b74b-065762ba1bf5.raw"
+  },
+  {
+   "idx": 212,
+   "off": 19489152,
+   "size": 8510,
+   "guid": "2d7fcd87-4554-4564-b811-0f9167f782b3",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "OemAcpiPlatform",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8324,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "212_T07_OemAcpiPlatform_2d7fcd87-4554-4564-b811-0f9167f782b3.pe32x"
+  },
+  {
+   "idx": 213,
+   "off": 19497664,
+   "size": 27626,
+   "guid": "c26b2dbb-83b2-4af2-bbd7-d4558036de11",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "EcCapsuleDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27460,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "213_T07_EcCapsuleDxe_c26b2dbb-83b2-4af2-bbd7-d4558036de11.pe32x"
+  },
+  {
+   "idx": 214,
+   "off": 19525296,
+   "size": 15042,
+   "guid": "38fab09c-2851-444c-9a43-f82725e4671f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AcpiDsdtDynamicCpu",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14884,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "214_T07_AcpiDsdtDynamicCpu_38fab09c-2851-444c-9a43-f82725e4671f.pe32x"
+  },
+  {
+   "idx": 215,
+   "off": 19540344,
+   "size": 14594,
+   "guid": "0d22d223-e9a7-00c5-be84-3fcaf25ec1a7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "InstallMadtDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14372,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "215_T07_InstallMadtDxe_0d22d223-e9a7-00c5-be84-3fcaf25ec1a7.pe32x"
+  },
+  {
+   "idx": 216,
+   "off": 19554944,
+   "size": 6034,
+   "guid": "53b4bd04-098c-4a11-b65a-a02b33c98c08",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HSPfTPMAcpi",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5892,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "216_T07_HSPfTPMAcpi_53b4bd04-098c-4a11-b65a-a02b33c98c08.pe32x"
+  },
+  {
+   "idx": 217,
+   "off": 19560984,
+   "size": 33808,
+   "guid": "ef96596d-f1d8-4b76-8abe-700e03c1ca74",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HSPfTPMAcpi",
+   "secs": [
+    {
+     "type": 28,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 820,
+     "hdr": 4
+    }
+   ],
+   "file": "217_T0A_HSPfTPMAcpi_ef96596d-f1d8-4b76-8abe-700e03c1ca74.pe32x"
+  },
+  {
+   "idx": 218,
+   "off": 19594792,
+   "size": 5954,
+   "guid": "b0a034cf-41ce-4104-8ed3-4f97e8adb981",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SioDummyDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5828,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "218_T07_SioDummyDxe_b0a034cf-41ce-4104-8ed3-4f97e8adb981.pe32x"
+  },
+  {
+   "idx": 219,
+   "off": 19600752,
+   "size": 20630,
+   "guid": "97a20df5-6f57-4c76-9095-0f6439f8a81c",
+   "type": 12,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "fTPMTisDxe",
+   "secs": [
+    {
+     "type": 28,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 20484,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "219_T0C_fTPMTisDxe_97a20df5-6f57-4c76-9095-0f6439f8a81c.pe32x"
+  },
+  {
+   "idx": 220,
+   "off": 19621384,
+   "size": 34091,
+   "guid": "2b872b22-6c11-4dfd-994a-96bc13920a43",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "fTPMTcg2Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1103,
+     "hdr": 4
+    }
+   ],
+   "file": "220_T0A_fTPMTcg2Smm_2b872b22-6c11-4dfd-994a-96bc13920a43.pe32x"
+  },
+  {
+   "idx": 221,
+   "off": 19655480,
+   "size": 23434,
+   "guid": "f7119829-314a-4e7f-8853-44aa79a7cb43",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PspFactoryReset",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 23300,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "221_T07_PspFactoryReset_f7119829-314a-4e7f-8853-44aa79a7cb43.pe32x"
+  },
+  {
+   "idx": 222,
+   "off": 19678920,
+   "size": 5158,
+   "guid": "6ce6b0de-781c-4f6c-b42d-98346c614bec",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "HpetTimerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5028,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "222_T07_HpetTimerDxe_6ce6b0de-781c-4f6c-b42d-98346c614bec.pe32x"
+  },
+  {
+   "idx": 223,
+   "off": 19684080,
+   "size": 32942,
+   "guid": "3da97fde-2261-4cfb-a171-74cd5a9ae279",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SaveSpdToRomDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "223_T07_SaveSpdToRomDxe_3da97fde-2261-4cfb-a171-74cd5a9ae279.pe32x"
+  },
+  {
+   "idx": 224,
+   "off": 19717024,
+   "size": 1290,
+   "guid": "400b4476-3081-11d6-87ed-00062945c3b9",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "LegacySpeakerDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1188,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "224_T07_LegacySpeakerDxe_400b4476-3081-11d6-87ed-00062945c3b9.pe32x"
+  },
+  {
+   "idx": 225,
+   "off": 19718320,
+   "size": 12122,
+   "guid": "96bdea61-c364-4513-b6b3-037e9ad54ce4",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SetSsidSvidDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 11972,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "225_T07_SetSsidSvidDxe_96bdea61-c364-4513-b6b3-037e9ad54ce4.pe32x"
+  },
+  {
+   "idx": 226,
+   "off": 19730448,
+   "size": 3416,
+   "guid": "f47f1fd4-5cc1-4cd5-a326-569017e5beb9",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BldAcpiTableDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 3300,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 16,
+     "hdr": 4
+    }
+   ],
+   "file": "226_T07_BldAcpiTableDxe_f47f1fd4-5cc1-4cd5-a326-569017e5beb9.pe32x"
+  },
+  {
+   "idx": 227,
+   "off": 19733864,
+   "size": 28384,
+   "guid": "dcb0527d-21a1-4407-94c9-f40db3b5a7c0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BldDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28228,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 16,
+     "hdr": 4
+    }
+   ],
+   "file": "227_T07_BldDxe_dcb0527d-21a1-4407-94c9-f40db3b5a7c0.pe32x"
+  },
+  {
+   "idx": 228,
+   "off": 19762248,
+   "size": 2202,
+   "guid": "3d5f72bc-78d9-4083-9fae-fb439b78dbee",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "UcsiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2084,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "228_T07_UcsiDxe_3d5f72bc-78d9-4083-9fae-fb439b78dbee.pe32x"
+  },
+  {
+   "idx": 229,
+   "off": 19764456,
+   "size": 33534,
+   "guid": "fad93433-76b9-4482-4567-3beacea9b35d",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "OemWMISmmCallback",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 24580,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 8762,
+     "hdr": 4
+    }
+   ],
+   "file": "229_T0A_OemWMISmmCallback_fad93433-76b9-4482-4567-3beacea9b35d.pe32x"
+  },
+  {
+   "idx": 230,
+   "off": 19797992,
+   "size": 4891,
+   "guid": "641e5d54-c01f-4e17-bbcd-dde2c71d3e88",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 4867,
+     "hdr": 4
+    }
+   ],
+   "file": "230_T02_641e5d54_641e5d54-c01f-4e17-bbcd-dde2c71d3e88.raw"
+  },
+  {
+   "idx": 231,
+   "off": 19802888,
+   "size": 5982,
+   "guid": "c04ab39d-c1b7-4c50-b8f2-f094fdb66368",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FactorySettingDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5828,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "231_T07_FactorySettingDxe_c04ab39d-c1b7-4c50-b8f2-f094fdb66368.pe32x"
+  },
+  {
+   "idx": 232,
+   "off": 19808872,
+   "size": 25934,
+   "guid": "b60d67c6-9546-4c1d-b1da-681b001c53c0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "H2OUveConfigUtilDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 25668,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "232_T07_H2OUveConfigUtilDxe_b60d67c6-9546-4c1d-b1da-681b001c53c0.pe32x"
+  },
+  {
+   "idx": 233,
+   "off": 19834808,
+   "size": 18178,
+   "guid": "3f837872-2a07-4470-b8b7-9ac131360314",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "VariableEditDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17956,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "233_T07_VariableEditDxe_3f837872-2a07-4470-b8b7-9ac131360314.pe32x"
+  },
+  {
+   "idx": 234,
+   "off": 19852992,
+   "size": 45246,
+   "guid": "84945a3d-49c8-4059-8f34-6a4532d32a47",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "VariableEditSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 45060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "234_T0A_VariableEditSmm_84945a3d-49c8-4059-8f34-6a4532d32a47.pe32x"
+  },
+  {
+   "idx": 235,
+   "off": 19898240,
+   "size": 4446,
+   "guid": "abfe2830-855b-4a98-94d6-eeb23d1ebf45",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdIdsDebugPrintDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 4324,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "235_T07_AmdIdsDebugPrintDxe_abfe2830-855b-4a98-94d6-eeb23d1ebf45.pe32x"
+  },
+  {
+   "idx": 236,
+   "off": 19902688,
+   "size": 1190,
+   "guid": "e2924584-a0c4-74a0-db89-75645077ab1b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMemFl1Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1060,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "236_T07_AmdMemFl1Dxe_e2924584-a0c4-74a0-db89-75645077ab1b.pe32x"
+  },
+  {
+   "idx": 237,
+   "off": 19903880,
+   "size": 8118,
+   "guid": "e7fc6bf9-f715-4ae4-b0ff-3b865fadb3d4",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdSocFl1RplDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8004,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "237_T07_AmdSocFl1RplDxe_e7fc6bf9-f715-4ae4-b0ff-3b865fadb3d4.pe32x"
+  },
+  {
+   "idx": 238,
+   "off": 19912000,
+   "size": 10426,
+   "guid": "8624f36d-6de0-44c3-8322-74ad419d3a90",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdErrorLogDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 10276,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "238_T07_AmdErrorLogDxe_8624f36d-6de0-44c3-8322-74ad419d3a90.pe32x"
+  },
+  {
+   "idx": 239,
+   "off": 19922432,
+   "size": 7270,
+   "guid": "023b3aa9-098f-4027-b83f-b6407da06569",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspFtpmDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 7140,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "239_T07_AmdPspFtpmDxe_023b3aa9-098f-4027-b83f-b6407da06569.pe32x"
+  },
+  {
+   "idx": 240,
+   "off": 19929704,
+   "size": 36086,
+   "guid": "851d895c-2212-4d81-8316-18d7c13e5f60",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdHspFtpmDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 35940,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "240_T07_AmdHspFtpmDxe_851d895c-2212-4d81-8316-18d7c13e5f60.pe32x"
+  },
+  {
+   "idx": 241,
+   "off": 19965792,
+   "size": 48722,
+   "guid": "855d6dc1-9fe8-42e0-9f76-50c2e2dd2e06",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspDxeV2Rpl",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 48516,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "241_T07_AmdPspDxeV2Rpl_855d6dc1-9fe8-42e0-9f76-50c2e2dd2e06.pe32x"
+  },
+  {
+   "idx": 242,
+   "off": 20014520,
+   "size": 109,
+   "guid": "cc5e5c20-2a43-4886-b6f8-b164877f4e2d",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 85,
+     "hdr": 4
+    }
+   ],
+   "file": "242_T02_cc5e5c20_cc5e5c20-2a43-4886-b6f8-b164877f4e2d.raw"
+  },
+  {
+   "idx": 243,
+   "off": 20014632,
+   "size": 57606,
+   "guid": "4759e93e-8f44-448f-88a1-bd97fc47bea5",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspP2CmboxV2",
+   "secs": [
+    {
+     "type": 28,
+     "size": 184,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 57348,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "243_T0A_AmdPspP2CmboxV2_4759e93e-8f44-448f-88a1-bd97fc47bea5.pe32x"
+  },
+  {
+   "idx": 244,
+   "off": 20072240,
+   "size": 28846,
+   "guid": "5e566252-4f6c-071a-485d-c0b6cd6d05ef",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspP2CmboxV2SmmBuffer",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 54,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "244_T0A_AmdPspP2CmboxV2SmmBuffer_5e566252-4f6c-071a-485d-c0b6cd6d05ef.pe32x"
+  },
+  {
+   "idx": 245,
+   "off": 20101088,
+   "size": 53446,
+   "guid": "0ae01967-8b3b-4572-85bd-efd5c0f251eb",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspRomArmor3Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "245_T0A_AmdPspRomArmor3Smm_0ae01967-8b3b-4572-85bd-efd5c0f251eb.pe32x"
+  },
+  {
+   "idx": 246,
+   "off": 20154536,
+   "size": 41234,
+   "guid": "6169ab1c-b05f-4d9c-afea-192911e41ce2",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPspSmmV2",
+   "secs": [
+    {
+     "type": 28,
+     "size": 202,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 40964,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "246_T0A_AmdPspSmmV2_6169ab1c-b05f-4d9c-afea-192911e41ce2.pe32x"
+  },
+  {
+   "idx": 247,
+   "off": 20195776,
+   "size": 1576,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 248,
+   "off": 20197352,
+   "size": 12862,
+   "guid": "5466b9aa-ee2f-4fdb-84a3-a330be1301ff",
+   "type": 7,
+   "attr": 40,
+   "state": 248,
+   "pad": false,
+   "name": "AmdHstiV2",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4068,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8708,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "248_T07_AmdHstiV2_5466b9aa-ee2f-4fdb-84a3-a330be1301ff.pe32x"
+  },
+  {
+   "idx": 249,
+   "off": 20210216,
+   "size": 16594,
+   "guid": "aec7b585-9afc-400b-a8c5-78e135eff845",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "ApobRplDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 16452,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "249_T07_ApobRplDxe_aec7b585-9afc-400b-a8c5-78e135eff845.pe32x"
+  },
+  {
+   "idx": 250,
+   "off": 20226816,
+   "size": 37994,
+   "guid": "6c1623a2-3245-4f42-a8ce-f73b054faafc",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 37860,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "250_T07_MpmDxe_6c1623a2-3245-4f42-a8ce-f73b054faafc.pe32x"
+  },
+  {
+   "idx": 251,
+   "off": 20264816,
+   "size": 267,
+   "guid": "50502ff2-fc9f-407a-b408-b66d962c4ade",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 243,
+     "hdr": 4
+    }
+   ],
+   "file": "251_T02_50502ff2_50502ff2-fc9f-407a-b408-b66d962c4ade.raw"
+  },
+  {
+   "idx": 252,
+   "off": 20265088,
+   "size": 55038,
+   "guid": "aff1afa8-07f5-46fa-a7ab-60f4c993b9bf",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmKvm",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 54884,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "252_T07_MpmKvm_aff1afa8-07f5-46fa-a7ab-60f4c993b9bf.pe32x"
+  },
+  {
+   "idx": 253,
+   "off": 20320128,
+   "size": 27758,
+   "guid": "06ecaf57-1a95-44dd-ae09-ab9b9bd681e9",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmAsfDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27620,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "253_T07_MpmAsfDxe_06ecaf57-1a95-44dd-ae09-ab9b9bd681e9.pe32x"
+  },
+  {
+   "idx": 254,
+   "off": 20347888,
+   "size": 17278,
+   "guid": "23f0f40f-686d-45e4-b28e-11f9f245cf62",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmBatteryInfoDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17124,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "254_T07_MpmBatteryInfoDxe_23f0f40f-686d-45e4-b28e-11f9f245cf62.pe32x"
+  },
+  {
+   "idx": 255,
+   "off": 20365168,
+   "size": 19270,
+   "guid": "4e23d5b5-bf03-4ce1-b295-13e615d13a61",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmPldmBase",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 19108,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "255_T07_MpmPldmBase_4e23d5b5-bf03-4ce1-b295-13e615d13a61.pe32x"
+  },
+  {
+   "idx": 256,
+   "off": 20384440,
+   "size": 28134,
+   "guid": "2982a69d-a952-4a2a-a19b-0be61b296199",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PldmSmbios",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27972,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "256_T07_PldmSmbios_2982a69d-a952-4a2a-a19b-0be61b296199.pe32x"
+  },
+  {
+   "idx": 257,
+   "off": 20412576,
+   "size": 27562,
+   "guid": "206e7181-a935-4baf-949f-a875136cd46f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PldmBcc",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27428,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "257_T07_PldmBcc_206e7181-a935-4baf-949f-a875136cd46f.pe32x"
+  },
+  {
+   "idx": 258,
+   "off": 20440144,
+   "size": 12274,
+   "guid": "837b3e7e-4259-4e35-87ed-397a24ca1593",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmSensorInfoDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12100,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "258_T07_MpmSensorInfoDxe_837b3e7e-4259-4e35-87ed-397a24ca1593.pe32x"
+  },
+  {
+   "idx": 259,
+   "off": 20452424,
+   "size": 30986,
+   "guid": "bc09ead4-8094-432d-a4c8-381f87d5f531",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "MpmSerialIoDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 30852,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "259_T07_MpmSerialIoDxe_bc09ead4-8094-432d-a4c8-381f87d5f531.pe32x"
+  },
+  {
+   "idx": 260,
+   "off": 20483416,
+   "size": 41470,
+   "guid": "adb99273-4fa6-4943-bbbf-565e7cfe9004",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdFabricRplDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 41284,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "260_T07_AmdFabricRplDxe_adb99273-4fa6-4943-bbbf-565e7cfe9004.pe32x"
+  },
+  {
+   "idx": 261,
+   "off": 20524888,
+   "size": 28826,
+   "guid": "c3ef34b6-057d-4614-b35d-fd4384fa2391",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdFabricRplSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "261_T0A_AmdFabricRplSmm_c3ef34b6-057d-4614-b35d-fd4384fa2391.pe32x"
+  },
+  {
+   "idx": 262,
+   "off": 20553720,
+   "size": 34474,
+   "guid": "a5a6c69c-b50f-4157-801c-4ed786a55370",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCcxZen4Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 286,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 34116,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "262_T07_AmdCcxZen4Dxe_a5a6c69c-b50f-4157-801c-4ed786a55370.pe32x"
+  },
+  {
+   "idx": 263,
+   "off": 20588200,
+   "size": 28878,
+   "guid": "5c0dfc5e-b4cb-4484-b768-260d7184fb58",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCcxZen4Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "263_T0A_AmdCcxZen4Smm_5c0dfc5e-b4cb-4484-b768-260d7184fb58.pe32x"
+  },
+  {
+   "idx": 264,
+   "off": 20617080,
+   "size": 4494,
+   "guid": "ea7bf2cc-f154-4cc4-a725-6382c701fbfe",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMemSmbiosV2Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 4356,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "264_T07_AmdMemSmbiosV2Dxe_ea7bf2cc-f154-4cc4-a725-6382c701fbfe.pe32x"
+  },
+  {
+   "idx": 265,
+   "off": 20621576,
+   "size": 4494,
+   "guid": "95de95f8-a215-48c3-814a-40f07b925d24",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMemRestoreDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 4356,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "265_T07_AmdMemRestoreDxe_95de95f8-a215-48c3-814a-40f07b925d24.pe32x"
+  },
+  {
+   "idx": 266,
+   "off": 20626072,
+   "size": 11590,
+   "guid": "9a83becb-9354-482c-a316-e2ade07d1abc",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMemRestoreDxeV2",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 11396,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "266_T07_AmdMemRestoreDxeV2_9a83becb-9354-482c-a316-e2ade07d1abc.pe32x"
+  },
+  {
+   "idx": 267,
+   "off": 20637664,
+   "size": 29986,
+   "guid": "ef183ce7-7ed5-4e29-bcda-524182b4744b",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdNbioGfxRPLDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 29796,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "267_T07_AmdNbioGfxRPLDxe_ef183ce7-7ed5-4e29-bcda-524182b4744b.pe32x"
+  },
+  {
+   "idx": 268,
+   "off": 20667656,
+   "size": 17426,
+   "guid": "3305b3f7-0acf-49e9-9124-341760f467eb",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdNbioBaseRplDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "268_T07_AmdNbioBaseRplDxe_3305b3f7-0acf-49e9-9124-341760f467eb.pe32x"
+  },
+  {
+   "idx": 269,
+   "off": 20685088,
+   "size": 53638,
+   "guid": "ac991242-fbb0-42fa-aef4-aa9746fd68e1",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmuV13Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 24,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "269_T07_SmuV13Dxe_ac991242-fbb0-42fa-aef4-aa9746fd68e1.pe32x"
+  },
+  {
+   "idx": 270,
+   "off": 20738728,
+   "size": 52382,
+   "guid": "907303d5-394d-4e7c-a430-7b6a764bdc3c",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdNbioPcieDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 52196,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "270_T07_AmdNbioPcieDxe_907303d5-394d-4e7c-a430-7b6a764bdc3c.pe32x"
+  },
+  {
+   "idx": 271,
+   "off": 20791112,
+   "size": 37950,
+   "guid": "c96c3984-429e-4fad-8a61-c1e86ba43bf8",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdNbioIOMMUDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 37764,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 36,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "271_T07_AmdNbioIOMMUDxe_c96c3984-429e-4fad-8a61-c1e86ba43bf8.pe32x"
+  },
+  {
+   "idx": 272,
+   "off": 20829064,
+   "size": 48562,
+   "guid": "8fb4cd1d-0660-466e-8ed0-ad723fd7dbae",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdNbioAlibRPLDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 48388,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "272_T07_AmdNbioAlibRPLDxe_8fb4cd1d-0660-466e-8ed0-ad723fd7dbae.pe32x"
+  },
+  {
+   "idx": 273,
+   "off": 20877632,
+   "size": 42458,
+   "guid": "060644b6-6a7f-4a97-900c-49645da956d7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchYuntaiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 42276,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "273_T07_FchYuntaiDxe_060644b6-6a7f-4a97-900c-49645da956d7.pe32x"
+  },
+  {
+   "idx": 274,
+   "off": 20920096,
+   "size": 2394,
+   "guid": "679e3a98-341d-464f-8d78-3ce744f0beb7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchYuntaiSsdt",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2212,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "274_T07_FchYuntaiSsdt_679e3a98-341d-464f-8d78-3ce744f0beb7.pe32x"
+  },
+  {
+   "idx": 275,
+   "off": 20922496,
+   "size": 1464,
+   "guid": "e183507a-62f3-49f1-849c-59c3687bd975",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 1399,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 40,
+     "hdr": 4
+    }
+   ],
+   "file": "275_T02_e183507a_e183507a-62f3-49f1-849c-59c3687bd975.ffs"
+  },
+  {
+   "idx": 276,
+   "off": 20923960,
+   "size": 53586,
+   "guid": "06be9c49-717c-46c8-9848-e626b79faa36",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchYuntaiSmmInit",
+   "secs": [
+    {
+     "type": 28,
+     "size": 256,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "276_T0A_FchYuntaiSmmInit_06be9c49-717c-46c8-9848-e626b79faa36.pe32x"
+  },
+  {
+   "idx": 277,
+   "off": 20977552,
+   "size": 7014,
+   "guid": "2226f6f0-c63e-4da7-8aa8-400c3c352300",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchSmbusDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 6852,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "277_T07_FchSmbusDxe_2226f6f0-c63e-4da7-8aa8-400c3c352300.pe32x"
+  },
+  {
+   "idx": 278,
+   "off": 20984568,
+   "size": 28814,
+   "guid": "392b0803-73f0-450c-8f20-439644b8f0ed",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "Cf9Reset",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "278_T07_Cf9Reset_392b0803-73f0-450c-8f20-439644b8f0ed.pe32x"
+  },
+  {
+   "idx": 279,
+   "off": 21013384,
+   "size": 28842,
+   "guid": "ec76b3b4-6821-4d4b-a0ab-d28cc27ac439",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdSmmControl",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "279_T07_AmdSmmControl_ec76b3b4-6821-4d4b-a0ab-d28cc27ac439.pe32x"
+  },
+  {
+   "idx": 280,
+   "off": 21042232,
+   "size": 28858,
+   "guid": "72120d23-40ff-4ab5-855c-c8c6de9aae54",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchSmmDiagDispatcher",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 46,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "280_T0A_FchSmmDiagDispatcher_72120d23-40ff-4ab5-855c-c8c6de9aae54.pe32x"
+  },
+  {
+   "idx": 281,
+   "off": 21071096,
+   "size": 49346,
+   "guid": "d6cc7a4d-440f-4ffc-879e-176cb5558118",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "FchSmmDispatcher",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 49156,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "281_T0A_FchSmmDispatcher_d6cc7a4d-440f-4ffc-879e-176cb5558118.pe32x"
+  },
+  {
+   "idx": 282,
+   "off": 21120448,
+   "size": 60106,
+   "guid": "4d3708a0-6d9b-47d3-ad87-e80c781bc0a7",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdApcbDxeV3",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 59940,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "282_T07_AmdApcbDxeV3_4d3708a0-6d9b-47d3-ad87-e80c781bc0a7.pe32x"
+  },
+  {
+   "idx": 283,
+   "off": 21180560,
+   "size": 78046,
+   "guid": "b1bac051-d5c2-4ac1-ac7d-9d2f518a1e7b",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdApcbSmmV3",
+   "secs": [
+    {
+     "type": 28,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 77828,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "283_T0A_AmdApcbSmmV3_b1bac051-d5c2-4ac1-ac7d-9d2f518a1e7b.pe32x"
+  },
+  {
+   "idx": 284,
+   "off": 21258608,
+   "size": 31966,
+   "guid": "52a9b223-fab8-4a24-aea6-461a59bd3f33",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdSmbiosDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 31748,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "284_T07_AmdSmbiosDxe_52a9b223-fab8-4a24-aea6-461a59bd3f33.pe32x"
+  },
+  {
+   "idx": 285,
+   "off": 21290576,
+   "size": 29418,
+   "guid": "729b3079-8913-4e12-afef-2ca264799469",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdAcpiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 29220,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "285_T07_AmdAcpiDxe_729b3079-8913-4e12-afef-2ca264799469.pe32x"
+  },
+  {
+   "idx": 286,
+   "off": 21320000,
+   "size": 37026,
+   "guid": "64e6d006-e62a-481e-8f5a-3f76c9184741",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdSmmCommunication",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "286_T0A_AmdSmmCommunication_64e6d006-e62a-481e-8f5a-3f76c9184741.pe32x"
+  },
+  {
+   "idx": 287,
+   "off": 21357032,
+   "size": 1410,
+   "guid": "29d40f30-e8bf-4803-88a6-4247a29a5318",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdVersionDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1316,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "287_T07_AmdVersionDxe_29d40f30-e8bf-4803-88a6-4247a29a5318.pe32x"
+  },
+  {
+   "idx": 288,
+   "off": 21358448,
+   "size": 18938,
+   "guid": "279d52cb-5bd9-4bf7-99ed-5d365f73bebb",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMiniRasRplServiceDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 18788,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "288_T07_AmdMiniRasRplServiceDxe_279d52cb-5bd9-4bf7-99ed-5d365f73bebb.pe32x"
+  },
+  {
+   "idx": 289,
+   "off": 21377392,
+   "size": 14670,
+   "guid": "3f27c867-4720-4537-8d0c-20f32ff30c04",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdMcaZen4Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 14468,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "289_T07_AmdMcaZen4Dxe_3f27c867-4720-4537-8d0c-20f32ff30c04.pe32x"
+  },
+  {
+   "idx": 290,
+   "off": 21392064,
+   "size": 18742,
+   "guid": "17f76387-de12-4e59-a107-485bb133b4d6",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecureBioDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 18596,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "290_T07_SecureBioDxe_17f76387-de12-4e59-a107-485bb133b4d6.pe32x"
+  },
+  {
+   "idx": 291,
+   "off": 21410808,
+   "size": 146,
+   "guid": "d6730db4-ff5a-404e-b3e8-179dd6318be2",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 122,
+     "hdr": 4
+    }
+   ],
+   "file": "291_T02_d6730db4_d6730db4-ff5a-404e-b3e8-179dd6318be2.raw"
+  },
+  {
+   "idx": 292,
+   "off": 21410960,
+   "size": 38691,
+   "guid": "5b1e5b38-8ebd-4784-9b52-38b2aa9bff2f",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 38667,
+     "hdr": 4
+    }
+   ],
+   "file": "292_T02_5b1e5b38_5b1e5b38-8ebd-4784-9b52-38b2aa9bff2f.raw"
+  },
+  {
+   "idx": 293,
+   "off": 21449656,
+   "size": 44434,
+   "guid": "162793aa-0fe7-4010-9818-45f55c5ccc3e",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 44324,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "293_T07_AmdCpmInitDxe_162793aa-0fe7-4010-9818-45f55c5ccc3e.pe32x"
+  },
+  {
+   "idx": 294,
+   "off": 21494096,
+   "size": 61590,
+   "guid": "30af1245-a58e-4ef7-8c75-b725939b3b9f",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmInitSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 61444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "294_T0A_AmdCpmInitSmm_30af1245-a58e-4ef7-8c75-b725939b3b9f.pe32x"
+  },
+  {
+   "idx": 295,
+   "off": 21555688,
+   "size": 25294,
+   "guid": "d303bb6f-7434-41fd-bc8e-0984a03c9b7d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmAcpPowerGatingDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 3012,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1918,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 3171,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4283,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4722,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 3867,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4146,
+     "hdr": 4
+    }
+   ],
+   "file": "295_T07_AmdCpmAcpPowerGatingDxe_d303bb6f-7434-41fd-bc8e-0984a03c9b7d.pe32x"
+  },
+  {
+   "idx": 296,
+   "off": 21580984,
+   "size": 1745,
+   "guid": "aad0fdde-2e43-4483-bd8e-2e399059c6b2",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 1721,
+     "hdr": 4
+    }
+   ],
+   "file": "296_T02_aad0fdde_aad0fdde-2e43-4483-bd8e-2e399059c6b2.raw"
+  },
+  {
+   "idx": 297,
+   "off": 21582736,
+   "size": 1172,
+   "guid": "421c6346-80e8-458e-b797-92637dca41a5",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 1148,
+     "hdr": 4
+    }
+   ],
+   "file": "297_T02_421c6346_421c6346-80e8-458e-b797-92637dca41a5.raw"
+  },
+  {
+   "idx": 298,
+   "off": 21583912,
+   "size": 1602,
+   "guid": "60bcd5c8-76f7-45af-a541-c813eb86b635",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmWirelessButtonHidDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 1444,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "298_T07_AmdCpmWirelessButtonHidDxe_60bcd5c8-76f7-45af-a541-c813eb86b635.pe32x"
+  },
+  {
+   "idx": 299,
+   "off": 21585520,
+   "size": 5918,
+   "guid": "c5fa0ee8-2d81-4202-a021-3da700b3deae",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmPcieInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5764,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "299_T07_AmdCpmPcieInitDxe_c5fa0ee8-2d81-4202-a021-3da700b3deae.pe32x"
+  },
+  {
+   "idx": 300,
+   "off": 21591440,
+   "size": 4478,
+   "guid": "71032d4b-4b91-4ec1-ad53-81827fb43108",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmGpioInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 4324,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "300_T07_AmdCpmGpioInitDxe_71032d4b-4b91-4ec1-ad53-81827fb43108.pe32x"
+  },
+  {
+   "idx": 301,
+   "off": 21595920,
+   "size": 28850,
+   "guid": "cd1c556b-62bf-4eec-8e73-7731f8e847b2",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmGpioInitSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "301_T0A_AmdCpmGpioInitSmm_cd1c556b-62bf-4eec-8e73-7731f8e847b2.pe32x"
+  },
+  {
+   "idx": 302,
+   "off": 21624776,
+   "size": 95016,
+   "guid": "7ada185e-7e10-4f7c-b2da-26e99102c88d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmDiscreteUSB4Dxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 5252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 46449,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 43148,
+     "hdr": 4
+    }
+   ],
+   "file": "302_T07_AmdCpmDiscreteUSB4Dxe_7ada185e-7e10-4f7c-b2da-26e99102c88d.pe32x"
+  },
+  {
+   "idx": 303,
+   "off": 21719792,
+   "size": 28874,
+   "guid": "17fe14b6-9aba-43c3-beb0-d12f81aaa883",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmDiscreteUSB4Smm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 48,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "303_T0A_AmdCpmDiscreteUSB4Smm_17fe14b6-9aba-43c3-beb0-d12f81aaa883.pe32x"
+  },
+  {
+   "idx": 304,
+   "off": 21748672,
+   "size": 8218,
+   "guid": "e59bcfd8-6887-4724-84dc-fee2ede230d0",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmPciHotPlugInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 8068,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "304_T07_AmdCpmPciHotPlugInitDxe_e59bcfd8-6887-4724-84dc-fee2ede230d0.pe32x"
+  },
+  {
+   "idx": 305,
+   "off": 21756896,
+   "size": 83082,
+   "guid": "bbb77cb9-762d-436c-ac40-8ee4901c3446",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdPbsSetupDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 166,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 82788,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "305_T07_AmdPbsSetupDxe_bbb77cb9-762d-436c-ac40-8ee4901c3446.pe32x"
+  },
+  {
+   "idx": 306,
+   "off": 21839984,
+   "size": 26562,
+   "guid": "71a37e51-f3c8-4b99-b335-a661ca8ad13a",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmOemInitDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 26372,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "306_T07_AmdCpmOemInitDxe_71a37e51-f3c8-4b99-b335-a661ca8ad13a.pe32x"
+  },
+  {
+   "idx": 307,
+   "off": 21866552,
+   "size": 230956,
+   "guid": "3821290e-b8dd-4821-8182-0361de51609d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmOemAcpi",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 29764,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1232,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1758,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 7453,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 190560,
+     "hdr": 4
+    }
+   ],
+   "file": "307_T07_AmdCpmOemAcpi_3821290e-b8dd-4821-8182-0361de51609d.pe32x"
+  },
+  {
+   "idx": 308,
+   "off": 22097512,
+   "size": 28858,
+   "guid": "b9b0f38d-1f27-4f46-9f44-42d694729882",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmOemSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "308_T0A_AmdCpmOemSmm_b9b0f38d-1f27-4f46-9f44-42d694729882.pe32x"
+  },
+  {
+   "idx": 309,
+   "off": 22126376,
+   "size": 18286,
+   "guid": "28374747-76ff-41b3-9740-381efaef13bc",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "PspPlatformDriver",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 18148,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "309_T07_PspPlatformDriver_28374747-76ff-41b3-9740-381efaef13bc.pe32x"
+  },
+  {
+   "idx": 310,
+   "off": 22144664,
+   "size": 11330,
+   "guid": "a9626a70-a4ac-4b9b-8396-8c931e11904f",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmPmfDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9860,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1322,
+     "hdr": 4
+    }
+   ],
+   "file": "310_T07_AmdCpmPmfDxe_a9626a70-a4ac-4b9b-8396-8c931e11904f.pe32x"
+  },
+  {
+   "idx": 311,
+   "off": 22156000,
+   "size": 5394,
+   "guid": "afff8088-6abc-4ebe-91e5-bb6414ef2488",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 5370,
+     "hdr": 4
+    }
+   ],
+   "file": "311_T02_afff8088_afff8088-6abc-4ebe-91e5-bb6414ef2488.raw"
+  },
+  {
+   "idx": 312,
+   "off": 22161400,
+   "size": 2822,
+   "guid": "8a867f67-89d8-4134-bbbd-64bbaa5256f5",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmI2cDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2692,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "312_T07_AmdCpmI2cDxe_8a867f67-89d8-4134-bbbd-64bbaa5256f5.pe32x"
+  },
+  {
+   "idx": 313,
+   "off": 22164224,
+   "size": 73083,
+   "guid": "57e9eee9-eb7d-4453-bbf7-6c138bf06458",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmDisplayFeatureDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 17092,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 10720,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 10736,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 10712,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 10720,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1612,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1220,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 2887,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 3015,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4199,
+     "hdr": 4
+    }
+   ],
+   "file": "313_T07_AmdCpmDisplayFeatureDxe_57e9eee9-eb7d-4453-bbf7-6c138bf06458.pe32x"
+  },
+  {
+   "idx": 314,
+   "off": 22237312,
+   "size": 37070,
+   "guid": "30af4110-a58e-4ef7-8c75-b725939b3b9f",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmDisplayFeatureSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "314_T0A_AmdCpmDisplayFeatureSmm_30af4110-a58e-4ef7-8c75-b725939b3b9f.pe32x"
+  },
+  {
+   "idx": 315,
+   "off": 22274384,
+   "size": 166150,
+   "guid": "442ba91e-b0a8-499f-94f7-2e922c9aae0d",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AodDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 184,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 161604,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4302,
+     "hdr": 4
+    }
+   ],
+   "file": "315_T07_AodDxe_442ba91e-b0a8-499f-94f7-2e922c9aae0d.pe32x"
+  },
+  {
+   "idx": 316,
+   "off": 22440536,
+   "size": 53458,
+   "guid": "b54299ad-b521-4bb8-a361-689249fe72b9",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AodSmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 148,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 53252,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 18,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "316_T0A_AodSmm_b54299ad-b521-4bb8-a361-689249fe72b9.pe32x"
+  },
+  {
+   "idx": 317,
+   "off": 22494000,
+   "size": 4028,
+   "guid": "88af984b-906f-455c-aac4-ff7c23fd6581",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "WakeOnVoice",
+   "secs": [
+    {
+     "type": 19,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2756,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1128,
+     "hdr": 4
+    }
+   ],
+   "file": "317_T07_WakeOnVoice_88af984b-906f-455c-aac4-ff7c23fd6581.pe32x"
+  },
+  {
+   "idx": 318,
+   "off": 22498032,
+   "size": 37046,
+   "guid": "b2ab8ad0-5ed9-435f-b223-356b645d547b",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmABRecoverySmm",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 36868,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "318_T0A_AmdCpmABRecoverySmm_b2ab8ad0-5ed9-435f-b223-356b645d547b.pe32x"
+  },
+  {
+   "idx": 319,
+   "off": 22535080,
+   "size": 16882,
+   "guid": "bdf8b095-ede5-4250-b577-c5cb5515b7ae",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmABRecoveryDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 16740,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "319_T07_AmdCpmABRecoveryDxe_bdf8b095-ede5-4250-b577-c5cb5515b7ae.pe32x"
+  },
+  {
+   "idx": 320,
+   "off": 22551968,
+   "size": 3686,
+   "guid": "24b14cb4-a14a-4e9a-aad2-853335fa3297",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmModernStandbyFeatureDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 3524,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 64,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "320_T07_AmdCpmModernStandbyFeatureDxe_24b14cb4-a14a-4e9a-aad2-853335fa3297.pe32x"
+  },
+  {
+   "idx": 321,
+   "off": 22555656,
+   "size": 10365,
+   "guid": "f7787c3f-0cd5-4536-9354-0670ee22d7fd",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmModernStandbyAcpiTableInstall",
+   "secs": [
+    {
+     "type": 19,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9860,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 76,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 145,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 145,
+     "hdr": 4
+    }
+   ],
+   "file": "321_T07_AmdCpmModernStandbyAcpiTableInstall_f7787c3f-0cd5-4536-9354-0670ee22d7fd.pe32x"
+  },
+  {
+   "idx": 322,
+   "off": 22566024,
+   "size": 43328,
+   "guid": "80ded13d-b821-4824-a0dd-52ca968c3a04",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmOemGpioDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 130,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 31332,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 38,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 2156,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1893,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1124,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1975,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 1651,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 2980,
+     "hdr": 4
+    }
+   ],
+   "file": "322_T07_AmdCpmOemGpioDxe_80ded13d-b821-4824-a0dd-52ca968c3a04.pe32x"
+  },
+  {
+   "idx": 323,
+   "off": 22609352,
+   "size": 4093,
+   "guid": "04105aad-f74d-464c-9685-cb0b7829ff29",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 4069,
+     "hdr": 4
+    }
+   ],
+   "file": "323_T02_04105aad_04105aad-f74d-464c-9685-cb0b7829ff29.raw"
+  },
+  {
+   "idx": 324,
+   "off": 22613448,
+   "size": 5310,
+   "guid": "4fb2f0d0-7183-4bfc-9e65-11a4031847d2",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "AmdCpmPlatformOscTableInstall",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2756,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 64,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 2390,
+     "hdr": 4
+    }
+   ],
+   "file": "324_T07_AmdCpmPlatformOscTableInstall_4fb2f0d0-7183-4bfc-9e65-11a4031847d2.pe32x"
+  },
+  {
+   "idx": 325,
+   "off": 22618760,
+   "size": 9218,
+   "guid": "2e13e5f1-b86d-4cf8-990f-243b6b9b8c61",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "NvmeRaidDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 9092,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 28,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "325_T07_NvmeRaidDxe_2e13e5f1-b86d-4cf8-990f-243b6b9b8c61.pe32x"
+  },
+  {
+   "idx": 326,
+   "off": 22627984,
+   "size": 88,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 327,
+   "off": 22628072,
+   "size": 388050,
+   "guid": "afd69e65-1cb3-472c-be63-0c98a2c0665c",
+   "type": 7,
+   "attr": 16,
+   "state": 248,
+   "pad": false,
+   "name": "RAIDXpert2_F50_0x00",
+   "secs": [
+    {
+     "type": 19,
+     "size": 22,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 4,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 387940,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 44,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "327_T07_RAIDXpert2_F50_0x00_afd69e65-1cb3-472c-be63-0c98a2c0665c.pe32x"
+  },
+  {
+   "idx": 328,
+   "off": 23016128,
+   "size": 2802,
+   "guid": "9bea1d1c-d130-42ff-bbfb-1b9da3933ddd",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SecureBioXhci",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 2692,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "328_T07_SecureBioXhci_9bea1d1c-d130-42ff-bbfb-1b9da3933ddd.pe32x"
+  },
+  {
+   "idx": 329,
+   "off": 23018936,
+   "size": 27738,
+   "guid": "bc1b5eb5-74a3-43d1-a2ee-8b354fddad43",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "DashIoCfgDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 27556,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 30,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "329_T07_DashIoCfgDxe_bc1b5eb5-74a3-43d1-a2ee-8b354fddad43.pe32x"
+  },
+  {
+   "idx": 330,
+   "off": 23046680,
+   "size": 150246,
+   "guid": "2848a12f-3f86-47c7-81d8-d3fd47b205b2",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CbsSetupDxeRPL",
+   "secs": [
+    {
+     "type": 19,
+     "size": 184,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 149988,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 34,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "330_T07_CbsSetupDxeRPL_2848a12f-3f86-47c7-81d8-d3fd47b205b2.pe32x"
+  },
+  {
+   "idx": 331,
+   "off": 23196928,
+   "size": 12914,
+   "guid": "a1a38d16-5cd1-4109-be88-bf0db27a9838",
+   "type": 7,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "CbsBaseDxeRPL",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 12804,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "331_T07_CbsBaseDxeRPL_a1a38d16-5cd1-4109-be88-bf0db27a9838.pe32x"
+  },
+  {
+   "idx": 332,
+   "off": 23209848,
+   "size": 32954,
+   "guid": "3f4cdd2b-a713-4443-a253-7eb22b71730e",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "BctBaseSmmRPL",
+   "secs": [
+    {
+     "type": 28,
+     "size": 112,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 32772,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 32,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "332_T0A_BctBaseSmmRPL_3f4cdd2b-a713-4443-a253-7eb22b71730e.pe32x"
+  },
+  {
+   "idx": 333,
+   "off": 23242808,
+   "size": 48,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 334,
+   "off": 23242856,
+   "size": 299394,
+   "guid": "b7b82ad8-3349-4968-a940-7b8c265ff9b9",
+   "type": 7,
+   "attr": 16,
+   "state": 248,
+   "pad": false,
+   "name": "b57undix64",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 299268,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "334_T07_b57undix64_b7b82ad8-3349-4968-a940-7b8c265ff9b9.pe32x"
+  },
+  {
+   "idx": 335,
+   "off": 23542256,
+   "size": 120,
+   "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+   "type": 240,
+   "attr": 0,
+   "state": 248,
+   "pad": true,
+   "name": "",
+   "secs": [
+    {
+     "type": 255,
+     "size": 4294967295,
+     "hdr": 8
+    }
+   ],
+   "file": null
+  },
+  {
+   "idx": 336,
+   "off": 23542376,
+   "size": 156114,
+   "guid": "b7b82ad8-3349-4968-a940-7b8c265ff9b4",
+   "type": 7,
+   "attr": 16,
+   "state": 248,
+   "pad": false,
+   "name": "RtkUndiDxe",
+   "secs": [
+    {
+     "type": 19,
+     "size": 40,
+     "hdr": 4
+    },
+    {
+     "type": 25,
+     "size": 20,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 155988,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 26,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "336_T07_RtkUndiDxe_b7b82ad8-3349-4968-a940-7b8c265ff9b4.pe32x"
+  },
+  {
+   "idx": 337,
+   "off": 23698496,
+   "size": 100512,
+   "guid": "d11c8e2a-3cd1-443c-ac09-63526de7e170",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmSupervisorBinRelease",
+   "secs": [
+    {
+     "type": 28,
+     "size": 58,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 100356,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 52,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 20,
+     "hdr": 4
+    }
+   ],
+   "file": "337_T0A_SmmSupervisorBinRelease_d11c8e2a-3cd1-443c-ac09-63526de7e170.pe32x"
+  },
+  {
+   "idx": 338,
+   "off": 23799008,
+   "size": 28854,
+   "guid": "000f42d0-283c-46ab-9287-acb6c9941fcd",
+   "type": 10,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "SmmSupvErrorReport",
+   "secs": [
+    {
+     "type": 28,
+     "size": 94,
+     "hdr": 4
+    },
+    {
+     "type": 16,
+     "size": 28676,
+     "hdr": 4
+    },
+    {
+     "type": 21,
+     "size": 42,
+     "hdr": 4
+    },
+    {
+     "type": 20,
+     "size": 14,
+     "hdr": 4
+    }
+   ],
+   "file": "338_T0A_SmmSupvErrorReport_000f42d0-283c-46ab-9287-acb6c9941fcd.pe32x"
+  },
+  {
+   "idx": 339,
+   "off": 23827864,
+   "size": 65564,
+   "guid": "83e1f409-21a3-491d-a415-b163a153776d",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 65540,
+     "hdr": 4
+    }
+   ],
+   "file": "339_T02_83e1f409_83e1f409-21a3-491d-a415-b163a153776d.raw"
+  },
+  {
+   "idx": 340,
+   "off": 23893432,
+   "size": 50,
+   "guid": "bfc113fe-ad4b-4f97-9f70-0747369fbeba",
+   "type": 2,
+   "attr": 0,
+   "state": 248,
+   "pad": false,
+   "name": "",
+   "secs": [
+    {
+     "type": 25,
+     "size": 26,
+     "hdr": 4
+    }
+   ],
+   "file": "340_T02_bfc113fe_bfc113fe-ad4b-4f97-9f70-0747369fbeba.raw"
+  }
+ ]
+}

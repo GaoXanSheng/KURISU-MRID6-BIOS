@@ -1,0 +1,61 @@
+name: Sync inputs from KURISU-MRID6-23-BIOS
+
+# 把私有主仓库的 inputs/custom_ui、inputs/FV、inputs/Config.yml 镜像到本仓库同路径（增/删/改都跟随主仓库）。
+# 主仓库是私有的，本仓库自带的 GITHUB_TOKEN 读不到它，需要 MAIN_REPO_KEY（主仓库的只读 Deploy key 私钥）。
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # UTC 02:00 = 北京时间 10:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-inputs
+  cancel-in-progress: true
+
+env:
+  MAIN_REPO_SSH: git@github.com:GaoXanSheng/KURISU-MRID6-23-BIOS.git
+  SYNC_PATHS: inputs/custom_ui inputs/FV inputs/Config.yml
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up SSH key for main repo
+        env:
+          MAIN_REPO_KEY: ${{ secrets.MAIN_REPO_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$MAIN_REPO_KEY" > ~/.ssh/main_repo_key
+          chmod 600 ~/.ssh/main_repo_key
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > ~/.ssh/known_hosts
+          echo "GIT_SSH_COMMAND=ssh -i ~/.ssh/main_repo_key -o IdentitiesOnly=yes -o UserKnownHostsFile=~/.ssh/known_hosts" >> "$GITHUB_ENV"
+
+      - name: Sparse-clone main repo
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse "$MAIN_REPO_SSH" "$RUNNER_TEMP/main-repo"
+          git -C "$RUNNER_TEMP/main-repo" sparse-checkout set $SYNC_PATHS
+
+      - name: Mirror into inputs/
+        run: |
+          for p in $SYNC_PATHS; do rm -rf "$p"; done
+          mkdir -p inputs
+          for p in $SYNC_PATHS; do cp -a "$RUNNER_TEMP/main-repo/$p" "$p"; done
+          git add -A -- $SYNC_PATHS
+
+      - name: Commit and push
+        run: |
+          if git diff --cached --quiet; then
+            echo "已是最新，无需同步"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "inputs: 同步主仓库 KURISU-MRID6-23-BIOS 的 custom_ui 与 FV"
+          git push
