@@ -8,7 +8,12 @@
 > 蛟龙16PRO 2023 第三方BIOS
 
 **KURISU-MRID6-BIOS** 面对 R9 平台的第三方BIOS维护：[技术原理](docs/技术原理.md)
+## 支持项目开发
 
+如果你认可 KURISU-MRID6-BIOS 项目，
+欢迎通过爱发电支持后续开发与维护。
+
+[![爱发电](https://img.shields.io/badge/爱发电-支持项目开发-E60012?style=for-the-badge)](https://ifdian.net/a/GaoXuShenG)
 <table>
   <tr>
     <td align="center" width="50%"><img src="./images/20261204-233314.png" alt="主页" /><br /><sub>主页</sub></td>
