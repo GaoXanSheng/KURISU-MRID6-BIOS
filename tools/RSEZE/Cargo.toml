@@ -1,0 +1,24 @@
+[package]
+name = "rseze"
+version = "0.1.0"
+edition = "2021"
+description = "RS-EZE: firmware volume editor for Insyde H2O images"
+
+[[bin]]
+name = "rseze"
+path = "src/main.rs"
+
+[lib]
+name = "rseze"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+lzma-rs = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+
+[profile.release]
+opt-level = 2

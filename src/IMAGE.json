@@ -1,0 +1,36 @@
+{
+  "base": "inputs/base/Crisis.fd",
+  "base_size": 35576984,
+  "payload_offset": 1965712,
+  "payload_length": 33554432,
+  "volumes": [
+    {
+      "index": 0,
+      "off": 18742928,
+      "len": 331776,
+      "kind": "raw",
+      "path": "FV00.bin"
+    },
+    {
+      "index": 1,
+      "off": 19254928,
+      "len": 6291456,
+      "kind": "ffs",
+      "path": "FV01"
+    },
+    {
+      "index": 2,
+      "off": 33422992,
+      "len": 1048576,
+      "kind": "raw",
+      "path": "FV02.bin"
+    },
+    {
+      "index": 3,
+      "off": 34471568,
+      "len": 1048576,
+      "kind": "raw",
+      "path": "FV03.bin"
+    }
+  ]
+}

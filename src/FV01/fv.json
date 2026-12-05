@@ -1,0 +1,3420 @@
+{
+  "index": 1,
+  "hdr_len": 72,
+  "attr": 327423,
+  "fs_guid": "5473c07a-3dcb-4dca-bd6f-1e9689e7349a",
+  "inner_off": 4096,
+  "inner_len": 23896064,
+  "entries": [
+    {
+      "guid": "fc510ee7-ffdc-11d4-bd41-0080c73c8881",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 72,
+      "size": 140,
+      "pad": false,
+      "file": "000_T02_fc510ee7_fc510ee7-ffdc-11d4-bd41-0080c73c8881.ffs"
+    },
+    {
+      "guid": "b8192ead-cb81-4712-ac86-ca44d1b19265",
+      "typ": 7,
+      "state": 248,
+      "name": "DisableUsbSmiMode",
+      "off": 216,
+      "size": 1562,
+      "pad": false,
+      "file": "001_T07_DisableUsbSmiMode_b8192ead-cb81-4712-ac86-ca44d1b19265.ffs"
+    },
+    {
+      "guid": "d6a2cb7f-6a18-4e2f-b43b-9920a733700a",
+      "typ": 5,
+      "state": 248,
+      "name": "DxeCore",
+      "off": 1784,
+      "size": 83166,
+      "pad": false,
+      "file": "002_T05_DxeCore_d6a2cb7f-6a18-4e2f-b43b-9920a733700a.ffs"
+    },
+    {
+      "guid": "c8339973-a563-4561-b858-d8476f9defc4",
+      "typ": 7,
+      "state": 248,
+      "name": "Metronome",
+      "off": 84952,
+      "size": 1898,
+      "pad": false,
+      "file": "003_T07_Metronome_c8339973-a563-4561-b858-d8476f9defc4.ffs"
+    },
+    {
+      "guid": "b601f8c4-43b7-4784-95b1-f4226cb40cee",
+      "typ": 7,
+      "state": 248,
+      "name": "RuntimeDxe",
+      "off": 86856,
+      "size": 24686,
+      "pad": false,
+      "file": "004_T07_RuntimeDxe_b601f8c4-43b7-4784-95b1-f4226cb40cee.ffs"
+    },
+    {
+      "guid": "f099d67f-71ae-4c36-b2a3-dceb0eb2b7d8",
+      "typ": 7,
+      "state": 248,
+      "name": "WatchdogTimer",
+      "off": 111544,
+      "size": 1830,
+      "pad": false,
+      "file": "005_T07_WatchdogTimer_f099d67f-71ae-4c36-b2a3-dceb0eb2b7d8.ffs"
+    },
+    {
+      "guid": "00160f8d-2b35-4df2-bbe0-b272a8d631f0",
+      "typ": 7,
+      "state": 248,
+      "name": "FirmwarePerformanceDxe",
+      "off": 113376,
+      "size": 6714,
+      "pad": false,
+      "file": "006_T07_FirmwarePerformanceDxe_00160f8d-2b35-4df2-bbe0-b272a8d631f0.ffs"
+    },
+    {
+      "guid": "9b680fce-ad6b-4f3a-b60b-f59899003443",
+      "typ": 7,
+      "state": 248,
+      "name": "DevicePathDxe",
+      "off": 120096,
+      "size": 42498,
+      "pad": false,
+      "file": "007_T07_DevicePathDxe_9b680fce-ad6b-4f3a-b60b-f59899003443.ffs"
+    },
+    {
+      "guid": "13ac6dd0-73d0-11d4-b06b-00aa00bd6de7",
+      "typ": 7,
+      "state": 248,
+      "name": "EbcDxe",
+      "off": 162600,
+      "size": 14230,
+      "pad": false,
+      "file": "008_T07_EbcDxe_13ac6dd0-73d0-11d4-b06b-00aa00bd6de7.ffs"
+    },
+    {
+      "guid": "2fa2a6da-11d5-4dc3-999a-749648b03c56",
+      "typ": 7,
+      "state": 248,
+      "name": "PiSmmIpl",
+      "off": 176832,
+      "size": 32910,
+      "pad": false,
+      "file": "009_T07_PiSmmIpl_2fa2a6da-11d5-4dc3-999a-749648b03c56.ffs"
+    },
+    {
+      "guid": "e94f54cd-81eb-47ed-aec3-856f5dc157a9",
+      "typ": 13,
+      "state": 248,
+      "name": "PiSmmCore",
+      "off": 209744,
+      "size": 53314,
+      "pad": false,
+      "file": "010_T0D_PiSmmCore_e94f54cd-81eb-47ed-aec3-856f5dc157a9.ffs"
+    },
+    {
+      "guid": "79cd78d8-6edc-4978-bd02-3299c387ab17",
+      "typ": 10,
+      "state": 248,
+      "name": "StatusCodeHandlerSmm",
+      "off": 263064,
+      "size": 20646,
+      "pad": false,
+      "file": "011_T0A_StatusCodeHandlerSmm_79cd78d8-6edc-4978-bd02-3299c387ab17.ffs"
+    },
+    {
+      "guid": "044310ab-77fd-402a-af1a-87d4120e7329",
+      "typ": 10,
+      "state": 248,
+      "name": "FirmwarePerformanceSmm",
+      "off": 283712,
+      "size": 28842,
+      "pad": false,
+      "file": "012_T0A_FirmwarePerformanceSmm_044310ab-77fd-402a-af1a-87d4120e7329.ffs"
+    },
+    {
+      "guid": "2d59f041-53a4-40d0-a6cd-844dc0dfef17",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmS3SaveState",
+      "off": 312560,
+      "size": 32922,
+      "pad": false,
+      "file": "013_T0A_SmmS3SaveState_2d59f041-53a4-40d0-a6cd-844dc0dfef17.ffs"
+    },
+    {
+      "guid": "33fb3535-f15e-4c17-b303-5eb94595ecb6",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmLockBox",
+      "off": 345488,
+      "size": 28802,
+      "pad": false,
+      "file": "014_T0A_SmmLockBox_33fb3535-f15e-4c17-b303-5eb94595ecb6.ffs"
+    },
+    {
+      "guid": "51ccf399-4fdf-4e55-a45b-e123f84d456a",
+      "typ": 7,
+      "state": 248,
+      "name": "ConPlatformDxe",
+      "off": 374296,
+      "size": 11406,
+      "pad": false,
+      "file": "015_T07_ConPlatformDxe_51ccf399-4fdf-4e55-a45b-e123f84d456a.ffs"
+    },
+    {
+      "guid": "79e4a61c-ed73-4312-94fe-e3e7563362a9",
+      "typ": 7,
+      "state": 248,
+      "name": "PrintDxe",
+      "off": 385704,
+      "size": 7642,
+      "pad": false,
+      "file": "016_T07_PrintDxe_79e4a61c-ed73-4312-94fe-e3e7563362a9.ffs"
+    },
+    {
+      "guid": "6b38f7b4-ad98-40e9-9093-aca2b5a253c4",
+      "typ": 7,
+      "state": 248,
+      "name": "DiskIoDxe",
+      "off": 393352,
+      "size": 8002,
+      "pad": false,
+      "file": "017_T07_DiskIoDxe_6b38f7b4-ad98-40e9-9093-aca2b5a253c4.ffs"
+    },
+    {
+      "guid": "8faad0a7-02b4-432f-8f5c-b880965d8b41",
+      "typ": 7,
+      "state": 248,
+      "name": "SmmCommunicationBufferDxe",
+      "off": 401360,
+      "size": 1578,
+      "pad": false,
+      "file": "018_T07_SmmCommunicationBufferDxe_8faad0a7-02b4-432f-8f5c-b880965d8b41.ffs"
+    },
+    {
+      "guid": "e622443c-284e-4b47-a984-fd66b482dac0",
+      "typ": 7,
+      "state": 248,
+      "name": "BootManagerPolicyDxe",
+      "off": 402944,
+      "size": 10714,
+      "pad": false,
+      "file": "019_T07_BootManagerPolicyDxe_e622443c-284e-4b47-a984-fd66b482dac0.ffs"
+    },
+    {
+      "guid": "c10194e7-deb2-4af4-9eee-bffde4d7d4c7",
+      "typ": 7,
+      "state": 248,
+      "name": "TimestampDxe",
+      "off": 413664,
+      "size": 1906,
+      "pad": false,
+      "file": "020_T07_TimestampDxe_c10194e7-deb2-4af4-9eee-bffde4d7d4c7.ffs"
+    },
+    {
+      "guid": "1a1e4886-9517-440e-9fde-3be44cee2136",
+      "typ": 7,
+      "state": 248,
+      "name": "CpuDxe",
+      "off": 415576,
+      "size": 87290,
+      "pad": false,
+      "file": "021_T07_CpuDxe_1a1e4886-9517-440e-9fde-3be44cee2136.ffs"
+    },
+    {
+      "guid": "a19b1fe7-c1bc-49f8-875f-54a5d542443f",
+      "typ": 7,
+      "state": 248,
+      "name": "CpuIo2Dxe",
+      "off": 502872,
+      "size": 2394,
+      "pad": false,
+      "file": "022_T07_CpuIo2Dxe_a19b1fe7-c1bc-49f8-875f-54a5d542443f.ffs"
+    },
+    {
+      "guid": "a47ee2d8-f60e-42fd-8e58-7bd65ee4c29b",
+      "typ": 10,
+      "state": 248,
+      "name": "CpuIo2Smm",
+      "off": 505272,
+      "size": 24702,
+      "pad": false,
+      "file": "023_T0A_CpuIo2Smm_a47ee2d8-f60e-42fd-8e58-7bd65ee4c29b.ffs"
+    },
+    {
+      "guid": "a3ff0ef5-0c28-42f5-b544-8c7de1e80014",
+      "typ": 10,
+      "state": 248,
+      "name": "PiSmmCpuDxeSmm",
+      "off": 529976,
+      "size": 86190,
+      "pad": false,
+      "file": "024_T0A_PiSmmCpuDxeSmm_a3ff0ef5-0c28-42f5-b544-8c7de1e80014.ffs"
+    },
+    {
+      "guid": "4d2e57ee-0e3f-44dd-93c4-d3b57e96945d",
+      "typ": 7,
+      "state": 248,
+      "name": "CpuS3DataDxe",
+      "off": 616168,
+      "size": 2962,
+      "pad": false,
+      "file": "025_T07_CpuS3DataDxe_4d2e57ee-0e3f-44dd-93c4-d3b57e96945d.ffs"
+    },
+    {
+      "guid": "e21f35a8-42ff-4050-82d6-93f7cdfa7073",
+      "typ": 10,
+      "state": 248,
+      "name": "PiSmmCommunicationSmm",
+      "off": 619136,
+      "size": 24742,
+      "pad": false,
+      "file": "026_T0A_PiSmmCommunicationSmm_e21f35a8-42ff-4050-82d6-93f7cdfa7073.ffs"
+    },
+    {
+      "guid": "b981a835-6ee8-4f4c-ae0b-210aa0bfbf01",
+      "typ": 7,
+      "state": 248,
+      "name": "RngDxe",
+      "off": 643880,
+      "size": 5158,
+      "pad": false,
+      "file": "027_T07_RngDxe_b981a835-6ee8-4f4c-ae0b-210aa0bfbf01.ffs"
+    },
+    {
+      "guid": "961578fe-b6b7-44c3-af35-6bc705cd2b1f",
+      "typ": 7,
+      "state": 248,
+      "name": "Fat",
+      "off": 649040,
+      "size": 28118,
+      "pad": false,
+      "file": "028_T07_Fat_961578fe-b6b7-44c3-af35-6bc705cd2b1f.ffs"
+    },
+    {
+      "guid": "cb4ce667-ed8d-4a66-b437-ea6a970f2e48",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmResetSystem",
+      "off": 677160,
+      "size": 28846,
+      "pad": false,
+      "file": "029_T0A_SmmResetSystem_cb4ce667-ed8d-4a66-b437-ea6a970f2e48.ffs"
+    },
+    {
+      "guid": "ad92822b-30c8-49b1-8af3-63ccdf19b07f",
+      "typ": 12,
+      "state": 248,
+      "name": "DxeSmmIoLibSmm",
+      "off": 706008,
+      "size": 20642,
+      "pad": false,
+      "file": "030_T0C_DxeSmmIoLibSmm_ad92822b-30c8-49b1-8af3-63ccdf19b07f.ffs"
+    },
+    {
+      "guid": "d93ce3d8-a7eb-4730-8c8e-cc466a9ecc3c",
+      "typ": 7,
+      "state": 248,
+      "name": "ReportStatusCodeRouterRuntimeDxe",
+      "off": 726656,
+      "size": 28826,
+      "pad": false,
+      "file": "031_T07_ReportStatusCodeRouterRuntimeDxe_d93ce3d8-a7eb-4730-8c8e-cc466a9ecc3c.ffs"
+    },
+    {
+      "guid": "7c380900-1b96-4615-978e-89e02e2c89d0",
+      "typ": 7,
+      "state": 248,
+      "name": "DebugDriverDxe",
+      "off": 755488,
+      "size": 6070,
+      "pad": false,
+      "file": "032_T07_DebugDriverDxe_7c380900-1b96-4615-978e-89e02e2c89d0.ffs"
+    },
+    {
+      "guid": "80cf7257-87ab-47f9-a3fe-d50b76d89541",
+      "typ": 12,
+      "state": 248,
+      "name": "PcdSmmDxe",
+      "off": 761560,
+      "size": 104372,
+      "pad": false,
+      "file": "033_T0C_PcdSmmDxe_80cf7257-87ab-47f9-a3fe-d50b76d89541.ffs"
+    },
+    {
+      "guid": "76504df8-9d28-4099-8ec8-5a67cbe886b0",
+      "typ": 7,
+      "state": 248,
+      "name": "EsataBootControlDxe",
+      "off": 865936,
+      "size": 22950,
+      "pad": false,
+      "file": "034_T07_EsataBootControlDxe_76504df8-9d28-4099-8ec8-5a67cbe886b0.ffs"
+    },
+    {
+      "guid": "a6885402-d022-4b0e-a509-4711b90f2a39",
+      "typ": 10,
+      "state": 248,
+      "name": "ReportStatusCodeRouterSmm",
+      "off": 888888,
+      "size": 28830,
+      "pad": false,
+      "file": "035_T0A_ReportStatusCodeRouterSmm_a6885402-d022-4b0e-a509-4711b90f2a39.ffs"
+    },
+    {
+      "guid": "378d7b65-8da9-4773-b6e4-a47826a833e1",
+      "typ": 7,
+      "state": 248,
+      "name": "PcRtc",
+      "off": 917720,
+      "size": 28806,
+      "pad": false,
+      "file": "036_T07_PcRtc_378d7b65-8da9-4773-b6e4-a47826a833e1.ffs"
+    },
+    {
+      "guid": "4ac99a7c-1dcf-4a51-8f06-5eedfe8a8864",
+      "typ": 12,
+      "state": 248,
+      "name": "CryptoServiceRuntimeDxe",
+      "off": 946528,
+      "size": 217230,
+      "pad": false,
+      "file": "037_T0C_CryptoServiceRuntimeDxe_4ac99a7c-1dcf-4a51-8f06-5eedfe8a8864.ffs"
+    },
+    {
+      "guid": "ad416ce3-a483-45b1-94c2-4b4e4d575562",
+      "typ": 7,
+      "state": 248,
+      "name": "TcgMor",
+      "off": 1163760,
+      "size": 20078,
+      "pad": false,
+      "file": "038_T07_TcgMor_ad416ce3-a483-45b1-94c2-4b4e4d575562.ffs"
+    },
+    {
+      "guid": "8376bdca-5e03-4735-951a-4a74141e5886",
+      "typ": 7,
+      "state": 248,
+      "name": "TrEEConfigDxe",
+      "off": 1183840,
+      "size": 12282,
+      "pad": false,
+      "file": "039_T07_TrEEConfigDxe_8376bdca-5e03-4735-951a-4a74141e5886.ffs"
+    },
+    {
+      "guid": "3d64f384-ca32-42c6-a629-42a494b2cb4a",
+      "typ": 7,
+      "state": 248,
+      "name": "TpmCapsuleDxe",
+      "off": 1196128,
+      "size": 20822,
+      "pad": false,
+      "file": "040_T07_TpmCapsuleDxe_3d64f384-ca32-42c6-a629-42a494b2cb4a.ffs"
+    },
+    {
+      "guid": "a5683620-7998-4bb2-a377-1c1e31e1e215",
+      "typ": 7,
+      "state": 248,
+      "name": "TcgDxe",
+      "off": 1216952,
+      "size": 19494,
+      "pad": false,
+      "file": "041_T07_TcgDxe_a5683620-7998-4bb2-a377-1c1e31e1e215.ffs"
+    },
+    {
+      "guid": "96107c8e-9490-4767-9d0d-5590f1f6e1fc",
+      "typ": 7,
+      "state": 248,
+      "name": "PhysicalPresenceDxe",
+      "off": 1236448,
+      "size": 33306,
+      "pad": false,
+      "file": "042_T07_PhysicalPresenceDxe_96107c8e-9490-4767-9d0d-5590f1f6e1fc.ffs"
+    },
+    {
+      "guid": "42293093-76b9-4482-8c02-3befdea9b35d",
+      "typ": 10,
+      "state": 248,
+      "name": "TcgSmm",
+      "off": 1269760,
+      "size": 25702,
+      "pad": false,
+      "file": "043_T0A_TcgSmm_42293093-76b9-4482-8c02-3befdea9b35d.ffs"
+    },
+    {
+      "guid": "2892389c-fbe9-43d7-b9fc-6c5d90d18456",
+      "typ": 12,
+      "state": 248,
+      "name": "TisDxe",
+      "off": 1295464,
+      "size": 24702,
+      "pad": false,
+      "file": "044_T0C_TisDxe_2892389c-fbe9-43d7-b9fc-6c5d90d18456.ffs"
+    },
+    {
+      "guid": "fdff263d-5f68-4591-87ba-b768f445a9af",
+      "typ": 7,
+      "state": 248,
+      "name": "Tcg2Dxe",
+      "off": 1320168,
+      "size": 40354,
+      "pad": false,
+      "file": "045_T07_Tcg2Dxe_fdff263d-5f68-4591-87ba-b768f445a9af.ffs"
+    },
+    {
+      "guid": "edb396e3-2ddc-4396-bca5-1202d3005aea",
+      "typ": 7,
+      "state": 248,
+      "name": "Tcg2PhysicalPresenceDxe",
+      "off": 1360528,
+      "size": 44498,
+      "pad": false,
+      "file": "046_T07_Tcg2PhysicalPresenceDxe_edb396e3-2ddc-4396-bca5-1202d3005aea.ffs"
+    },
+    {
+      "guid": "44a20657-10b8-4049-a148-acd8812af257",
+      "typ": 10,
+      "state": 248,
+      "name": "Tcg2Smm",
+      "off": 1405032,
+      "size": 34863,
+      "pad": false,
+      "file": "047_T0A_Tcg2Smm_44a20657-10b8-4049-a148-acd8812af257.ffs"
+    },
+    {
+      "guid": "2707e46d-dbd7-41c2-9c04-c9fdb8bad86c",
+      "typ": 7,
+      "state": 248,
+      "name": "JpegDecoderDxe",
+      "off": 1439896,
+      "size": 20726,
+      "pad": false,
+      "file": "048_T07_JpegDecoderDxe_2707e46d-dbd7-41c2-9c04-c9fdb8bad86c.ffs"
+    },
+    {
+      "guid": "adcca887-5330-414a-81a1-5b578146a397",
+      "typ": 7,
+      "state": 248,
+      "name": "TgaDecoderDxe",
+      "off": 1460624,
+      "size": 9202,
+      "pad": false,
+      "file": "049_T07_TgaDecoderDxe_adcca887-5330-414a-81a1-5b578146a397.ffs"
+    },
+    {
+      "guid": "a8f634a5-28f1-4456-a9d5-7e24b99bdb65",
+      "typ": 7,
+      "state": 248,
+      "name": "PcxDecoderDxe",
+      "off": 1469832,
+      "size": 8274,
+      "pad": false,
+      "file": "050_T07_PcxDecoderDxe_a8f634a5-28f1-4456-a9d5-7e24b99bdb65.ffs"
+    },
+    {
+      "guid": "1353de63-b74a-4bef-80fd-2c5cfa83040b",
+      "typ": 7,
+      "state": 248,
+      "name": "GifDecoderDxe",
+      "off": 1478112,
+      "size": 14418,
+      "pad": false,
+      "file": "051_T07_GifDecoderDxe_1353de63-b74a-4bef-80fd-2c5cfa83040b.ffs"
+    },
+    {
+      "guid": "a9f634a5-29f1-4456-a9d5-6e24b88bdb65",
+      "typ": 7,
+      "state": 248,
+      "name": "BmpDecoderDxe",
+      "off": 1492536,
+      "size": 10066,
+      "pad": false,
+      "file": "052_T07_BmpDecoderDxe_a9f634a5-29f1-4456-a9d5-6e24b88bdb65.ffs"
+    },
+    {
+      "guid": "c1d5258b-f61a-4c02-9293-a005beb3eaa1",
+      "typ": 7,
+      "state": 248,
+      "name": "PngDecoderDxe",
+      "off": 1502608,
+      "size": 26130,
+      "pad": false,
+      "file": "053_T07_PngDecoderDxe_c1d5258b-f61a-4c02-9293-a005beb3eaa1.ffs"
+    },
+    {
+      "guid": "fc5c7020-1a48-4198-9be2-ead5abc8cf2f",
+      "typ": 7,
+      "state": 248,
+      "name": "BdsDxe",
+      "off": 1528744,
+      "size": 236394,
+      "pad": false,
+      "file": "054_T07_BdsDxe_fc5c7020-1a48-4198-9be2-ead5abc8cf2f.ffs"
+    },
+    {
+      "guid": "2d6bb83d-84a2-404a-b4ca-3e7ac0efb3d2",
+      "typ": 7,
+      "state": 248,
+      "name": "BootOptionPolicyDxe",
+      "off": 1765144,
+      "size": 15078,
+      "pad": false,
+      "file": "055_T07_BootOptionPolicyDxe_2d6bb83d-84a2-404a-b4ca-3e7ac0efb3d2.ffs"
+    },
+    {
+      "guid": "4c862fc6-0e54-4e36-8c8f-ff6f3167951f",
+      "typ": 12,
+      "state": 248,
+      "name": "FaultTolerantWriteLiteDxe",
+      "off": 1780224,
+      "size": 37082,
+      "pad": false,
+      "file": "056_T0C_FaultTolerantWriteLiteDxe_4c862fc6-0e54-4e36-8c8f-ff6f3167951f.ffs"
+    },
+    {
+      "guid": "cbd2e4d5-7068-4ff5-b462-9822b4ad8d60",
+      "typ": 12,
+      "state": 248,
+      "name": "VariableRuntimeDxe",
+      "off": 1817312,
+      "size": 98562,
+      "pad": false,
+      "file": "057_T0C_VariableRuntimeDxe_cbd2e4d5-7068-4ff5-b462-9822b4ad8d60.ffs"
+    },
+    {
+      "guid": "0872e0a5-6d38-4567-964c-7a3b48053a4f",
+      "typ": 7,
+      "state": 248,
+      "name": "FdmInitDxe",
+      "off": 1915880,
+      "size": 16206,
+      "pad": false,
+      "file": "058_T07_FdmInitDxe_0872e0a5-6d38-4567-964c-7a3b48053a4f.ffs"
+    },
+    {
+      "guid": "760f874e-b8cb-405e-aa32-a46ae2f3d680",
+      "typ": 7,
+      "state": 248,
+      "name": "VariableDefaultUpdate",
+      "off": 1932088,
+      "size": 12486,
+      "pad": false,
+      "file": "059_T07_VariableDefaultUpdate_760f874e-b8cb-405e-aa32-a46ae2f3d680.ffs"
+    },
+    {
+      "guid": "f80697e9-7fd6-4665-8646-88e33ef71dfc",
+      "typ": 7,
+      "state": 248,
+      "name": "SecurityStubDxe",
+      "off": 1944576,
+      "size": 51274,
+      "pad": false,
+      "file": "060_T07_SecurityStubDxe_f80697e9-7fd6-4665-8646-88e33ef71dfc.ffs"
+    },
+    {
+      "guid": "22fbd744-ca98-4f6d-9882-954201312da0",
+      "typ": 7,
+      "state": 248,
+      "name": "H2OVarCheckRuntimeDxe",
+      "off": 1995856,
+      "size": 24726,
+      "pad": false,
+      "file": "061_T07_H2OVarCheckRuntimeDxe_22fbd744-ca98-4f6d-9882-954201312da0.ffs"
+    },
+    {
+      "guid": "ad608272-d07f-4964-801e-7bd3b7888652",
+      "typ": 7,
+      "state": 248,
+      "name": "MonotonicCounterRuntimeDxe",
+      "off": 2020584,
+      "size": 24754,
+      "pad": false,
+      "file": "062_T07_MonotonicCounterRuntimeDxe_ad608272-d07f-4964-801e-7bd3b7888652.ffs"
+    },
+    {
+      "guid": "9622e42c-8e38-4a08-9e8f-54f784652f6b",
+      "typ": 7,
+      "state": 248,
+      "name": "AcpiSupportDxe",
+      "off": 2045344,
+      "size": 27126,
+      "pad": false,
+      "file": "063_T07_AcpiSupportDxe_9622e42c-8e38-4a08-9e8f-54f784652f6b.ffs"
+    },
+    {
+      "guid": "cb933912-df8f-4305-b1f9-7b44fa11395c",
+      "typ": 7,
+      "state": 248,
+      "name": "AcpiPlatform",
+      "off": 2072472,
+      "size": 19934,
+      "pad": false,
+      "file": "064_T07_AcpiPlatform_cb933912-df8f-4305-b1f9-7b44fa11395c.ffs"
+    },
+    {
+      "guid": "fa20568b-548b-4b2b-81ef-1ba08d4a3cec",
+      "typ": 7,
+      "state": 248,
+      "name": "BootScriptExecutorDxe",
+      "off": 2092408,
+      "size": 65926,
+      "pad": false,
+      "file": "065_T07_BootScriptExecutorDxe_fa20568b-548b-4b2b-81ef-1ba08d4a3cec.ffs"
+    },
+    {
+      "guid": "bdce85bb-fbaa-4f4e-9264-501a2c249581",
+      "typ": 7,
+      "state": 248,
+      "name": "S3SaveStateDxe",
+      "off": 2158336,
+      "size": 13130,
+      "pad": false,
+      "file": "066_T07_S3SaveStateDxe_bdce85bb-fbaa-4f4e-9264-501a2c249581.ffs"
+    },
+    {
+      "guid": "2bded685-f733-455f-a840-43a22b791fb3",
+      "typ": 7,
+      "state": 248,
+      "name": "AcpiS3SaveDxe",
+      "off": 2171472,
+      "size": 9626,
+      "pad": false,
+      "file": "067_T07_AcpiS3SaveDxe_2bded685-f733-455f-a840-43a22b791fb3.ffs"
+    },
+    {
+      "guid": "b8e62775-bb0a-43f0-a843-5be8b14f8ccd",
+      "typ": 7,
+      "state": 248,
+      "name": "BootGraphicsResourceTableDxe",
+      "off": 2181104,
+      "size": 18346,
+      "pad": false,
+      "file": "068_T07_BootGraphicsResourceTableDxe_b8e62775-bb0a-43f0-a843-5be8b14f8ccd.ffs"
+    },
+    {
+      "guid": "ed92eae0-c31c-4824-8802-35595efa8287",
+      "typ": 7,
+      "state": 248,
+      "name": "WpbtDxe",
+      "off": 2199456,
+      "size": 7646,
+      "pad": false,
+      "file": "069_T07_WpbtDxe_ed92eae0-c31c-4824-8802-35595efa8287.ffs"
+    },
+    {
+      "guid": "6903a447-cb4f-45f6-89a2-7e7e2f9ee14c",
+      "typ": 7,
+      "state": 248,
+      "name": "InstallMsdm",
+      "off": 2207104,
+      "size": 11222,
+      "pad": false,
+      "file": "070_T07_InstallMsdm_6903a447-cb4f-45f6-89a2-7e7e2f9ee14c.ffs"
+    },
+    {
+      "guid": "f56e697b-3ef8-471d-3ef8-6b6636a6f2f8",
+      "typ": 7,
+      "state": 248,
+      "name": "InstallWsmtDxe",
+      "off": 2218328,
+      "size": 6730,
+      "pad": false,
+      "file": "071_T07_InstallWsmtDxe_f56e697b-3ef8-471d-3ef8-6b6636a6f2f8.ffs"
+    },
+    {
+      "guid": "b147cd7e-17d3-4d66-ab39-472b1da659c1",
+      "typ": 7,
+      "state": 248,
+      "name": "UefiTableDxe",
+      "off": 2225064,
+      "size": 7014,
+      "pad": false,
+      "file": "072_T07_UefiTableDxe_b147cd7e-17d3-4d66-ab39-472b1da659c1.ffs"
+    },
+    {
+      "guid": "3dc82376-637b-40a6-a8fc-a565417f2c38",
+      "typ": 7,
+      "state": 248,
+      "name": "Ps2KeyboardDxe",
+      "off": 2232080,
+      "size": 21294,
+      "pad": false,
+      "file": "073_T07_Ps2KeyboardDxe_3dc82376-637b-40a6-a8fc-a565417f2c38.ffs"
+    },
+    {
+      "guid": "202a2b0e-9a31-4812-b291-8747df152439",
+      "typ": 7,
+      "state": 248,
+      "name": "Ps2MouseDxe",
+      "off": 2253376,
+      "size": 14534,
+      "pad": false,
+      "file": "074_T07_Ps2MouseDxe_202a2b0e-9a31-4812-b291-8747df152439.ffs"
+    },
+    {
+      "guid": "93b80004-9fb3-11d4-9a3a-0090273fc14d",
+      "typ": 7,
+      "state": 248,
+      "name": "PciBusDxe",
+      "off": 2267912,
+      "size": 65186,
+      "pad": false,
+      "file": "075_T07_PciBusDxe_93b80004-9fb3-11d4-9a3a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "93b80003-9fb3-11d4-9a3a-0090273fc14d",
+      "typ": 7,
+      "state": 248,
+      "name": "IsaSerialDxe",
+      "off": 2333104,
+      "size": 17546,
+      "pad": false,
+      "file": "076_T07_IsaSerialDxe_93b80003-9fb3-11d4-9a3a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "3acc966d-8e33-45c6-b4fe-62724bcd15a9",
+      "typ": 12,
+      "state": 248,
+      "name": "AhciBusDxe",
+      "off": 2350656,
+      "size": 86268,
+      "pad": false,
+      "file": "077_T0C_AhciBusDxe_3acc966d-8e33-45c6-b4fe-62724bcd15a9.ffs"
+    },
+    {
+      "guid": "5be3bdf4-53cf-46a3-a6a9-73c34a6e5ee3",
+      "typ": 12,
+      "state": 248,
+      "name": "NvmExpressDxe",
+      "off": 2436928,
+      "size": 73886,
+      "pad": false,
+      "file": "078_T0C_NvmExpressDxe_5be3bdf4-53cf-46a3-a6a9-73c34a6e5ee3.ffs"
+    },
+    {
+      "guid": "bdfe430e-8f2a-4db0-9991-6f856594777e",
+      "typ": 12,
+      "state": 248,
+      "name": "EhciDxe",
+      "off": 2510816,
+      "size": 53390,
+      "pad": false,
+      "file": "079_T0C_EhciDxe_bdfe430e-8f2a-4db0-9991-6f856594777e.ffs"
+    },
+    {
+      "guid": "356c2b12-3124-4451-bf66-b502d88a0074",
+      "typ": 12,
+      "state": 248,
+      "name": "XhciDxe",
+      "off": 2564208,
+      "size": 61582,
+      "pad": false,
+      "file": "080_T0C_XhciDxe_356c2b12-3124-4451-bf66-b502d88a0074.ffs"
+    },
+    {
+      "guid": "31fd7eaf-80a7-435e-8e0a-3f185f8667dd",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbCoreDxe",
+      "off": 2625792,
+      "size": 57586,
+      "pad": false,
+      "file": "081_T0C_UsbCoreDxe_31fd7eaf-80a7-435e-8e0a-3f185f8667dd.ffs"
+    },
+    {
+      "guid": "240612b7-a063-11d4-9a3a-0090273fc14d",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbBusDxe",
+      "off": 2683384,
+      "size": 53394,
+      "pad": false,
+      "file": "082_T0C_UsbBusDxe_240612b7-a063-11d4-9a3a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "b40612b9-a063-11d4-9a3a-0090273fc14d",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbBotDxe",
+      "off": 2736784,
+      "size": 24722,
+      "pad": false,
+      "file": "083_T0C_UsbBotDxe_b40612b9-a063-11d4-9a3a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "a3527d16-e6cc-42f5-badb-bf3de177742b",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbCbiDxe",
+      "off": 2761512,
+      "size": 24722,
+      "pad": false,
+      "file": "084_T0C_UsbCbiDxe_a3527d16-e6cc-42f5-badb-bf3de177742b.ffs"
+    },
+    {
+      "guid": "9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e",
+      "typ": 7,
+      "state": 248,
+      "name": "UsbMassStorageDxe",
+      "off": 2786240,
+      "size": 17426,
+      "pad": false,
+      "file": "085_T07_UsbMassStorageDxe_9fb4b4a7-42c0-4bcd-8540-9bcc6711f83e.ffs"
+    },
+    {
+      "guid": "2d2e62cf-9ecf-43b7-8219-94e7fc713dfe",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbKbDxe",
+      "off": 2803672,
+      "size": 53466,
+      "pad": false,
+      "file": "086_T0C_UsbKbDxe_2d2e62cf-9ecf-43b7-8219-94e7fc713dfe.ffs"
+    },
+    {
+      "guid": "2d2e62aa-9ecf-43b7-8219-94e7fc713dfe",
+      "typ": 12,
+      "state": 248,
+      "name": "UsbMouseDxe",
+      "off": 2857144,
+      "size": 41110,
+      "pad": false,
+      "file": "087_T0C_UsbMouseDxe_2d2e62aa-9ecf-43b7-8219-94e7fc713dfe.ffs"
+    },
+    {
+      "guid": "47f48c99-cb23-4cf8-9d7d-ce7c86ef22a3",
+      "typ": 7,
+      "state": 248,
+      "name": "UsbTouchPanelDxe",
+      "off": 2898256,
+      "size": 18274,
+      "pad": false,
+      "file": "088_T07_UsbTouchPanelDxe_47f48c99-cb23-4cf8-9d7d-ce7c86ef22a3.ffs"
+    },
+    {
+      "guid": "bdfe5faa-2a35-44bb-b17a-8084d4e2b9e9",
+      "typ": 12,
+      "state": 248,
+      "name": "FvbServicesRuntimeDxe",
+      "off": 2916536,
+      "size": 45246,
+      "pad": false,
+      "file": "089_T0C_FvbServicesRuntimeDxe_bdfe5faa-2a35-44bb-b17a-8084d4e2b9e9.ffs"
+    },
+    {
+      "guid": "74d936fa-d8bd-4633-b64d-6424bdd23d24",
+      "typ": 12,
+      "state": 248,
+      "name": "FwBlockServiceSmm",
+      "off": 2961784,
+      "size": 37030,
+      "pad": false,
+      "file": "090_T0C_FwBlockServiceSmm_74d936fa-d8bd-4633-b64d-6424bdd23d24.ffs"
+    },
+    {
+      "guid": "b0c2372b-9393-4cbc-9caf-53913c9dce29",
+      "typ": 7,
+      "state": 248,
+      "name": "FlashDeviceFvbRuntimeDxe",
+      "off": 2998816,
+      "size": 41118,
+      "pad": false,
+      "file": "091_T07_FlashDeviceFvbRuntimeDxe_b0c2372b-9393-4cbc-9caf-53913c9dce29.ffs"
+    },
+    {
+      "guid": "1967dd9b-b72c-4328-8c80-d4acfc83fdf8",
+      "typ": 7,
+      "state": 248,
+      "name": "PciHotPlugDxe",
+      "off": 3039936,
+      "size": 12022,
+      "pad": false,
+      "file": "092_T07_PciHotPlugDxe_1967dd9b-b72c-4328-8c80-d4acfc83fdf8.ffs"
+    },
+    {
+      "guid": "4fb2ce1f-1a3a-42e3-bd0c-7b84f954189a",
+      "typ": 10,
+      "state": 248,
+      "name": "AcpiCallbacksSmm",
+      "off": 3051960,
+      "size": 24754,
+      "pad": false,
+      "file": "093_T0A_AcpiCallbacksSmm_4fb2ce1f-1a3a-42e3-bd0c-7b84f954189a.ffs"
+    },
+    {
+      "guid": "06b5947e-ff53-457d-98bc-c5abc777fd5a",
+      "typ": 7,
+      "state": 248,
+      "name": "SetupMouseDxe",
+      "off": 3076720,
+      "size": 132266,
+      "pad": false,
+      "file": "094_T07_SetupMouseDxe_06b5947e-ff53-457d-98bc-c5abc777fd5a.ffs"
+    },
+    {
+      "guid": "27beda18-ae2b-43c2-af6b-74952441de28",
+      "typ": 7,
+      "state": 248,
+      "name": "MonitorKeyDxe",
+      "off": 3208992,
+      "size": 9446,
+      "pad": false,
+      "file": "095_T07_MonitorKeyDxe_27beda18-ae2b-43c2-af6b-74952441de28.ffs"
+    },
+    {
+      "guid": "cc1baa36-11eb-45cc-9adc-7565e273ac70",
+      "typ": 12,
+      "state": 248,
+      "name": "PnpSmm",
+      "off": 3218440,
+      "size": 45218,
+      "pad": false,
+      "file": "096_T0C_PnpSmm_cc1baa36-11eb-45cc-9adc-7565e273ac70.ffs"
+    },
+    {
+      "guid": "6069277b-246b-45d5-bd6d-81820e10c11f",
+      "typ": 10,
+      "state": 248,
+      "name": "CommonSmiCallBackSmm",
+      "off": 3263664,
+      "size": 24762,
+      "pad": false,
+      "file": "097_T0A_CommonSmiCallBackSmm_6069277b-246b-45d5-bd6d-81820e10c11f.ffs"
+    },
+    {
+      "guid": "f9d88642-0737-49bc-81b5-6889cd57d9ea",
+      "typ": 7,
+      "state": 248,
+      "name": "SmbiosDxe",
+      "off": 3288432,
+      "size": 89026,
+      "pad": false,
+      "file": "098_T07_SmbiosDxe_f9d88642-0737-49bc-81b5-6889cd57d9ea.ffs"
+    },
+    {
+      "guid": "d27fed59-abb4-4fed-bead-2a878c7e4a7e",
+      "typ": 7,
+      "state": 248,
+      "name": "SmbiosMeasurementDxe",
+      "off": 3377464,
+      "size": 9942,
+      "pad": false,
+      "file": "099_T07_SmbiosMeasurementDxe_d27fed59-abb4-4fed-bead-2a878c7e4a7e.ffs"
+    },
+    {
+      "guid": "348c4d62-bfbd-4882-9ece-c80bb1c4783b",
+      "typ": 7,
+      "state": 248,
+      "name": "HiiDatabase",
+      "off": 3387408,
+      "size": 107630,
+      "pad": false,
+      "file": "100_T07_HiiDatabase_348c4d62-bfbd-4882-9ece-c80bb1c4783b.ffs"
+    },
+    {
+      "guid": "68b09391-751f-46ff-a4d6-71b8502f52ab",
+      "typ": 7,
+      "state": 248,
+      "name": "KeyboardLayoutDxe",
+      "off": 3495040,
+      "size": 10686,
+      "pad": false,
+      "file": "101_T07_KeyboardLayoutDxe_68b09391-751f-46ff-a4d6-71b8502f52ab.ffs"
+    },
+    {
+      "guid": "e8571188-00c1-4ed4-b14e-e38451351ec4",
+      "typ": 12,
+      "state": 248,
+      "name": "HddPassword",
+      "off": 3505728,
+      "size": 98702,
+      "pad": false,
+      "file": "102_T0C_HddPassword_e8571188-00c1-4ed4-b14e-e38451351ec4.ffs"
+    },
+    {
+      "guid": "42fcb444-b881-49d8-a6e9-5a1695fc9f3e",
+      "typ": 12,
+      "state": 248,
+      "name": "SysPassword",
+      "off": 3604432,
+      "size": 45318,
+      "pad": false,
+      "file": "103_T0C_SysPassword_42fcb444-b881-49d8-a6e9-5a1695fc9f3e.ffs"
+    },
+    {
+      "guid": "70d57d67-7f05-494d-a014-b75d7345b700",
+      "typ": 12,
+      "state": 248,
+      "name": "StorageSecurityCommandDxe",
+      "off": 3649752,
+      "size": 45202,
+      "pad": false,
+      "file": "104_T0C_StorageSecurityCommandDxe_70d57d67-7f05-494d-a014-b75d7345b700.ffs"
+    },
+    {
+      "guid": "9c452f5c-6200-4aa6-8068-f44b4f36d41e",
+      "typ": 7,
+      "state": 248,
+      "name": "H2OKeyDescDxe",
+      "off": 3694960,
+      "size": 14098,
+      "pad": false,
+      "file": "105_T07_H2OKeyDescDxe_9c452f5c-6200-4aa6-8068-f44b4f36d41e.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 3709064,
+      "size": 96,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "531aed6e-3dee-45eb-8df1-b70adb1f885d",
+      "typ": 7,
+      "state": 248,
+      "name": "TrueTypeDecoderDxe",
+      "off": 3709160,
+      "size": 76274,
+      "pad": false,
+      "file": "106_T07_TrueTypeDecoderDxe_531aed6e-3dee-45eb-8df1-b70adb1f885d.ffs"
+    },
+    {
+      "guid": "cd3bafb6-50fb-4fe8-8e4e-ab74d2c1a600",
+      "typ": 7,
+      "state": 248,
+      "name": "EnglishDxe",
+      "off": 3785440,
+      "size": 12102,
+      "pad": false,
+      "file": "107_T07_EnglishDxe_cd3bafb6-50fb-4fe8-8e4e-ab74d2c1a600.ffs"
+    },
+    {
+      "guid": "38a0ec22-fbe7-4911-8bc1-176e0d6c1dbd",
+      "typ": 7,
+      "state": 248,
+      "name": "IsaAcpiDxe",
+      "off": 3797544,
+      "size": 18402,
+      "pad": false,
+      "file": "108_T07_IsaAcpiDxe_38a0ec22-fbe7-4911-8bc1-176e0d6c1dbd.ffs"
+    },
+    {
+      "guid": "408edcec-cf6d-477c-a5a8-b4844e3de281",
+      "typ": 7,
+      "state": 248,
+      "name": "ConSplitterDxe",
+      "off": 3815952,
+      "size": 37070,
+      "pad": false,
+      "file": "109_T07_ConSplitterDxe_408edcec-cf6d-477c-a5a8-b4844e3de281.ffs"
+    },
+    {
+      "guid": "cccb0c28-4b24-11d5-9a5a-0090273fc14d",
+      "typ": 7,
+      "state": 248,
+      "name": "GraphicsConsoleDxe",
+      "off": 3853024,
+      "size": 24790,
+      "pad": false,
+      "file": "110_T07_GraphicsConsoleDxe_cccb0c28-4b24-11d5-9a5a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "b5f33fb5-66d5-4901-baf1-f0c774fc6588",
+      "typ": 7,
+      "state": 248,
+      "name": "VgaDriverPolicyDxe",
+      "off": 3877816,
+      "size": 8502,
+      "pad": false,
+      "file": "111_T07_VgaDriverPolicyDxe_b5f33fb5-66d5-4901-baf1-f0c774fc6588.ffs"
+    },
+    {
+      "guid": "2818256a-6bdb-4871-993c-95315854012e",
+      "typ": 7,
+      "state": 248,
+      "name": "EdidOverrideDxe",
+      "off": 3886320,
+      "size": 9230,
+      "pad": false,
+      "file": "112_T07_EdidOverrideDxe_2818256a-6bdb-4871-993c-95315854012e.ffs"
+    },
+    {
+      "guid": "1fa1f39e-feff-4aae-bd7b-38a070a3b609",
+      "typ": 7,
+      "state": 248,
+      "name": "PartitionDxe",
+      "off": 3895552,
+      "size": 16586,
+      "pad": false,
+      "file": "113_T07_PartitionDxe_1fa1f39e-feff-4aae-bd7b-38a070a3b609.ffs"
+    },
+    {
+      "guid": "eec9bc9a-2907-4d59-8b86-d1ec67de62e1",
+      "typ": 7,
+      "state": 248,
+      "name": "GenericMemoryTestDxe",
+      "off": 3912144,
+      "size": 15170,
+      "pad": false,
+      "file": "114_T07_GenericMemoryTestDxe_eec9bc9a-2907-4d59-8b86-d1ec67de62e1.ffs"
+    },
+    {
+      "guid": "b7358beb-6a52-4d50-98f9-7edd70b4b320",
+      "typ": 7,
+      "state": 248,
+      "name": "CommonPciPlatformDxe",
+      "off": 3927320,
+      "size": 18598,
+      "pad": false,
+      "file": "115_T07_CommonPciPlatformDxe_b7358beb-6a52-4d50-98f9-7edd70b4b320.ffs"
+    },
+    {
+      "guid": "c7d4f4e3-daea-40b0-8846-f4caf3135ce8",
+      "typ": 7,
+      "state": 248,
+      "name": "BiosProtectDxe",
+      "off": 3945920,
+      "size": 24978,
+      "pad": false,
+      "file": "116_T07_BiosProtectDxe_c7d4f4e3-daea-40b0-8846-f4caf3135ce8.ffs"
+    },
+    {
+      "guid": "c7ea9f94-1547-44f0-863f-563eae79e1c0",
+      "typ": 10,
+      "state": 248,
+      "name": "TianoCompressSmm",
+      "off": 3970904,
+      "size": 41102,
+      "pad": false,
+      "file": "117_T0A_TianoCompressSmm_c7ea9f94-1547-44f0-863f-563eae79e1c0.ffs"
+    },
+    {
+      "guid": "0541150c-e33b-4daf-a263-02e4bb4bf1cf",
+      "typ": 7,
+      "state": 248,
+      "name": "SecurityErrorHandlingDxe",
+      "off": 4012008,
+      "size": 4010,
+      "pad": false,
+      "file": "118_T07_SecurityErrorHandlingDxe_0541150c-e33b-4daf-a263-02e4bb4bf1cf.ffs"
+    },
+    {
+      "guid": "6b1ab225-2e47-4a61-8ff5-b8ea42ee3ea8",
+      "typ": 7,
+      "state": 248,
+      "name": "SecureFlashDxe",
+      "off": 4016024,
+      "size": 36526,
+      "pad": false,
+      "file": "119_T07_SecureFlashDxe_6b1ab225-2e47-4a61-8ff5-b8ea42ee3ea8.ffs"
+    },
+    {
+      "guid": "9f4f421c-ce02-42c1-92fb-cf26c52b9526",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 4052552,
+      "size": 853,
+      "pad": false,
+      "file": "120_T02_9f4f421c_9f4f421c-ce02-42c1-92fb-cf26c52b9526.ffs"
+    },
+    {
+      "guid": "42857f0a-13f2-4b21-8a23-53d3f714b840",
+      "typ": 7,
+      "state": 248,
+      "name": "CapsuleRuntimeDxe",
+      "off": 4053408,
+      "size": 245974,
+      "pad": false,
+      "file": "121_T07_CapsuleRuntimeDxe_42857f0a-13f2-4b21-8a23-53d3f714b840.ffs"
+    },
+    {
+      "guid": "043df38f-32e1-4893-911f-37a7fe91f723",
+      "typ": 7,
+      "state": 248,
+      "name": "CapsuleProcessorDxe",
+      "off": 4299384,
+      "size": 58166,
+      "pad": false,
+      "file": "122_T07_CapsuleProcessorDxe_043df38f-32e1-4893-911f-37a7fe91f723.ffs"
+    },
+    {
+      "guid": "3bd2ed18-9d72-4208-9d8a-4be274e6ed69",
+      "typ": 9,
+      "state": 248,
+      "name": "CapsuleUpdateApp",
+      "off": 4357552,
+      "size": 44242,
+      "pad": false,
+      "file": "123_T09_CapsuleUpdateApp_3bd2ed18-9d72-4208-9d8a-4be274e6ed69.ffs"
+    },
+    {
+      "guid": "ff626da9-17ee-4949-a8b8-b10fa0044e9f",
+      "typ": 7,
+      "state": 248,
+      "name": "EsrtFmpDxe",
+      "off": 4401800,
+      "size": 2958,
+      "pad": false,
+      "file": "124_T07_EsrtFmpDxe_ff626da9-17ee-4949-a8b8-b10fa0044e9f.ffs"
+    },
+    {
+      "guid": "13863f79-d94b-4205-bb0f-e4e06aaa5a4e",
+      "typ": 7,
+      "state": 248,
+      "name": "DelayUefiRaidOprom",
+      "off": 4404760,
+      "size": 17122,
+      "pad": false,
+      "file": "125_T07_DelayUefiRaidOprom_13863f79-d94b-4205-bb0f-e4e06aaa5a4e.ffs"
+    },
+    {
+      "guid": "4b28e4c7-ff36-4e10-93cf-a82159e777c5",
+      "typ": 7,
+      "state": 248,
+      "name": "ResetSystemRuntimeDxe",
+      "off": 4421888,
+      "size": 28802,
+      "pad": false,
+      "file": "126_T07_ResetSystemRuntimeDxe_4b28e4c7-ff36-4e10-93cf-a82159e777c5.ffs"
+    },
+    {
+      "guid": "a2811523-56ba-4765-a1ac-ad36f1920aa1",
+      "typ": 7,
+      "state": 248,
+      "name": "StringTransformDxe",
+      "off": 4450696,
+      "size": 17266,
+      "pad": false,
+      "file": "127_T07_StringTransformDxe_a2811523-56ba-4765-a1ac-ad36f1920aa1.ffs"
+    },
+    {
+      "guid": "3935b0a1-a182-4887-bc56-675528e78877",
+      "typ": 9,
+      "state": 248,
+      "name": "SetupUtilityApp",
+      "off": 4467968,
+      "size": 10798,
+      "pad": false,
+      "file": "128_T09_SetupUtilityApp_3935b0a1-a182-4887-bc56-675528e78877.ffs"
+    },
+    {
+      "guid": "847bc3fe-b974-446d-9449-5ad5412e993b",
+      "typ": 7,
+      "state": 248,
+      "name": "BootManagerDxe",
+      "off": 4478768,
+      "size": 122578,
+      "pad": false,
+      "file": "129_T07_BootManagerDxe_847bc3fe-b974-446d-9449-5ad5412e993b.ffs"
+    },
+    {
+      "guid": "167cc1f7-f4ab-46cc-8773-6278056c14eb",
+      "typ": 7,
+      "state": 248,
+      "name": "BootMaintDxe",
+      "off": 4601352,
+      "size": 490246,
+      "pad": false,
+      "file": "130_T07_BootMaintDxe_167cc1f7-f4ab-46cc-8773-6278056c14eb.ffs"
+    },
+    {
+      "guid": "e4ed28fd-13c1-40c4-b55a-c5260771a2cf",
+      "typ": 7,
+      "state": 248,
+      "name": "DeviceManagerDxe",
+      "off": 5091600,
+      "size": 403362,
+      "pad": false,
+      "file": "131_T07_DeviceManagerDxe_e4ed28fd-13c1-40c4-b55a-c5260771a2cf.ffs"
+    },
+    {
+      "guid": "ebf8ed7c-0dd1-4787-84f1-f48d537dcacf",
+      "typ": 7,
+      "state": 248,
+      "name": "DriverHealthManagerDxe",
+      "off": 5494968,
+      "size": 21082,
+      "pad": false,
+      "file": "132_T07_DriverHealthManagerDxe_ebf8ed7c-0dd1-4787-84f1-f48d537dcacf.ffs"
+    },
+    {
+      "guid": "5f53f1de-e647-425d-8b59-2ddee19e8c76",
+      "typ": 7,
+      "state": 248,
+      "name": "SecureBootMgrDxe",
+      "off": 5516056,
+      "size": 107254,
+      "pad": false,
+      "file": "133_T07_SecureBootMgrDxe_5f53f1de-e647-425d-8b59-2ddee19e8c76.ffs"
+    },
+    {
+      "guid": "931f77d1-10fe-48bf-ab72-773d389e3faa",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 5623312,
+      "size": 1001178,
+      "pad": false,
+      "file": "134_T02_931f77d1_931f77d1-10fe-48bf-ab72-773d389e3faa.ffs"
+    },
+    {
+      "guid": "771f77d1-13af-48bf-2584-773d389e33ca",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 6624496,
+      "size": 27757,
+      "pad": false,
+      "file": "135_T02_771f77d1_771f77d1-13af-48bf-2584-773d389e33ca.ffs"
+    },
+    {
+      "guid": "96dce314-3628-4256-a02e-3b10c61d85fd",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 6652256,
+      "size": 42206,
+      "pad": false,
+      "file": "136_T02_96dce314_96dce314-3628-4256-a02e-3b10c61d85fd.ffs"
+    },
+    {
+      "guid": "931f00d1-10fe-48bf-ab72-773d389e3fda",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 6694464,
+      "size": 33264,
+      "pad": false,
+      "file": "137_T02_931f00d1_931f00d1-10fe-48bf-ab72-773d389e3fda.ffs"
+    },
+    {
+      "guid": "2132d258-dcb6-42e9-a243-064a9568d512",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 6727728,
+      "size": 66492,
+      "pad": false,
+      "file": "138_T02_2132d258_2132d258-dcb6-42e9-a243-064a9568d512.ffs"
+    },
+    {
+      "guid": "eca2ae9e-7594-4901-871c-449da1a11660",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cDxe",
+      "off": 6794224,
+      "size": 16766,
+      "pad": false,
+      "file": "139_T07_I2cDxe_eca2ae9e-7594-4901-871c-449da1a11660.ffs"
+    },
+    {
+      "guid": "69f04f6e-bccf-45f8-894e-2c68088f94ff",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cKbDxe",
+      "off": 6810992,
+      "size": 21954,
+      "pad": false,
+      "file": "140_T07_I2cKbDxe_69f04f6e-bccf-45f8-894e-2c68088f94ff.ffs"
+    },
+    {
+      "guid": "220e57c8-4e71-493f-91b8-0f7f820a1da2",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cMouseDxe",
+      "off": 6832952,
+      "size": 15110,
+      "pad": false,
+      "file": "141_T07_I2cMouseDxe_220e57c8-4e71-493f-91b8-0f7f820a1da2.ffs"
+    },
+    {
+      "guid": "03068297-dda5-4ccd-bbfa-7e09ae025177",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cTouchPanelDxe",
+      "off": 6848064,
+      "size": 17746,
+      "pad": false,
+      "file": "142_T07_I2cTouchPanelDxe_03068297-dda5-4ccd-bbfa-7e09ae025177.ffs"
+    },
+    {
+      "guid": "87c2106e-8790-459d-bd44-2ef32a68c3f9",
+      "typ": 10,
+      "state": 248,
+      "name": "IhisiServicesSmm",
+      "off": 6865816,
+      "size": 82114,
+      "pad": false,
+      "file": "143_T0A_IhisiServicesSmm_87c2106e-8790-459d-bd44-2ef32a68c3f9.ffs"
+    },
+    {
+      "guid": "a8913ec1-c00c-4c3a-a245-077c0ca35738",
+      "typ": 12,
+      "state": 248,
+      "name": "AspmOverrideDxe",
+      "off": 6947936,
+      "size": 28814,
+      "pad": false,
+      "file": "144_T0C_AspmOverrideDxe_a8913ec1-c00c-4c3a-a245-077c0ca35738.ffs"
+    },
+    {
+      "guid": "240612b5-a063-11d4-9a3a-0090273fc14d",
+      "typ": 7,
+      "state": 248,
+      "name": "IsaBusDxe",
+      "off": 6976752,
+      "size": 12866,
+      "pad": false,
+      "file": "145_T07_IsaBusDxe_240612b5-a063-11d4-9a3a-0090273fc14d.ffs"
+    },
+    {
+      "guid": "53bcc14f-c24f-434c-b294-8ed2d4cc1860",
+      "typ": 7,
+      "state": 248,
+      "name": "DataHubDxe",
+      "off": 6989624,
+      "size": 7918,
+      "pad": false,
+      "file": "146_T07_DataHubDxe_53bcc14f-c24f-434c-b294-8ed2d4cc1860.ffs"
+    },
+    {
+      "guid": "ca515306-00ce-4032-874e-11b755ff6866",
+      "typ": 7,
+      "state": 248,
+      "name": "DataHubStdErrDxe",
+      "off": 6997544,
+      "size": 1466,
+      "pad": false,
+      "file": "147_T07_DataHubStdErrDxe_ca515306-00ce-4032-874e-11b755ff6866.ffs"
+    },
+    {
+      "guid": "e503ca98-b63e-4592-9bcd-5a4452355134",
+      "typ": 12,
+      "state": 248,
+      "name": "SmmResourceCheckDxe",
+      "off": 6999016,
+      "size": 24726,
+      "pad": false,
+      "file": "148_T0C_SmmResourceCheckDxe_e503ca98-b63e-4592-9bcd-5a4452355134.ffs"
+    },
+    {
+      "guid": "6a0f22e8-69ee-4f1c-9336-69863fd96ee9",
+      "typ": 12,
+      "state": 248,
+      "name": "SecurityEventDxe",
+      "off": 7023744,
+      "size": 49454,
+      "pad": false,
+      "file": "149_T0C_SecurityEventDxe_6a0f22e8-69ee-4f1c-9336-69863fd96ee9.ffs"
+    },
+    {
+      "guid": "0e8b5f41-6845-484d-8d53-efa3174d0a0c",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 7073200,
+      "size": 2966469,
+      "pad": false,
+      "file": "150_T02_0e8b5f41_0e8b5f41-6845-484d-8d53-efa3174d0a0c.ffs"
+    },
+    {
+      "guid": "a2760074-ed4c-4719-8382-c942cbf16d85",
+      "typ": 7,
+      "state": 248,
+      "name": "DisplayTypeDxe",
+      "off": 10039672,
+      "size": 2358,
+      "pad": false,
+      "file": "151_T07_DisplayTypeDxe_a2760074-ed4c-4719-8382-c942cbf16d85.ffs"
+    },
+    {
+      "guid": "6ad37609-a9f9-4587-9023-7820e10f5b7a",
+      "typ": 7,
+      "state": 248,
+      "name": "HiiLayoutPkgDxe",
+      "off": 10042032,
+      "size": 8046,
+      "pad": false,
+      "file": "152_T07_HiiLayoutPkgDxe_6ad37609-a9f9-4587-9023-7820e10f5b7a.ffs"
+    },
+    {
+      "guid": "9e5daeb4-4b91-4466-9ebe-81c7e4401e6d",
+      "typ": 7,
+      "state": 248,
+      "name": "H2OFormBrowserDxe",
+      "off": 10050080,
+      "size": 214494,
+      "pad": false,
+      "file": "153_T07_H2OFormBrowserDxe_9e5daeb4-4b91-4466-9ebe-81c7e4401e6d.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 10264576,
+      "size": 104,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "a622ab73-1e7f-43c8-a465-0d5b267f1a37",
+      "typ": 7,
+      "state": 248,
+      "name": "MicrowindowsDxe",
+      "off": 10264680,
+      "size": 60330,
+      "pad": false,
+      "file": "154_T07_MicrowindowsDxe_a622ab73-1e7f-43c8-a465-0d5b267f1a37.ffs"
+    },
+    {
+      "guid": "7b3f16be-79cd-4a78-a27e-b329b1df500d",
+      "typ": 7,
+      "state": 248,
+      "name": "H2ODisplayEngineLocalMetroDxe",
+      "off": 10325016,
+      "size": 3323162,
+      "pad": false,
+      "file": "155_T07_H2ODisplayEngineLocalMetroDxe_7b3f16be-79cd-4a78-a27e-b329b1df500d.ffs"
+    },
+    {
+      "guid": "11bfbeb0-fe77-4362-84fb-4f961e7bb2ed",
+      "typ": 7,
+      "state": 248,
+      "name": "H2OFormDialogDxe",
+      "off": 13648184,
+      "size": 81442,
+      "pad": false,
+      "file": "156_T07_H2OFormDialogDxe_11bfbeb0-fe77-4362-84fb-4f961e7bb2ed.ffs"
+    },
+    {
+      "guid": "c613ec78-63ed-4b93-acd4-54b3d4ccc268",
+      "typ": 7,
+      "state": 248,
+      "name": "NetworkLockerDxe",
+      "off": 13729632,
+      "size": 8334,
+      "pad": false,
+      "file": "157_T07_NetworkLockerDxe_c613ec78-63ed-4b93-acd4-54b3d4ccc268.ffs"
+    },
+    {
+      "guid": "9c7ccb02-9154-4864-9e4b-dc0487e37660",
+      "typ": 7,
+      "state": 248,
+      "name": "DhcpDummyDxe",
+      "off": 13737968,
+      "size": 16714,
+      "pad": false,
+      "file": "158_T07_DhcpDummyDxe_9c7ccb02-9154-4864-9e4b-dc0487e37660.ffs"
+    },
+    {
+      "guid": "f0f1588e-9028-4eb8-8031-f233b48ea0b7",
+      "typ": 7,
+      "state": 248,
+      "name": "PxeDummyDxe",
+      "off": 13754688,
+      "size": 31702,
+      "pad": false,
+      "file": "159_T07_PxeDummyDxe_f0f1588e-9028-4eb8-8031-f233b48ea0b7.ffs"
+    },
+    {
+      "guid": "a2f436ea-a127-4ef8-957c-8048606ff670",
+      "typ": 7,
+      "state": 248,
+      "name": "SnpDxe",
+      "off": 13786392,
+      "size": 27038,
+      "pad": false,
+      "file": "160_T07_SnpDxe_a2f436ea-a127-4ef8-957c-8048606ff670.ffs"
+    },
+    {
+      "guid": "a210f973-229d-4f4d-aa37-9895e6c9eaba",
+      "typ": 7,
+      "state": 248,
+      "name": "DpcDxe",
+      "off": 13813432,
+      "size": 2646,
+      "pad": false,
+      "file": "161_T07_DpcDxe_a210f973-229d-4f4d-aa37-9895e6c9eaba.ffs"
+    },
+    {
+      "guid": "025bbfc7-e6a9-4b8b-82ad-6815a1aeaf4a",
+      "typ": 7,
+      "state": 248,
+      "name": "MnpDxe",
+      "off": 13816080,
+      "size": 32478,
+      "pad": false,
+      "file": "162_T07_MnpDxe_025bbfc7-e6a9-4b8b-82ad-6815a1aeaf4a.ffs"
+    },
+    {
+      "guid": "9fb1a1f3-3b71-4324-b39a-745cbb015fff",
+      "typ": 7,
+      "state": 248,
+      "name": "Ip4Dxe",
+      "off": 13848560,
+      "size": 73490,
+      "pad": false,
+      "file": "163_T07_Ip4Dxe_9fb1a1f3-3b71-4324-b39a-745cbb015fff.ffs"
+    },
+    {
+      "guid": "6d6963ab-906d-4a65-a7ca-bd40e5d6af2b",
+      "typ": 7,
+      "state": 248,
+      "name": "Udp4Dxe",
+      "off": 13922056,
+      "size": 33790,
+      "pad": false,
+      "file": "164_T07_Udp4Dxe_6d6963ab-906d-4a65-a7ca-bd40e5d6af2b.ffs"
+    },
+    {
+      "guid": "94734718-0bbc-47fb-96a5-ee7a5ae6a2ad",
+      "typ": 7,
+      "state": 248,
+      "name": "Dhcp4Dxe",
+      "off": 13955848,
+      "size": 38306,
+      "pad": false,
+      "file": "165_T07_Dhcp4Dxe_94734718-0bbc-47fb-96a5-ee7a5ae6a2ad.ffs"
+    },
+    {
+      "guid": "dc3641b8-2fa8-4ed3-bc1f-f9962a03454b",
+      "typ": 7,
+      "state": 248,
+      "name": "Mtftp4Dxe",
+      "off": 13994160,
+      "size": 35522,
+      "pad": false,
+      "file": "166_T07_Mtftp4Dxe_dc3641b8-2fa8-4ed3-bc1f-f9962a03454b.ffs"
+    },
+    {
+      "guid": "529d3f93-e8e9-4e73-b1e1-bdf6a9d50113",
+      "typ": 7,
+      "state": 248,
+      "name": "ArpDxe",
+      "off": 14029688,
+      "size": 13182,
+      "pad": false,
+      "file": "167_T07_ArpDxe_529d3f93-e8e9-4e73-b1e1-bdf6a9d50113.ffs"
+    },
+    {
+      "guid": "5bedb5cc-d830-4eb2-8742-2d4cc9b54f2c",
+      "typ": 7,
+      "state": 248,
+      "name": "Ip6Dxe",
+      "off": 14042872,
+      "size": 102418,
+      "pad": false,
+      "file": "168_T07_Ip6Dxe_5bedb5cc-d830-4eb2-8742-2d4cc9b54f2c.ffs"
+    },
+    {
+      "guid": "d912c7bc-f098-4367-92ba-e911083c7b0e",
+      "typ": 7,
+      "state": 248,
+      "name": "Udp6Dxe",
+      "off": 14145296,
+      "size": 33246,
+      "pad": false,
+      "file": "169_T07_Udp6Dxe_d912c7bc-f098-4367-92ba-e911083c7b0e.ffs"
+    },
+    {
+      "guid": "95e3669d-34be-4775-a651-7ea41b69d89e",
+      "typ": 7,
+      "state": 248,
+      "name": "Dhcp6Dxe",
+      "off": 14178544,
+      "size": 38114,
+      "pad": false,
+      "file": "170_T07_Dhcp6Dxe_95e3669d-34be-4775-a651-7ea41b69d89e.ffs"
+    },
+    {
+      "guid": "99f03b99-98d8-49dd-a8d3-3219d0ffe41e",
+      "typ": 7,
+      "state": 248,
+      "name": "Mtftp6Dxe",
+      "off": 14216664,
+      "size": 36546,
+      "pad": false,
+      "file": "171_T07_Mtftp6Dxe_99f03b99-98d8-49dd-a8d3-3219d0ffe41e.ffs"
+    },
+    {
+      "guid": "b95e9fda-26de-48d2-8807-1f9107ac5e3a",
+      "typ": 7,
+      "state": 248,
+      "name": "UefiPxeBcDxe",
+      "off": 14253216,
+      "size": 69802,
+      "pad": false,
+      "file": "172_T07_UefiPxeBcDxe_b95e9fda-26de-48d2-8807-1f9107ac5e3a.ffs"
+    },
+    {
+      "guid": "69125d01-f951-47e9-9583-ef6a27af703e",
+      "typ": 7,
+      "state": 248,
+      "name": "SpiAccessDxe",
+      "off": 14323024,
+      "size": 12594,
+      "pad": false,
+      "file": "173_T07_SpiAccessDxe_69125d01-f951-47e9-9583-ef6a27af703e.ffs"
+    },
+    {
+      "guid": "30add18d-e143-4329-a977-b49a659573ad",
+      "typ": 10,
+      "state": 248,
+      "name": "SpiAccessSmm",
+      "off": 14335624,
+      "size": 37034,
+      "pad": false,
+      "file": "174_T0A_SpiAccessSmm_30add18d-e143-4329-a977-b49a659573ad.ffs"
+    },
+    {
+      "guid": "9b0ff2c0-e245-11e1-8eff-d0df9a35c106",
+      "typ": 7,
+      "state": 248,
+      "name": "ChipsetSvcDxe",
+      "off": 14372664,
+      "size": 40858,
+      "pad": false,
+      "file": "175_T07_ChipsetSvcDxe_9b0ff2c0-e245-11e1-8eff-d0df9a35c106.ffs"
+    },
+    {
+      "guid": "d359de86-0a1b-47bc-95d2-1d1f8fff0ad8",
+      "typ": 10,
+      "state": 248,
+      "name": "ChipsetSvcSmm",
+      "off": 14413528,
+      "size": 28806,
+      "pad": false,
+      "file": "176_T0A_ChipsetSvcSmm_d359de86-0a1b-47bc-95d2-1d1f8fff0ad8.ffs"
+    },
+    {
+      "guid": "fe3542fe-c1d3-4ef8-657c-8048606ff670",
+      "typ": 7,
+      "state": 248,
+      "name": "SetupUtility",
+      "off": 14442336,
+      "size": 2509602,
+      "pad": false,
+      "file": "177_T07_SetupUtility_fe3542fe-c1d3-4ef8-657c-8048606ff670.ffs"
+    },
+    {
+      "guid": "ff189b79-f558-4b6a-8a78-6fcd2b4b0e3c",
+      "typ": 7,
+      "state": 248,
+      "name": "FrontPageDxe",
+      "off": 16951944,
+      "size": 1957634,
+      "pad": false,
+      "file": "178_T07_FrontPageDxe_ff189b79-f558-4b6a-8a78-6fcd2b4b0e3c.ffs"
+    },
+    {
+      "guid": "ec2beeca-e84a-445b-869b-f7a73c96f58a",
+      "typ": 7,
+      "state": 248,
+      "name": "LegacyRegion2Dxe",
+      "off": 18909584,
+      "size": 5790,
+      "pad": false,
+      "file": "179_T07_LegacyRegion2Dxe_ec2beeca-e84a-445b-869b-f7a73c96f58a.ffs"
+    },
+    {
+      "guid": "2383608e-c6d0-4e3e-858d-45dfac3543d5",
+      "typ": 7,
+      "state": 248,
+      "name": "PciHostBridge",
+      "off": 18915376,
+      "size": 32086,
+      "pad": false,
+      "file": "180_T07_PciHostBridge_2383608e-c6d0-4e3e-858d-45dfac3543d5.ffs"
+    },
+    {
+      "guid": "c4700dab-41b6-4fdf-ccaa-e39736fff2ba",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cPlatformSpecificDxe",
+      "off": 18947464,
+      "size": 4442,
+      "pad": false,
+      "file": "181_T07_I2cPlatformSpecificDxe_c4700dab-41b6-4fdf-ccaa-e39736fff2ba.ffs"
+    },
+    {
+      "guid": "440c38b7-ed16-49ea-9669-317ef906635d",
+      "typ": 7,
+      "state": 248,
+      "name": "I2cMasterDxe",
+      "off": 18951912,
+      "size": 12662,
+      "pad": false,
+      "file": "182_T07_I2cMasterDxe_440c38b7-ed16-49ea-9669-317ef906635d.ffs"
+    },
+    {
+      "guid": "3d2f8940-a850-4543-b294-9b0bd0e750c7",
+      "typ": 7,
+      "state": 248,
+      "name": "HstiDxe",
+      "off": 18964576,
+      "size": 13754,
+      "pad": false,
+      "file": "183_T07_HstiDxe_3d2f8940-a850-4543-b294-9b0bd0e750c7.ffs"
+    },
+    {
+      "guid": "0325b5a1-0937-4a4f-b8af-ec3f80ee6b35",
+      "typ": 7,
+      "state": 248,
+      "name": "SataControllerLite",
+      "off": 18978336,
+      "size": 10578,
+      "pad": false,
+      "file": "184_T07_SataControllerLite_0325b5a1-0937-4a4f-b8af-ec3f80ee6b35.ffs"
+    },
+    {
+      "guid": "84d4ad5b-1702-442e-bdd8-57e1196111e5",
+      "typ": 7,
+      "state": 248,
+      "name": "SmmAccessDxe2",
+      "off": 18988920,
+      "size": 7814,
+      "pad": false,
+      "file": "185_T07_SmmAccessDxe2_84d4ad5b-1702-442e-bdd8-57e1196111e5.ffs"
+    },
+    {
+      "guid": "12aedbea-392d-4e2a-8789-5f6dc6b23661",
+      "typ": 7,
+      "state": 248,
+      "name": "OemBadgingSupportDxe",
+      "off": 18996736,
+      "size": 17530,
+      "pad": false,
+      "file": "186_T07_OemBadgingSupportDxe_12aedbea-392d-4e2a-8789-5f6dc6b23661.ffs"
+    },
+    {
+      "guid": "f11757e2-1d21-47bb-9e07-04c60da00eca",
+      "typ": 7,
+      "state": 248,
+      "name": "UnexpectedIrqWA",
+      "off": 19014272,
+      "size": 1078,
+      "pad": false,
+      "file": "187_T07_UnexpectedIrqWA_f11757e2-1d21-47bb-9e07-04c60da00eca.ffs"
+    },
+    {
+      "guid": "7b7b65b6-e350-4139-8fe4-665772d32a47",
+      "typ": 10,
+      "state": 248,
+      "name": "IhisiSmm",
+      "off": 19015352,
+      "size": 49330,
+      "pad": false,
+      "file": "188_T0A_IhisiSmm_7b7b65b6-e350-4139-8fe4-665772d32a47.ffs"
+    },
+    {
+      "guid": "e4d932f4-31c9-4075-8fa3-4030f7eb767a",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmPlatform",
+      "off": 19064688,
+      "size": 28874,
+      "pad": false,
+      "file": "189_T0A_SmmPlatform_e4d932f4-31c9-4075-8fa3-4030f7eb767a.ffs"
+    },
+    {
+      "guid": "7e374e25-8e01-4fee-87f2-390c23c606cd",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19093568,
+      "size": 33031,
+      "pad": false,
+      "file": "190_T02_7e374e25_7e374e25-8e01-4fee-87f2-390c23c606cd.ffs"
+    },
+    {
+      "guid": "94edd12a-419b-447f-9434-9b3b70783903",
+      "typ": 7,
+      "state": 248,
+      "name": "DxePlatform",
+      "off": 19126600,
+      "size": 22698,
+      "pad": false,
+      "file": "191_T07_DxePlatform_94edd12a-419b-447f-9434-9b3b70783903.ffs"
+    },
+    {
+      "guid": "a94b6fba-bb07-4a98-8749-a860d6eb7724",
+      "typ": 7,
+      "state": 248,
+      "name": "LegacyBiosPlatformHookDxe",
+      "off": 19149304,
+      "size": 2274,
+      "pad": false,
+      "file": "192_T07_LegacyBiosPlatformHookDxe_a94b6fba-bb07-4a98-8749-a860d6eb7724.ffs"
+    },
+    {
+      "guid": "cfd5d6b3-3c21-4f15-b0e8-088f0128890d",
+      "typ": 10,
+      "state": 248,
+      "name": "OemInt15CallbackSmm",
+      "off": 19151584,
+      "size": 24722,
+      "pad": false,
+      "file": "193_T0A_OemInt15CallbackSmm_cfd5d6b3-3c21-4f15-b0e8-088f0128890d.ffs"
+    },
+    {
+      "guid": "4de67e0a-162c-4999-a5b8-ba0e5d43284c",
+      "typ": 7,
+      "state": 248,
+      "name": "CmosChecksum",
+      "off": 19176312,
+      "size": 1510,
+      "pad": false,
+      "file": "194_T07_CmosChecksum_4de67e0a-162c-4999-a5b8-ba0e5d43284c.ffs"
+    },
+    {
+      "guid": "10c87a4f-4e30-43ca-ae70-20c6713bb3b9",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19177824,
+      "size": 44572,
+      "pad": false,
+      "file": "195_T02_10c87a4f_10c87a4f-4e30-43ca-ae70-20c6713bb3b9.ffs"
+    },
+    {
+      "guid": "a8dafb9b-3529-4e87-8584-ecdb6a5b78b6",
+      "typ": 7,
+      "state": 248,
+      "name": "",
+      "off": 19222400,
+      "size": 82292,
+      "pad": false,
+      "file": "196_T07_a8dafb9b_a8dafb9b-3529-4e87-8584-ecdb6a5b78b6.ffs"
+    },
+    {
+      "guid": "bfeee587-ce44-4906-9964-72f4c5ad7cb7",
+      "typ": 7,
+      "state": 248,
+      "name": "DynamicHotKeyDxe",
+      "off": 19304696,
+      "size": 45250,
+      "pad": false,
+      "file": "197_T07_DynamicHotKeyDxe_bfeee587-ce44-4906-9964-72f4c5ad7cb7.ffs"
+    },
+    {
+      "guid": "2345fb4d-0b26-4a14-aa2e-f7b955154495",
+      "typ": 7,
+      "state": 248,
+      "name": "StibpFeatureDxe",
+      "off": 19349952,
+      "size": 10554,
+      "pad": false,
+      "file": "198_T07_StibpFeatureDxe_2345fb4d-0b26-4a14-aa2e-f7b955154495.ffs"
+    },
+    {
+      "guid": "81e68098-6f95-4ce8-aa8f-a7ffc89e0b9d",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdGopConfigDrvDxe",
+      "off": 19360512,
+      "size": 25626,
+      "pad": false,
+      "file": "199_T07_AmdGopConfigDrvDxe_81e68098-6f95-4ce8-aa8f-a7ffc89e0b9d.ffs"
+    },
+    {
+      "guid": "53ad0657-8a74-4358-9f32-04ab4b5a0b92",
+      "typ": 10,
+      "state": 248,
+      "name": "SecureFlashEspFlagSmm",
+      "off": 19386144,
+      "size": 24726,
+      "pad": false,
+      "file": "200_T0A_SecureFlashEspFlagSmm_53ad0657-8a74-4358-9f32-04ab4b5a0b92.ffs"
+    },
+    {
+      "guid": "1a1e2341-a2fb-42c7-8d17-3073d08eb21d",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19410872,
+      "size": 184,
+      "pad": false,
+      "file": "201_T02_1a1e2341_1a1e2341-a2fb-42c7-8d17-3073d08eb21d.ffs"
+    },
+    {
+      "guid": "dd6569a7-e455-4ee5-b2ba-ecda84acbc99",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19411056,
+      "size": 210,
+      "pad": false,
+      "file": "202_T02_dd6569a7_dd6569a7-e455-4ee5-b2ba-ecda84acbc99.ffs"
+    },
+    {
+      "guid": "a9943829-a25a-4b94-ac0b-99dd37099f76",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19411272,
+      "size": 77,
+      "pad": false,
+      "file": "203_T02_a9943829_a9943829-a25a-4b94-ac0b-99dd37099f76.ffs"
+    },
+    {
+      "guid": "bc05dc37-9da0-4050-9728-f34ddb01e301",
+      "typ": 10,
+      "state": 248,
+      "name": "SpiLockSmi",
+      "off": 19411352,
+      "size": 24794,
+      "pad": false,
+      "file": "204_T0A_SpiLockSmi_bc05dc37-9da0-4050-9728-f34ddb01e301.ffs"
+    },
+    {
+      "guid": "bc05dc37-9da0-4050-9728-f34ddb01e200",
+      "typ": 7,
+      "state": 248,
+      "name": "BiosRegionLockEntry",
+      "off": 19436152,
+      "size": 7538,
+      "pad": false,
+      "file": "205_T07_BiosRegionLockEntry_bc05dc37-9da0-4050-9728-f34ddb01e200.ffs"
+    },
+    {
+      "guid": "697cfa95-b1f2-4ed7-a0d2-7ac6e47b3c99",
+      "typ": 7,
+      "state": 248,
+      "name": "HybridGraphicsDxe",
+      "off": 19443696,
+      "size": 6554,
+      "pad": false,
+      "file": "206_T07_HybridGraphicsDxe_697cfa95-b1f2-4ed7-a0d2-7ac6e47b3c99.ffs"
+    },
+    {
+      "guid": "d684fb08-8b0e-4caf-8cff-1ea386279809",
+      "typ": 12,
+      "state": 248,
+      "name": "HybridGraphicsSmm",
+      "off": 19450256,
+      "size": 20662,
+      "pad": false,
+      "file": "207_T0C_HybridGraphicsSmm_d684fb08-8b0e-4caf-8cff-1ea386279809.ffs"
+    },
+    {
+      "guid": "828c7930-d180-4a11-90a2-cac747b33918",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19470920,
+      "size": 8901,
+      "pad": false,
+      "file": "208_T02_828c7930_828c7930-d180-4a11-90a2-cac747b33918.ffs"
+    },
+    {
+      "guid": "a761fee1-3847-4315-b74b-065762ba1bf5",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19479824,
+      "size": 9326,
+      "pad": false,
+      "file": "209_T02_a761fee1_a761fee1-3847-4315-b74b-065762ba1bf5.ffs"
+    },
+    {
+      "guid": "2d7fcd87-4554-4564-b811-0f9167f782b3",
+      "typ": 7,
+      "state": 248,
+      "name": "OemAcpiPlatform",
+      "off": 19489152,
+      "size": 8510,
+      "pad": false,
+      "file": "210_T07_OemAcpiPlatform_2d7fcd87-4554-4564-b811-0f9167f782b3.ffs"
+    },
+    {
+      "guid": "c26b2dbb-83b2-4af2-bbd7-d4558036de11",
+      "typ": 7,
+      "state": 248,
+      "name": "EcCapsuleDxe",
+      "off": 19497664,
+      "size": 27626,
+      "pad": false,
+      "file": "211_T07_EcCapsuleDxe_c26b2dbb-83b2-4af2-bbd7-d4558036de11.ffs"
+    },
+    {
+      "guid": "38fab09c-2851-444c-9a43-f82725e4671f",
+      "typ": 7,
+      "state": 248,
+      "name": "AcpiDsdtDynamicCpu",
+      "off": 19525296,
+      "size": 15042,
+      "pad": false,
+      "file": "212_T07_AcpiDsdtDynamicCpu_38fab09c-2851-444c-9a43-f82725e4671f.ffs"
+    },
+    {
+      "guid": "0d22d223-e9a7-00c5-be84-3fcaf25ec1a7",
+      "typ": 7,
+      "state": 248,
+      "name": "InstallMadtDxe",
+      "off": 19540344,
+      "size": 14594,
+      "pad": false,
+      "file": "213_T07_InstallMadtDxe_0d22d223-e9a7-00c5-be84-3fcaf25ec1a7.ffs"
+    },
+    {
+      "guid": "53b4bd04-098c-4a11-b65a-a02b33c98c08",
+      "typ": 7,
+      "state": 248,
+      "name": "HSPfTPMAcpi",
+      "off": 19554944,
+      "size": 6034,
+      "pad": false,
+      "file": "214_T07_HSPfTPMAcpi_53b4bd04-098c-4a11-b65a-a02b33c98c08.ffs"
+    },
+    {
+      "guid": "ef96596d-f1d8-4b76-8abe-700e03c1ca74",
+      "typ": 10,
+      "state": 248,
+      "name": "HSPfTPMAcpi",
+      "off": 19560984,
+      "size": 33808,
+      "pad": false,
+      "file": "215_T0A_HSPfTPMAcpi_ef96596d-f1d8-4b76-8abe-700e03c1ca74.ffs"
+    },
+    {
+      "guid": "b0a034cf-41ce-4104-8ed3-4f97e8adb981",
+      "typ": 7,
+      "state": 248,
+      "name": "SioDummyDxe",
+      "off": 19594792,
+      "size": 5954,
+      "pad": false,
+      "file": "216_T07_SioDummyDxe_b0a034cf-41ce-4104-8ed3-4f97e8adb981.ffs"
+    },
+    {
+      "guid": "97a20df5-6f57-4c76-9095-0f6439f8a81c",
+      "typ": 12,
+      "state": 248,
+      "name": "fTPMTisDxe",
+      "off": 19600752,
+      "size": 20630,
+      "pad": false,
+      "file": "217_T0C_fTPMTisDxe_97a20df5-6f57-4c76-9095-0f6439f8a81c.ffs"
+    },
+    {
+      "guid": "2b872b22-6c11-4dfd-994a-96bc13920a43",
+      "typ": 10,
+      "state": 248,
+      "name": "fTPMTcg2Smm",
+      "off": 19621384,
+      "size": 34091,
+      "pad": false,
+      "file": "218_T0A_fTPMTcg2Smm_2b872b22-6c11-4dfd-994a-96bc13920a43.ffs"
+    },
+    {
+      "guid": "f7119829-314a-4e7f-8853-44aa79a7cb43",
+      "typ": 7,
+      "state": 248,
+      "name": "PspFactoryReset",
+      "off": 19655480,
+      "size": 23434,
+      "pad": false,
+      "file": "219_T07_PspFactoryReset_f7119829-314a-4e7f-8853-44aa79a7cb43.ffs"
+    },
+    {
+      "guid": "6ce6b0de-781c-4f6c-b42d-98346c614bec",
+      "typ": 7,
+      "state": 248,
+      "name": "HpetTimerDxe",
+      "off": 19678920,
+      "size": 5158,
+      "pad": false,
+      "file": "220_T07_HpetTimerDxe_6ce6b0de-781c-4f6c-b42d-98346c614bec.ffs"
+    },
+    {
+      "guid": "3da97fde-2261-4cfb-a171-74cd5a9ae279",
+      "typ": 7,
+      "state": 248,
+      "name": "SaveSpdToRomDxe",
+      "off": 19684080,
+      "size": 32942,
+      "pad": false,
+      "file": "221_T07_SaveSpdToRomDxe_3da97fde-2261-4cfb-a171-74cd5a9ae279.ffs"
+    },
+    {
+      "guid": "400b4476-3081-11d6-87ed-00062945c3b9",
+      "typ": 7,
+      "state": 248,
+      "name": "LegacySpeakerDxe",
+      "off": 19717024,
+      "size": 1290,
+      "pad": false,
+      "file": "222_T07_LegacySpeakerDxe_400b4476-3081-11d6-87ed-00062945c3b9.ffs"
+    },
+    {
+      "guid": "96bdea61-c364-4513-b6b3-037e9ad54ce4",
+      "typ": 7,
+      "state": 248,
+      "name": "SetSsidSvidDxe",
+      "off": 19718320,
+      "size": 12122,
+      "pad": false,
+      "file": "223_T07_SetSsidSvidDxe_96bdea61-c364-4513-b6b3-037e9ad54ce4.ffs"
+    },
+    {
+      "guid": "f47f1fd4-5cc1-4cd5-a326-569017e5beb9",
+      "typ": 7,
+      "state": 248,
+      "name": "BldAcpiTableDxe",
+      "off": 19730448,
+      "size": 3416,
+      "pad": false,
+      "file": "224_T07_BldAcpiTableDxe_f47f1fd4-5cc1-4cd5-a326-569017e5beb9.ffs"
+    },
+    {
+      "guid": "dcb0527d-21a1-4407-94c9-f40db3b5a7c0",
+      "typ": 7,
+      "state": 248,
+      "name": "BldDxe",
+      "off": 19733864,
+      "size": 28384,
+      "pad": false,
+      "file": "225_T07_BldDxe_dcb0527d-21a1-4407-94c9-f40db3b5a7c0.ffs"
+    },
+    {
+      "guid": "3d5f72bc-78d9-4083-9fae-fb439b78dbee",
+      "typ": 7,
+      "state": 248,
+      "name": "UcsiDxe",
+      "off": 19762248,
+      "size": 2202,
+      "pad": false,
+      "file": "226_T07_UcsiDxe_3d5f72bc-78d9-4083-9fae-fb439b78dbee.ffs"
+    },
+    {
+      "guid": "fad93433-76b9-4482-4567-3beacea9b35d",
+      "typ": 10,
+      "state": 248,
+      "name": "OemWMISmmCallback",
+      "off": 19764456,
+      "size": 33534,
+      "pad": false,
+      "file": "227_T0A_OemWMISmmCallback_fad93433-76b9-4482-4567-3beacea9b35d.ffs"
+    },
+    {
+      "guid": "641e5d54-c01f-4e17-bbcd-dde2c71d3e88",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 19797992,
+      "size": 4891,
+      "pad": false,
+      "file": "228_T02_641e5d54_641e5d54-c01f-4e17-bbcd-dde2c71d3e88.ffs"
+    },
+    {
+      "guid": "c04ab39d-c1b7-4c50-b8f2-f094fdb66368",
+      "typ": 7,
+      "state": 248,
+      "name": "FactorySettingDxe",
+      "off": 19802888,
+      "size": 5982,
+      "pad": false,
+      "file": "229_T07_FactorySettingDxe_c04ab39d-c1b7-4c50-b8f2-f094fdb66368.ffs"
+    },
+    {
+      "guid": "b60d67c6-9546-4c1d-b1da-681b001c53c0",
+      "typ": 7,
+      "state": 248,
+      "name": "H2OUveConfigUtilDxe",
+      "off": 19808872,
+      "size": 25934,
+      "pad": false,
+      "file": "230_T07_H2OUveConfigUtilDxe_b60d67c6-9546-4c1d-b1da-681b001c53c0.ffs"
+    },
+    {
+      "guid": "3f837872-2a07-4470-b8b7-9ac131360314",
+      "typ": 7,
+      "state": 248,
+      "name": "VariableEditDxe",
+      "off": 19834808,
+      "size": 18178,
+      "pad": false,
+      "file": "231_T07_VariableEditDxe_3f837872-2a07-4470-b8b7-9ac131360314.ffs"
+    },
+    {
+      "guid": "84945a3d-49c8-4059-8f34-6a4532d32a47",
+      "typ": 10,
+      "state": 248,
+      "name": "VariableEditSmm",
+      "off": 19852992,
+      "size": 45246,
+      "pad": false,
+      "file": "232_T0A_VariableEditSmm_84945a3d-49c8-4059-8f34-6a4532d32a47.ffs"
+    },
+    {
+      "guid": "abfe2830-855b-4a98-94d6-eeb23d1ebf45",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdIdsDebugPrintDxe",
+      "off": 19898240,
+      "size": 4446,
+      "pad": false,
+      "file": "233_T07_AmdIdsDebugPrintDxe_abfe2830-855b-4a98-94d6-eeb23d1ebf45.ffs"
+    },
+    {
+      "guid": "e2924584-a0c4-74a0-db89-75645077ab1b",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMemFl1Dxe",
+      "off": 19902688,
+      "size": 1190,
+      "pad": false,
+      "file": "234_T07_AmdMemFl1Dxe_e2924584-a0c4-74a0-db89-75645077ab1b.ffs"
+    },
+    {
+      "guid": "e7fc6bf9-f715-4ae4-b0ff-3b865fadb3d4",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdSocFl1RplDxe",
+      "off": 19903880,
+      "size": 8118,
+      "pad": false,
+      "file": "235_T07_AmdSocFl1RplDxe_e7fc6bf9-f715-4ae4-b0ff-3b865fadb3d4.ffs"
+    },
+    {
+      "guid": "8624f36d-6de0-44c3-8322-74ad419d3a90",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdErrorLogDxe",
+      "off": 19912000,
+      "size": 10426,
+      "pad": false,
+      "file": "236_T07_AmdErrorLogDxe_8624f36d-6de0-44c3-8322-74ad419d3a90.ffs"
+    },
+    {
+      "guid": "023b3aa9-098f-4027-b83f-b6407da06569",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdPspFtpmDxe",
+      "off": 19922432,
+      "size": 7270,
+      "pad": false,
+      "file": "237_T07_AmdPspFtpmDxe_023b3aa9-098f-4027-b83f-b6407da06569.ffs"
+    },
+    {
+      "guid": "851d895c-2212-4d81-8316-18d7c13e5f60",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdHspFtpmDxe",
+      "off": 19929704,
+      "size": 36086,
+      "pad": false,
+      "file": "238_T07_AmdHspFtpmDxe_851d895c-2212-4d81-8316-18d7c13e5f60.ffs"
+    },
+    {
+      "guid": "855d6dc1-9fe8-42e0-9f76-50c2e2dd2e06",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdPspDxeV2Rpl",
+      "off": 19965792,
+      "size": 48722,
+      "pad": false,
+      "file": "239_T07_AmdPspDxeV2Rpl_855d6dc1-9fe8-42e0-9f76-50c2e2dd2e06.ffs"
+    },
+    {
+      "guid": "cc5e5c20-2a43-4886-b6f8-b164877f4e2d",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 20014520,
+      "size": 109,
+      "pad": false,
+      "file": "240_T02_cc5e5c20_cc5e5c20-2a43-4886-b6f8-b164877f4e2d.ffs"
+    },
+    {
+      "guid": "4759e93e-8f44-448f-88a1-bd97fc47bea5",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdPspP2CmboxV2",
+      "off": 20014632,
+      "size": 57606,
+      "pad": false,
+      "file": "241_T0A_AmdPspP2CmboxV2_4759e93e-8f44-448f-88a1-bd97fc47bea5.ffs"
+    },
+    {
+      "guid": "5e566252-4f6c-071a-485d-c0b6cd6d05ef",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdPspP2CmboxV2SmmBuffer",
+      "off": 20072240,
+      "size": 28846,
+      "pad": false,
+      "file": "242_T0A_AmdPspP2CmboxV2SmmBuffer_5e566252-4f6c-071a-485d-c0b6cd6d05ef.ffs"
+    },
+    {
+      "guid": "0ae01967-8b3b-4572-85bd-efd5c0f251eb",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdPspRomArmor3Smm",
+      "off": 20101088,
+      "size": 53446,
+      "pad": false,
+      "file": "243_T0A_AmdPspRomArmor3Smm_0ae01967-8b3b-4572-85bd-efd5c0f251eb.ffs"
+    },
+    {
+      "guid": "6169ab1c-b05f-4d9c-afea-192911e41ce2",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdPspSmmV2",
+      "off": 20154536,
+      "size": 41234,
+      "pad": false,
+      "file": "244_T0A_AmdPspSmmV2_6169ab1c-b05f-4d9c-afea-192911e41ce2.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 20195776,
+      "size": 1576,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "5466b9aa-ee2f-4fdb-84a3-a330be1301ff",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdHstiV2",
+      "off": 20197352,
+      "size": 12862,
+      "pad": false,
+      "file": "245_T07_AmdHstiV2_5466b9aa-ee2f-4fdb-84a3-a330be1301ff.ffs"
+    },
+    {
+      "guid": "aec7b585-9afc-400b-a8c5-78e135eff845",
+      "typ": 7,
+      "state": 248,
+      "name": "ApobRplDxe",
+      "off": 20210216,
+      "size": 16594,
+      "pad": false,
+      "file": "246_T07_ApobRplDxe_aec7b585-9afc-400b-a8c5-78e135eff845.ffs"
+    },
+    {
+      "guid": "6c1623a2-3245-4f42-a8ce-f73b054faafc",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmDxe",
+      "off": 20226816,
+      "size": 37994,
+      "pad": false,
+      "file": "247_T07_MpmDxe_6c1623a2-3245-4f42-a8ce-f73b054faafc.ffs"
+    },
+    {
+      "guid": "50502ff2-fc9f-407a-b408-b66d962c4ade",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 20264816,
+      "size": 267,
+      "pad": false,
+      "file": "248_T02_50502ff2_50502ff2-fc9f-407a-b408-b66d962c4ade.ffs"
+    },
+    {
+      "guid": "aff1afa8-07f5-46fa-a7ab-60f4c993b9bf",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmKvm",
+      "off": 20265088,
+      "size": 55038,
+      "pad": false,
+      "file": "249_T07_MpmKvm_aff1afa8-07f5-46fa-a7ab-60f4c993b9bf.ffs"
+    },
+    {
+      "guid": "06ecaf57-1a95-44dd-ae09-ab9b9bd681e9",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmAsfDxe",
+      "off": 20320128,
+      "size": 27758,
+      "pad": false,
+      "file": "250_T07_MpmAsfDxe_06ecaf57-1a95-44dd-ae09-ab9b9bd681e9.ffs"
+    },
+    {
+      "guid": "23f0f40f-686d-45e4-b28e-11f9f245cf62",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmBatteryInfoDxe",
+      "off": 20347888,
+      "size": 17278,
+      "pad": false,
+      "file": "251_T07_MpmBatteryInfoDxe_23f0f40f-686d-45e4-b28e-11f9f245cf62.ffs"
+    },
+    {
+      "guid": "4e23d5b5-bf03-4ce1-b295-13e615d13a61",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmPldmBase",
+      "off": 20365168,
+      "size": 19270,
+      "pad": false,
+      "file": "252_T07_MpmPldmBase_4e23d5b5-bf03-4ce1-b295-13e615d13a61.ffs"
+    },
+    {
+      "guid": "2982a69d-a952-4a2a-a19b-0be61b296199",
+      "typ": 7,
+      "state": 248,
+      "name": "PldmSmbios",
+      "off": 20384440,
+      "size": 28134,
+      "pad": false,
+      "file": "253_T07_PldmSmbios_2982a69d-a952-4a2a-a19b-0be61b296199.ffs"
+    },
+    {
+      "guid": "206e7181-a935-4baf-949f-a875136cd46f",
+      "typ": 7,
+      "state": 248,
+      "name": "PldmBcc",
+      "off": 20412576,
+      "size": 27562,
+      "pad": false,
+      "file": "254_T07_PldmBcc_206e7181-a935-4baf-949f-a875136cd46f.ffs"
+    },
+    {
+      "guid": "837b3e7e-4259-4e35-87ed-397a24ca1593",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmSensorInfoDxe",
+      "off": 20440144,
+      "size": 12274,
+      "pad": false,
+      "file": "255_T07_MpmSensorInfoDxe_837b3e7e-4259-4e35-87ed-397a24ca1593.ffs"
+    },
+    {
+      "guid": "bc09ead4-8094-432d-a4c8-381f87d5f531",
+      "typ": 7,
+      "state": 248,
+      "name": "MpmSerialIoDxe",
+      "off": 20452424,
+      "size": 30986,
+      "pad": false,
+      "file": "256_T07_MpmSerialIoDxe_bc09ead4-8094-432d-a4c8-381f87d5f531.ffs"
+    },
+    {
+      "guid": "adb99273-4fa6-4943-bbbf-565e7cfe9004",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdFabricRplDxe",
+      "off": 20483416,
+      "size": 41470,
+      "pad": false,
+      "file": "257_T07_AmdFabricRplDxe_adb99273-4fa6-4943-bbbf-565e7cfe9004.ffs"
+    },
+    {
+      "guid": "c3ef34b6-057d-4614-b35d-fd4384fa2391",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdFabricRplSmm",
+      "off": 20524888,
+      "size": 28826,
+      "pad": false,
+      "file": "258_T0A_AmdFabricRplSmm_c3ef34b6-057d-4614-b35d-fd4384fa2391.ffs"
+    },
+    {
+      "guid": "a5a6c69c-b50f-4157-801c-4ed786a55370",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCcxZen4Dxe",
+      "off": 20553720,
+      "size": 34474,
+      "pad": false,
+      "file": "259_T07_AmdCcxZen4Dxe_a5a6c69c-b50f-4157-801c-4ed786a55370.ffs"
+    },
+    {
+      "guid": "5c0dfc5e-b4cb-4484-b768-260d7184fb58",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCcxZen4Smm",
+      "off": 20588200,
+      "size": 28878,
+      "pad": false,
+      "file": "260_T0A_AmdCcxZen4Smm_5c0dfc5e-b4cb-4484-b768-260d7184fb58.ffs"
+    },
+    {
+      "guid": "ea7bf2cc-f154-4cc4-a725-6382c701fbfe",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMemSmbiosV2Dxe",
+      "off": 20617080,
+      "size": 4494,
+      "pad": false,
+      "file": "261_T07_AmdMemSmbiosV2Dxe_ea7bf2cc-f154-4cc4-a725-6382c701fbfe.ffs"
+    },
+    {
+      "guid": "95de95f8-a215-48c3-814a-40f07b925d24",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMemRestoreDxe",
+      "off": 20621576,
+      "size": 4494,
+      "pad": false,
+      "file": "262_T07_AmdMemRestoreDxe_95de95f8-a215-48c3-814a-40f07b925d24.ffs"
+    },
+    {
+      "guid": "9a83becb-9354-482c-a316-e2ade07d1abc",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMemRestoreDxeV2",
+      "off": 20626072,
+      "size": 11590,
+      "pad": false,
+      "file": "263_T07_AmdMemRestoreDxeV2_9a83becb-9354-482c-a316-e2ade07d1abc.ffs"
+    },
+    {
+      "guid": "ef183ce7-7ed5-4e29-bcda-524182b4744b",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdNbioGfxRPLDxe",
+      "off": 20637664,
+      "size": 29986,
+      "pad": false,
+      "file": "264_T07_AmdNbioGfxRPLDxe_ef183ce7-7ed5-4e29-bcda-524182b4744b.ffs"
+    },
+    {
+      "guid": "3305b3f7-0acf-49e9-9124-341760f467eb",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdNbioBaseRplDxe",
+      "off": 20667656,
+      "size": 17426,
+      "pad": false,
+      "file": "265_T07_AmdNbioBaseRplDxe_3305b3f7-0acf-49e9-9124-341760f467eb.ffs"
+    },
+    {
+      "guid": "ac991242-fbb0-42fa-aef4-aa9746fd68e1",
+      "typ": 7,
+      "state": 248,
+      "name": "SmuV13Dxe",
+      "off": 20685088,
+      "size": 53638,
+      "pad": false,
+      "file": "266_T07_SmuV13Dxe_ac991242-fbb0-42fa-aef4-aa9746fd68e1.ffs"
+    },
+    {
+      "guid": "907303d5-394d-4e7c-a430-7b6a764bdc3c",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdNbioPcieDxe",
+      "off": 20738728,
+      "size": 52382,
+      "pad": false,
+      "file": "267_T07_AmdNbioPcieDxe_907303d5-394d-4e7c-a430-7b6a764bdc3c.ffs"
+    },
+    {
+      "guid": "c96c3984-429e-4fad-8a61-c1e86ba43bf8",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdNbioIOMMUDxe",
+      "off": 20791112,
+      "size": 37950,
+      "pad": false,
+      "file": "268_T07_AmdNbioIOMMUDxe_c96c3984-429e-4fad-8a61-c1e86ba43bf8.ffs"
+    },
+    {
+      "guid": "8fb4cd1d-0660-466e-8ed0-ad723fd7dbae",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdNbioAlibRPLDxe",
+      "off": 20829064,
+      "size": 48562,
+      "pad": false,
+      "file": "269_T07_AmdNbioAlibRPLDxe_8fb4cd1d-0660-466e-8ed0-ad723fd7dbae.ffs"
+    },
+    {
+      "guid": "060644b6-6a7f-4a97-900c-49645da956d7",
+      "typ": 7,
+      "state": 248,
+      "name": "FchYuntaiDxe",
+      "off": 20877632,
+      "size": 42458,
+      "pad": false,
+      "file": "270_T07_FchYuntaiDxe_060644b6-6a7f-4a97-900c-49645da956d7.ffs"
+    },
+    {
+      "guid": "679e3a98-341d-464f-8d78-3ce744f0beb7",
+      "typ": 7,
+      "state": 248,
+      "name": "FchYuntaiSsdt",
+      "off": 20920096,
+      "size": 2394,
+      "pad": false,
+      "file": "271_T07_FchYuntaiSsdt_679e3a98-341d-464f-8d78-3ce744f0beb7.ffs"
+    },
+    {
+      "guid": "e183507a-62f3-49f1-849c-59c3687bd975",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 20922496,
+      "size": 1464,
+      "pad": false,
+      "file": "272_T02_e183507a_e183507a-62f3-49f1-849c-59c3687bd975.ffs"
+    },
+    {
+      "guid": "06be9c49-717c-46c8-9848-e626b79faa36",
+      "typ": 10,
+      "state": 248,
+      "name": "FchYuntaiSmmInit",
+      "off": 20923960,
+      "size": 53586,
+      "pad": false,
+      "file": "273_T0A_FchYuntaiSmmInit_06be9c49-717c-46c8-9848-e626b79faa36.ffs"
+    },
+    {
+      "guid": "2226f6f0-c63e-4da7-8aa8-400c3c352300",
+      "typ": 7,
+      "state": 248,
+      "name": "FchSmbusDxe",
+      "off": 20977552,
+      "size": 7014,
+      "pad": false,
+      "file": "274_T07_FchSmbusDxe_2226f6f0-c63e-4da7-8aa8-400c3c352300.ffs"
+    },
+    {
+      "guid": "392b0803-73f0-450c-8f20-439644b8f0ed",
+      "typ": 7,
+      "state": 248,
+      "name": "Cf9Reset",
+      "off": 20984568,
+      "size": 28814,
+      "pad": false,
+      "file": "275_T07_Cf9Reset_392b0803-73f0-450c-8f20-439644b8f0ed.ffs"
+    },
+    {
+      "guid": "ec76b3b4-6821-4d4b-a0ab-d28cc27ac439",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdSmmControl",
+      "off": 21013384,
+      "size": 28842,
+      "pad": false,
+      "file": "276_T07_AmdSmmControl_ec76b3b4-6821-4d4b-a0ab-d28cc27ac439.ffs"
+    },
+    {
+      "guid": "72120d23-40ff-4ab5-855c-c8c6de9aae54",
+      "typ": 10,
+      "state": 248,
+      "name": "FchSmmDiagDispatcher",
+      "off": 21042232,
+      "size": 28858,
+      "pad": false,
+      "file": "277_T0A_FchSmmDiagDispatcher_72120d23-40ff-4ab5-855c-c8c6de9aae54.ffs"
+    },
+    {
+      "guid": "d6cc7a4d-440f-4ffc-879e-176cb5558118",
+      "typ": 10,
+      "state": 248,
+      "name": "FchSmmDispatcher",
+      "off": 21071096,
+      "size": 49346,
+      "pad": false,
+      "file": "278_T0A_FchSmmDispatcher_d6cc7a4d-440f-4ffc-879e-176cb5558118.ffs"
+    },
+    {
+      "guid": "4d3708a0-6d9b-47d3-ad87-e80c781bc0a7",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdApcbDxeV3",
+      "off": 21120448,
+      "size": 60106,
+      "pad": false,
+      "file": "279_T07_AmdApcbDxeV3_4d3708a0-6d9b-47d3-ad87-e80c781bc0a7.ffs"
+    },
+    {
+      "guid": "b1bac051-d5c2-4ac1-ac7d-9d2f518a1e7b",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdApcbSmmV3",
+      "off": 21180560,
+      "size": 78046,
+      "pad": false,
+      "file": "280_T0A_AmdApcbSmmV3_b1bac051-d5c2-4ac1-ac7d-9d2f518a1e7b.ffs"
+    },
+    {
+      "guid": "52a9b223-fab8-4a24-aea6-461a59bd3f33",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdSmbiosDxe",
+      "off": 21258608,
+      "size": 31966,
+      "pad": false,
+      "file": "281_T07_AmdSmbiosDxe_52a9b223-fab8-4a24-aea6-461a59bd3f33.ffs"
+    },
+    {
+      "guid": "729b3079-8913-4e12-afef-2ca264799469",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdAcpiDxe",
+      "off": 21290576,
+      "size": 29418,
+      "pad": false,
+      "file": "282_T07_AmdAcpiDxe_729b3079-8913-4e12-afef-2ca264799469.ffs"
+    },
+    {
+      "guid": "64e6d006-e62a-481e-8f5a-3f76c9184741",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdSmmCommunication",
+      "off": 21320000,
+      "size": 37026,
+      "pad": false,
+      "file": "283_T0A_AmdSmmCommunication_64e6d006-e62a-481e-8f5a-3f76c9184741.ffs"
+    },
+    {
+      "guid": "29d40f30-e8bf-4803-88a6-4247a29a5318",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdVersionDxe",
+      "off": 21357032,
+      "size": 1410,
+      "pad": false,
+      "file": "284_T07_AmdVersionDxe_29d40f30-e8bf-4803-88a6-4247a29a5318.ffs"
+    },
+    {
+      "guid": "279d52cb-5bd9-4bf7-99ed-5d365f73bebb",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMiniRasRplServiceDxe",
+      "off": 21358448,
+      "size": 18938,
+      "pad": false,
+      "file": "285_T07_AmdMiniRasRplServiceDxe_279d52cb-5bd9-4bf7-99ed-5d365f73bebb.ffs"
+    },
+    {
+      "guid": "3f27c867-4720-4537-8d0c-20f32ff30c04",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdMcaZen4Dxe",
+      "off": 21377392,
+      "size": 14670,
+      "pad": false,
+      "file": "286_T07_AmdMcaZen4Dxe_3f27c867-4720-4537-8d0c-20f32ff30c04.ffs"
+    },
+    {
+      "guid": "17f76387-de12-4e59-a107-485bb133b4d6",
+      "typ": 7,
+      "state": 248,
+      "name": "SecureBioDxe",
+      "off": 21392064,
+      "size": 18742,
+      "pad": false,
+      "file": "287_T07_SecureBioDxe_17f76387-de12-4e59-a107-485bb133b4d6.ffs"
+    },
+    {
+      "guid": "d6730db4-ff5a-404e-b3e8-179dd6318be2",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 21410808,
+      "size": 146,
+      "pad": false,
+      "file": "288_T02_d6730db4_d6730db4-ff5a-404e-b3e8-179dd6318be2.ffs"
+    },
+    {
+      "guid": "5b1e5b38-8ebd-4784-9b52-38b2aa9bff2f",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 21410960,
+      "size": 38691,
+      "pad": false,
+      "file": "289_T02_5b1e5b38_5b1e5b38-8ebd-4784-9b52-38b2aa9bff2f.ffs"
+    },
+    {
+      "guid": "162793aa-0fe7-4010-9818-45f55c5ccc3e",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmInitDxe",
+      "off": 21449656,
+      "size": 44434,
+      "pad": false,
+      "file": "290_T07_AmdCpmInitDxe_162793aa-0fe7-4010-9818-45f55c5ccc3e.ffs"
+    },
+    {
+      "guid": "30af1245-a58e-4ef7-8c75-b725939b3b9f",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmInitSmm",
+      "off": 21494096,
+      "size": 61590,
+      "pad": false,
+      "file": "291_T0A_AmdCpmInitSmm_30af1245-a58e-4ef7-8c75-b725939b3b9f.ffs"
+    },
+    {
+      "guid": "d303bb6f-7434-41fd-bc8e-0984a03c9b7d",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmAcpPowerGatingDxe",
+      "off": 21555688,
+      "size": 25294,
+      "pad": false,
+      "file": "292_T07_AmdCpmAcpPowerGatingDxe_d303bb6f-7434-41fd-bc8e-0984a03c9b7d.ffs"
+    },
+    {
+      "guid": "aad0fdde-2e43-4483-bd8e-2e399059c6b2",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 21580984,
+      "size": 1745,
+      "pad": false,
+      "file": "293_T02_aad0fdde_aad0fdde-2e43-4483-bd8e-2e399059c6b2.ffs"
+    },
+    {
+      "guid": "421c6346-80e8-458e-b797-92637dca41a5",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 21582736,
+      "size": 1172,
+      "pad": false,
+      "file": "294_T02_421c6346_421c6346-80e8-458e-b797-92637dca41a5.ffs"
+    },
+    {
+      "guid": "60bcd5c8-76f7-45af-a541-c813eb86b635",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmWirelessButtonHidDxe",
+      "off": 21583912,
+      "size": 1602,
+      "pad": false,
+      "file": "295_T07_AmdCpmWirelessButtonHidDxe_60bcd5c8-76f7-45af-a541-c813eb86b635.ffs"
+    },
+    {
+      "guid": "c5fa0ee8-2d81-4202-a021-3da700b3deae",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmPcieInitDxe",
+      "off": 21585520,
+      "size": 5918,
+      "pad": false,
+      "file": "296_T07_AmdCpmPcieInitDxe_c5fa0ee8-2d81-4202-a021-3da700b3deae.ffs"
+    },
+    {
+      "guid": "71032d4b-4b91-4ec1-ad53-81827fb43108",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmGpioInitDxe",
+      "off": 21591440,
+      "size": 4478,
+      "pad": false,
+      "file": "297_T07_AmdCpmGpioInitDxe_71032d4b-4b91-4ec1-ad53-81827fb43108.ffs"
+    },
+    {
+      "guid": "cd1c556b-62bf-4eec-8e73-7731f8e847b2",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmGpioInitSmm",
+      "off": 21595920,
+      "size": 28850,
+      "pad": false,
+      "file": "298_T0A_AmdCpmGpioInitSmm_cd1c556b-62bf-4eec-8e73-7731f8e847b2.ffs"
+    },
+    {
+      "guid": "7ada185e-7e10-4f7c-b2da-26e99102c88d",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmDiscreteUSB4Dxe",
+      "off": 21624776,
+      "size": 95016,
+      "pad": false,
+      "file": "299_T07_AmdCpmDiscreteUSB4Dxe_7ada185e-7e10-4f7c-b2da-26e99102c88d.ffs"
+    },
+    {
+      "guid": "17fe14b6-9aba-43c3-beb0-d12f81aaa883",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmDiscreteUSB4Smm",
+      "off": 21719792,
+      "size": 28874,
+      "pad": false,
+      "file": "300_T0A_AmdCpmDiscreteUSB4Smm_17fe14b6-9aba-43c3-beb0-d12f81aaa883.ffs"
+    },
+    {
+      "guid": "e59bcfd8-6887-4724-84dc-fee2ede230d0",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmPciHotPlugInitDxe",
+      "off": 21748672,
+      "size": 8218,
+      "pad": false,
+      "file": "301_T07_AmdCpmPciHotPlugInitDxe_e59bcfd8-6887-4724-84dc-fee2ede230d0.ffs"
+    },
+    {
+      "guid": "bbb77cb9-762d-436c-ac40-8ee4901c3446",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdPbsSetupDxe",
+      "off": 21756896,
+      "size": 83082,
+      "pad": false,
+      "file": "302_T07_AmdPbsSetupDxe_bbb77cb9-762d-436c-ac40-8ee4901c3446.ffs"
+    },
+    {
+      "guid": "71a37e51-f3c8-4b99-b335-a661ca8ad13a",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmOemInitDxe",
+      "off": 21839984,
+      "size": 26562,
+      "pad": false,
+      "file": "303_T07_AmdCpmOemInitDxe_71a37e51-f3c8-4b99-b335-a661ca8ad13a.ffs"
+    },
+    {
+      "guid": "3821290e-b8dd-4821-8182-0361de51609d",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmOemAcpi",
+      "off": 21866552,
+      "size": 230956,
+      "pad": false,
+      "file": "304_T07_AmdCpmOemAcpi_3821290e-b8dd-4821-8182-0361de51609d.ffs"
+    },
+    {
+      "guid": "b9b0f38d-1f27-4f46-9f44-42d694729882",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmOemSmm",
+      "off": 22097512,
+      "size": 28858,
+      "pad": false,
+      "file": "305_T0A_AmdCpmOemSmm_b9b0f38d-1f27-4f46-9f44-42d694729882.ffs"
+    },
+    {
+      "guid": "28374747-76ff-41b3-9740-381efaef13bc",
+      "typ": 7,
+      "state": 248,
+      "name": "PspPlatformDriver",
+      "off": 22126376,
+      "size": 18286,
+      "pad": false,
+      "file": "306_T07_PspPlatformDriver_28374747-76ff-41b3-9740-381efaef13bc.ffs"
+    },
+    {
+      "guid": "a9626a70-a4ac-4b9b-8396-8c931e11904f",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmPmfDxe",
+      "off": 22144664,
+      "size": 11330,
+      "pad": false,
+      "file": "307_T07_AmdCpmPmfDxe_a9626a70-a4ac-4b9b-8396-8c931e11904f.ffs"
+    },
+    {
+      "guid": "afff8088-6abc-4ebe-91e5-bb6414ef2488",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 22156000,
+      "size": 5394,
+      "pad": false,
+      "file": "308_T02_afff8088_afff8088-6abc-4ebe-91e5-bb6414ef2488.ffs"
+    },
+    {
+      "guid": "8a867f67-89d8-4134-bbbd-64bbaa5256f5",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmI2cDxe",
+      "off": 22161400,
+      "size": 2822,
+      "pad": false,
+      "file": "309_T07_AmdCpmI2cDxe_8a867f67-89d8-4134-bbbd-64bbaa5256f5.ffs"
+    },
+    {
+      "guid": "57e9eee9-eb7d-4453-bbf7-6c138bf06458",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmDisplayFeatureDxe",
+      "off": 22164224,
+      "size": 73083,
+      "pad": false,
+      "file": "310_T07_AmdCpmDisplayFeatureDxe_57e9eee9-eb7d-4453-bbf7-6c138bf06458.ffs"
+    },
+    {
+      "guid": "30af4110-a58e-4ef7-8c75-b725939b3b9f",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmDisplayFeatureSmm",
+      "off": 22237312,
+      "size": 37070,
+      "pad": false,
+      "file": "311_T0A_AmdCpmDisplayFeatureSmm_30af4110-a58e-4ef7-8c75-b725939b3b9f.ffs"
+    },
+    {
+      "guid": "442ba91e-b0a8-499f-94f7-2e922c9aae0d",
+      "typ": 7,
+      "state": 248,
+      "name": "AodDxe",
+      "off": 22274384,
+      "size": 166150,
+      "pad": false,
+      "file": "312_T07_AodDxe_442ba91e-b0a8-499f-94f7-2e922c9aae0d.ffs"
+    },
+    {
+      "guid": "b54299ad-b521-4bb8-a361-689249fe72b9",
+      "typ": 10,
+      "state": 248,
+      "name": "AodSmm",
+      "off": 22440536,
+      "size": 53458,
+      "pad": false,
+      "file": "313_T0A_AodSmm_b54299ad-b521-4bb8-a361-689249fe72b9.ffs"
+    },
+    {
+      "guid": "88af984b-906f-455c-aac4-ff7c23fd6581",
+      "typ": 7,
+      "state": 248,
+      "name": "WakeOnVoice",
+      "off": 22494000,
+      "size": 4028,
+      "pad": false,
+      "file": "314_T07_WakeOnVoice_88af984b-906f-455c-aac4-ff7c23fd6581.ffs"
+    },
+    {
+      "guid": "b2ab8ad0-5ed9-435f-b223-356b645d547b",
+      "typ": 10,
+      "state": 248,
+      "name": "AmdCpmABRecoverySmm",
+      "off": 22498032,
+      "size": 37046,
+      "pad": false,
+      "file": "315_T0A_AmdCpmABRecoverySmm_b2ab8ad0-5ed9-435f-b223-356b645d547b.ffs"
+    },
+    {
+      "guid": "bdf8b095-ede5-4250-b577-c5cb5515b7ae",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmABRecoveryDxe",
+      "off": 22535080,
+      "size": 16882,
+      "pad": false,
+      "file": "316_T07_AmdCpmABRecoveryDxe_bdf8b095-ede5-4250-b577-c5cb5515b7ae.ffs"
+    },
+    {
+      "guid": "24b14cb4-a14a-4e9a-aad2-853335fa3297",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmModernStandbyFeatureDxe",
+      "off": 22551968,
+      "size": 3686,
+      "pad": false,
+      "file": "317_T07_AmdCpmModernStandbyFeatureDxe_24b14cb4-a14a-4e9a-aad2-853335fa3297.ffs"
+    },
+    {
+      "guid": "f7787c3f-0cd5-4536-9354-0670ee22d7fd",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmModernStandbyAcpiTableInstall",
+      "off": 22555656,
+      "size": 10365,
+      "pad": false,
+      "file": "318_T07_AmdCpmModernStandbyAcpiTableInstall_f7787c3f-0cd5-4536-9354-0670ee22d7fd.ffs"
+    },
+    {
+      "guid": "80ded13d-b821-4824-a0dd-52ca968c3a04",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmOemGpioDxe",
+      "off": 22566024,
+      "size": 43328,
+      "pad": false,
+      "file": "319_T07_AmdCpmOemGpioDxe_80ded13d-b821-4824-a0dd-52ca968c3a04.ffs"
+    },
+    {
+      "guid": "04105aad-f74d-464c-9685-cb0b7829ff29",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 22609352,
+      "size": 4093,
+      "pad": false,
+      "file": "320_T02_04105aad_04105aad-f74d-464c-9685-cb0b7829ff29.ffs"
+    },
+    {
+      "guid": "4fb2f0d0-7183-4bfc-9e65-11a4031847d2",
+      "typ": 7,
+      "state": 248,
+      "name": "AmdCpmPlatformOscTableInstall",
+      "off": 22613448,
+      "size": 5310,
+      "pad": false,
+      "file": "321_T07_AmdCpmPlatformOscTableInstall_4fb2f0d0-7183-4bfc-9e65-11a4031847d2.ffs"
+    },
+    {
+      "guid": "2e13e5f1-b86d-4cf8-990f-243b6b9b8c61",
+      "typ": 7,
+      "state": 248,
+      "name": "NvmeRaidDxe",
+      "off": 22618760,
+      "size": 9218,
+      "pad": false,
+      "file": "322_T07_NvmeRaidDxe_2e13e5f1-b86d-4cf8-990f-243b6b9b8c61.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 22627984,
+      "size": 88,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "afd69e65-1cb3-472c-be63-0c98a2c0665c",
+      "typ": 7,
+      "state": 248,
+      "name": "RAIDXpert2_F50_0x00",
+      "off": 22628072,
+      "size": 388050,
+      "pad": false,
+      "file": "323_T07_RAIDXpert2_F50_0x00_afd69e65-1cb3-472c-be63-0c98a2c0665c.ffs"
+    },
+    {
+      "guid": "9bea1d1c-d130-42ff-bbfb-1b9da3933ddd",
+      "typ": 7,
+      "state": 248,
+      "name": "SecureBioXhci",
+      "off": 23016128,
+      "size": 2802,
+      "pad": false,
+      "file": "324_T07_SecureBioXhci_9bea1d1c-d130-42ff-bbfb-1b9da3933ddd.ffs"
+    },
+    {
+      "guid": "bc1b5eb5-74a3-43d1-a2ee-8b354fddad43",
+      "typ": 7,
+      "state": 248,
+      "name": "DashIoCfgDxe",
+      "off": 23018936,
+      "size": 27738,
+      "pad": false,
+      "file": "325_T07_DashIoCfgDxe_bc1b5eb5-74a3-43d1-a2ee-8b354fddad43.ffs"
+    },
+    {
+      "guid": "2848a12f-3f86-47c7-81d8-d3fd47b205b2",
+      "typ": 7,
+      "state": 248,
+      "name": "CbsSetupDxeRPL",
+      "off": 23046680,
+      "size": 150246,
+      "pad": false,
+      "file": "326_T07_CbsSetupDxeRPL_2848a12f-3f86-47c7-81d8-d3fd47b205b2.ffs"
+    },
+    {
+      "guid": "a1a38d16-5cd1-4109-be88-bf0db27a9838",
+      "typ": 7,
+      "state": 248,
+      "name": "CbsBaseDxeRPL",
+      "off": 23196928,
+      "size": 12914,
+      "pad": false,
+      "file": "327_T07_CbsBaseDxeRPL_a1a38d16-5cd1-4109-be88-bf0db27a9838.ffs"
+    },
+    {
+      "guid": "3f4cdd2b-a713-4443-a253-7eb22b71730e",
+      "typ": 10,
+      "state": 248,
+      "name": "BctBaseSmmRPL",
+      "off": 23209848,
+      "size": 32954,
+      "pad": false,
+      "file": "328_T0A_BctBaseSmmRPL_3f4cdd2b-a713-4443-a253-7eb22b71730e.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 23242808,
+      "size": 48,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "b7b82ad8-3349-4968-a940-7b8c265ff9b9",
+      "typ": 7,
+      "state": 248,
+      "name": "b57undix64",
+      "off": 23242856,
+      "size": 299394,
+      "pad": false,
+      "file": "329_T07_b57undix64_b7b82ad8-3349-4968-a940-7b8c265ff9b9.ffs"
+    },
+    {
+      "guid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "typ": 240,
+      "state": 248,
+      "name": "",
+      "off": 23542256,
+      "size": 120,
+      "pad": true,
+      "file": null
+    },
+    {
+      "guid": "b7b82ad8-3349-4968-a940-7b8c265ff9b4",
+      "typ": 7,
+      "state": 248,
+      "name": "RtkUndiDxe",
+      "off": 23542376,
+      "size": 156114,
+      "pad": false,
+      "file": "330_T07_RtkUndiDxe_b7b82ad8-3349-4968-a940-7b8c265ff9b4.ffs"
+    },
+    {
+      "guid": "d11c8e2a-3cd1-443c-ac09-63526de7e170",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmSupervisorBinRelease",
+      "off": 23698496,
+      "size": 100512,
+      "pad": false,
+      "file": "331_T0A_SmmSupervisorBinRelease_d11c8e2a-3cd1-443c-ac09-63526de7e170.ffs"
+    },
+    {
+      "guid": "000f42d0-283c-46ab-9287-acb6c9941fcd",
+      "typ": 10,
+      "state": 248,
+      "name": "SmmSupvErrorReport",
+      "off": 23799008,
+      "size": 28854,
+      "pad": false,
+      "file": "332_T0A_SmmSupvErrorReport_000f42d0-283c-46ab-9287-acb6c9941fcd.ffs"
+    },
+    {
+      "guid": "83e1f409-21a3-491d-a415-b163a153776d",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 23827864,
+      "size": 65564,
+      "pad": false,
+      "file": "333_T02_83e1f409_83e1f409-21a3-491d-a415-b163a153776d.ffs"
+    },
+    {
+      "guid": "bfc113fe-ad4b-4f97-9f70-0747369fbeba",
+      "typ": 2,
+      "state": 248,
+      "name": "",
+      "off": 23893432,
+      "size": 50,
+      "pad": false,
+      "file": "334_T02_bfc113fe_bfc113fe-ad4b-4f97-9f70-0747369fbeba.ffs"
+    }
+  ]
+}

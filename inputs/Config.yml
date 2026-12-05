@@ -1,0 +1,30 @@
+bios:
+  version: KURISU_MRID6_23_V01
+  platform: VORTEX-DRAGONRANGE
+  revision: "05.53.52"
+  vendor: Insyde Corp.
+  smbios_version: Vortex-DR.05.53.52.0013
+  release_date: "01/31/2024"
+
+system:
+  manufacturer: MECHREVO
+  product: Jiaolong Series MRID6-23
+  version: "1"
+  serial: "123456789"
+  sku: "0001"
+  family: DragonRange
+
+board:
+  manufacturer: MECHREVO
+  product: MRID6-23
+  version: Base Board Version
+  serial: Base Board Serial Number
+  asset_tag: Base Board Asset Tag
+  chassis_location: Base Board Chassis Location
+
+ec:
+  oem: BITLAND
+  guest: MECHREVO
+  project: MRID6
+  version: "00.28.00.00"
+  date: "2024/08/02"
