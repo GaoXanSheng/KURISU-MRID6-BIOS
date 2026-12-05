@@ -1,6 +1,6 @@
 name: Sync inputs from KURISU-MRID6-23-BIOS
 
-# 把私有主仓库的 inputs/custom_ui、inputs/FV、inputs/Config.yml 镜像到本仓库同路径（增/删/改都跟随主仓库）。
+# 把私有主仓库的 src、inputs、tools/RSEZE 镜像到本仓库同路径（增/删/改都跟随主仓库）。
 # 主仓库是私有的，本仓库自带的 GITHUB_TOKEN 读不到它，需要 MAIN_REPO_KEY（主仓库的只读 Deploy key 私钥）。
 
 on:
@@ -17,7 +17,7 @@ concurrency:
 
 env:
   MAIN_REPO_SSH: git@github.com:GaoXanSheng/KURISU-MRID6-23-BIOS.git
-  SYNC_PATHS: inputs/custom_ui inputs/FV inputs/Config.yml
+  SYNC_PATHS: src inputs tools/RSEZE
 
 jobs:
   sync:
@@ -40,15 +40,13 @@ jobs:
       - name: Sparse-clone main repo
         run: |
           git clone --depth 1 --filter=blob:none --sparse "$MAIN_REPO_SSH" "$RUNNER_TEMP/main-repo"
-          # 非 cone 模式，因为 SYNC_PATHS 里有单个文件
+          # 非 cone 模式，保留 tools 下的单个子目录
           git -C "$RUNNER_TEMP/main-repo" sparse-checkout set --no-cone \
-            '/inputs/custom_ui/' '/src' '/inputs/Config.yml'
+            '/src/' '/inputs/' '/tools/RSEZE/'
 
-      - name: Mirror into inputs/
+      - name: Mirror into repo
         run: |
-          for p in $SYNC_PATHS; do rm -rf "$p"; done
-          mkdir -p inputs
-          for p in $SYNC_PATHS; do cp -a "$RUNNER_TEMP/main-repo/$p" "$p"; done
+          for p in $SYNC_PATHS; do rm -rf "$p"; mkdir -p "$(dirname "$p")"; cp -a "$RUNNER_TEMP/main-repo/$p" "$p"; done
           git add -A -- $SYNC_PATHS
 
       - name: Commit and push
