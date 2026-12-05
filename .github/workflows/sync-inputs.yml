@@ -42,7 +42,7 @@ jobs:
           git clone --depth 1 --filter=blob:none --sparse "$MAIN_REPO_SSH" "$RUNNER_TEMP/main-repo"
           # 非 cone 模式，因为 SYNC_PATHS 里有单个文件
           git -C "$RUNNER_TEMP/main-repo" sparse-checkout set --no-cone \
-            '/inputs/custom_ui/' '/inputs/FV/' '/inputs/Config.yml'
+            '/inputs/custom_ui/' '/src' '/inputs/Config.yml'
 
       - name: Mirror into inputs/
         run: |
