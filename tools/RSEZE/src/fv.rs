@@ -178,9 +178,11 @@ pub fn ffs_header_checksum_ok(data: &[u8], off: usize, hdr_len: usize) -> bool {
     if off + hdr_len > data.len() || hdr_len < 24 {
         return false;
     }
+    // PI spec: byte 16 is the checksum; bytes 17 (IntegrityCheck.Data) and 23
+    // (State) are excluded from the sum.
     let mut sum: u8 = 0;
     for i in 0..hdr_len {
-        if i == 16 || i == 17 {
+        if i == 17 || i == 23 {
             continue;
         }
         sum = sum.wrapping_add(data[off + i]);

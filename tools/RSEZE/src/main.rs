@@ -54,6 +54,9 @@ enum Cmd {
         out: PathBuf,
         #[arg(long)]
         force: bool,
+        /// Add the project's raw-new FV04 entry to the generated IMAGE.json
+        #[arg(long)]
+        with_fv04: bool,
     },
     Pack {
         base: PathBuf,
@@ -62,6 +65,17 @@ enum Cmd {
         out: PathBuf,
         #[arg(long)]
         config: Option<PathBuf>,
+        /// Allow an inner firmware volume larger than 24 MiB
+        #[arg(long)]
+        allow_over_24mb: bool,
+        /// Shrink the inner firmware volume to the used size instead of keeping its old length
+        #[arg(long)]
+        shrink_inner: bool,
+    },
+    Mkfv {
+        manifest: PathBuf,
+        #[arg(short, long)]
+        out: PathBuf,
     },
     Replace {
         fd: PathBuf,
@@ -120,8 +134,16 @@ fn main() -> ExitCode {
         Cmd::Validate { fd } => run_validate(fd),
         Cmd::Extract { fd, guid, out, fv, outer } => run_extract(fd, guid, out, *fv, *outer),
         Cmd::Diff { a, b, out } => run_diff(a, b, out.as_ref()),
-        Cmd::Unpack { fd, out, force } => run_unpack(fd, out, *force),
-        Cmd::Pack { base, dir, out, config } => run_pack(base, dir, out, config.as_deref()),
+        Cmd::Unpack { fd, out, force, with_fv04 } => run_unpack(fd, out, *force, *with_fv04),
+        Cmd::Pack { base, dir, out, config, allow_over_24mb, shrink_inner } => run_pack(
+            base,
+            dir,
+            out,
+            config.as_deref(),
+            *allow_over_24mb,
+            *shrink_inner,
+        ),
+        Cmd::Mkfv { manifest, out } => run_mkfv(manifest, out),
         Cmd::Replace { fd, guid, file, fv, out } => run_replace(fd, guid, file, *fv, out),
         Cmd::Delete { fd, guid, fv, out } => run_delete(fd, guid, *fv, out),
         Cmd::Insert { fd, file, fv, out } => run_insert(fd, file, *fv, out),
@@ -288,18 +310,31 @@ fn read_ffs(p: &std::path::Path) -> Result<Vec<u8>, String> {
     Ok(b)
 }
 
-fn run_unpack(fd: &PathBuf, out: &PathBuf, force: bool) -> Result<u8, String> {
+fn run_unpack(fd: &PathBuf, out: &PathBuf, force: bool, with_fv04: bool) -> Result<u8, String> {
     let img = read_image(fd)?;
-    edit::unpack(&img, fd.to_str().unwrap_or(""), out, force)?;
+    edit::unpack_with(&img, fd.to_str().unwrap_or(""), out, force, with_fv04)?;
     Ok(0)
 }
 
-fn run_pack(base: &PathBuf, dir: &PathBuf, out: &PathBuf, config: Option<&std::path::Path>) -> Result<u8, String> {
+fn run_pack(
+    base: &PathBuf,
+    dir: &PathBuf,
+    out: &PathBuf,
+    config: Option<&std::path::Path>,
+    allow_over_24mb: bool,
+    shrink_inner: bool,
+) -> Result<u8, String> {
     let cfg = match config {
         Some(p) => Some(rseze::textcfg::load(p.to_str().unwrap_or("")).map_err(|e| e.to_string())?),
         None => None,
     };
-    edit::pack(base, dir, out, cfg.as_ref())?;
+    let opts = edit::PackOptions { allow_over_24mb, shrink_inner };
+    edit::pack_with_options(base, dir, out, cfg.as_ref(), &opts)?;
+    Ok(0)
+}
+
+fn run_mkfv(manifest: &PathBuf, out: &PathBuf) -> Result<u8, String> {
+    edit::mkfv(manifest, out)?;
     Ok(0)
 }
 
