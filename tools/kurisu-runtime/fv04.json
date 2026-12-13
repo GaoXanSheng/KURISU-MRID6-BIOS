@@ -1,0 +1,39 @@
+{
+  "guid": "7a1f4b20-9c3e-4d51-a826-10c9e3b74d00",
+  "attr": 327423,
+  "hdr_len": 72,
+  "block_len": 4096,
+  "size": 4194304,
+  "entries": [
+    {
+      "file": "dist/KurisuRuntimeDxe_7a1f4b20-9c3e-4d51-a826-10c9e3b74d10.ffs",
+      "typ": 7,
+      "pad": false
+    },
+    {
+      "file": "dist/128_T09_SetupUtilityApp_7a1f4b20-9c3e-4d51-a826-10c9e3b74d20.ffs",
+      "typ": 9,
+      "pad": false
+    },
+    {
+      "file": "dist/kurisu_font_7a1f4b20-9c3e-4d51-a826-10c9e3b74d01.ffs",
+      "typ": 2,
+      "pad": false
+    },
+    {
+      "file": "dist/kurisu_lang_7a1f4b20-9c3e-4d51-a826-10c9e3b74d02.ffs",
+      "typ": 2,
+      "pad": false
+    },
+    {
+      "file": "dist/kurisu_bg_7a1f4b20-9c3e-4d51-a826-10c9e3b74d03.ffs",
+      "typ": 2,
+      "pad": false
+    },
+    {
+      "file": "dist/kurisu_esl_7a1f4b20-9c3e-4d51-a826-10c9e3b74d21.ffs",
+      "typ": 2,
+      "pad": false
+    }
+  ]
+}

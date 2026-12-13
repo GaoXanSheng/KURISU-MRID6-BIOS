@@ -1,0 +1,32 @@
+[package]
+name = "kurisu-setup"
+version = "0.3.0"
+edition = "2021"
+description = "Custom UEFI Setup UI application with TTF Chinese rendering (FFS replacement for Insyde SetupUtilityApp)"
+
+[lib]
+name = "kurisu_setup_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kurisu-setup"
+path = "src/main.rs"
+
+[dependencies]
+ab_glyph = { version = "0.2", default-features = false, features = ["libm"] }
+libm = "0.2"
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+
+[target.'cfg(target_os = "uefi")'.dependencies]
+uefi = { version = "0.42", features = ["alloc", "global_allocator", "panic_handler"] }
+uefi-raw = "0.18"
+
+[target.'cfg(not(target_os = "uefi"))'.dev-dependencies]
+minifb = "0.28"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

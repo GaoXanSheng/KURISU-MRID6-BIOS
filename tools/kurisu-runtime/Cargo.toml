@@ -1,0 +1,28 @@
+[package]
+name = "kurisu-runtime"
+version = "0.1.0"
+edition = "2021"
+description = "KURISU FV04 loader, FV2 protocol installer and boot-time recovery runtime"
+
+[lib]
+name = "kurisu_runtime"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kurisu-loader"
+path = "src/bin/kurisu-loader.rs"
+
+[[bin]]
+name = "kurisu-runtime"
+path = "src/bin/kurisu-runtime.rs"
+
+[target.'cfg(target_os = "uefi")'.dependencies]
+uefi = { version = "0.42", features = ["alloc", "global_allocator", "panic_handler"] }
+uefi-raw = "0.18"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

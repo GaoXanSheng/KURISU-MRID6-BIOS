@@ -1,0 +1,80 @@
+# Kurisu Setup 外部中文翻译与分类覆盖表
+# 编码：UTF-8
+# 打包为 FREEFORM RAW FFS (GUID: 7a1f4b20-9c3e-4d51-a826-10c9e3b74d02)
+
+[translate]
+# ---- 常见 FormSet 与顶层菜单 ----
+Main = 主菜单
+Advanced = 高级设置
+Security = 安全设置
+Power = 电源管理
+Boot = 启动管理
+Exit = 保存与退出
+AMD CBS = AMD 平台高级配置 (CBS)
+AMD Overclocking = AMD 超频设置 (AOD)
+AMD PBS = AMD 芯片组与板级配置 (PBS)
+Device Manager = 设备管理器
+Boot Manager = 启动项选择
+Boot Maintenance Manager = 启动维护管理
+Secure Boot Configuration = 安全启动配置
+Driver Health = 驱动健康状态
+
+# ---- AMD CBS / AOD 常见性能与超频项 ----
+CPU Common Options = CPU 通用选项
+DF Common Options = 数据总线通用选项 (DF)
+SOC Miscellaneous Control = SoC 杂项控制
+Thread Enablement = 核心与线程开关
+Prefetcher settings = 预取器设置
+Core Watchdog = 核心看门狗
+Zen Common Options = Zen 核心通用选项
+Performance = 性能设置
+Core Performance Boost = 核心睿频加速 (CPB)
+Global C-state Control = 全局 C-State 节能控制
+SVM Mode = AMD 虚拟化支持 (SVM)
+Precision Boost Overdrive = 精准频率提升超频 (PBO)
+Curve Optimizer = 曲线优化降压 (Curve Optimizer)
+PBO Limits = PBO 功耗墙限制
+Platform Thermal Throttle Limit = 平台温度墙限制
+SMT Control = 同步多线程 (SMT)
+UMC Common Options = 内存控制器通用选项 (UMC)
+DDR Options = DDR 内存选项
+Memory Context Restore = 内存上下文恢复 (加速开机)
+Power Down Enable = 内存 Power Down 节能
+Timing Configuration = 内存时序配置
+NBIO Common Options = 北桥与 PCIe 通用选项 (NBIO)
+SMU Common Options = 系统管理单元选项 (SMU)
+System Configuration = 功耗档位配置
+IOMMU = IOMMU 硬件虚拟化
+GFX Configuration = 核显配置
+Integrated Graphics Controller = 集成显卡控制
+UMA Mode = 核显显存分配模式
+UMA Frame buffer Size = 核显共享显存大小
+FCH Common Options = 南桥与外设选项 (FCH)
+USB Configuration Options = USB 控制器配置
+SATA Configuration Options = SATA 控制器配置
+Ac Power Loss Options = 断电恢复策略
+
+# ---- 常见通用选项与枚举值 ----
+Above 4G Decoding = 大于 4G 地址空间解码
+Re-Size BAR Support = Resizable BAR 显存直连
+Fast Boot = 快速启动
+Secure Boot = 安全启动
+Quiet Boot = 静音启动 (显示 Logo)
+Network Stack = 网络协议栈 (PXE)
+Wake on LAN = 网络唤醒 (WOL)
+Auto = 自动
+Enabled = 开启
+Disabled = 关闭
+Manual = 手动
+Default = 默认
+Custom = 自定义
+
+[category]
+# 按 FormSet GUID 精确归类：overview / performance / devices / boot / raw
+c03209ed-5f4b-4631-bd03-8ed627cd9daf = performance
+442ba91e-b0a8-499f-94f7-2e922c9aae0d = performance
+bbb77cb9-762d-436c-ac40-8ee4901c3446 = performance
+c1e0b01a-607e-4b75-b8bb-0631ecfaacf2 = overview
+b6936426-fb04-4a7b-aa51-fd49397cdc01 = overview
+2d068309-12ac-45ab-9600-9187513ccdd8 = boot
+5204f764-df25-48a2-b337-9ec122b85e0d = boot
