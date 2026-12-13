@@ -17,7 +17,7 @@ concurrency:
 
 env:
   MAIN_REPO_SSH: git@github.com:GaoXanSheng/KURISU-MRID6-23-BIOS.git
-  SYNC_PATHS: src inputs tools/RSEZE
+  SYNC_PATHS: src inputs docs/image-format.md docs/firmware-index.md docs/fv04.md tools/RSEZE tools/kurisu-setup tools/kurisu-runtime tools/kurisu-fvcheck
 
 jobs:
   sync:
@@ -42,7 +42,9 @@ jobs:
           git clone --depth 1 --filter=blob:none --sparse "$MAIN_REPO_SSH" "$RUNNER_TEMP/main-repo"
           # 非 cone 模式，保留 tools 下的单个子目录
           git -C "$RUNNER_TEMP/main-repo" sparse-checkout set --no-cone \
-            '/src/' '/inputs/' '/tools/RSEZE/'
+            '/src/' '/inputs/' \
+            '/docs/image-format.md' '/docs/firmware-index.md' '/docs/fv04.md' \
+            '/tools/RSEZE/' '/tools/kurisu-setup/' '/tools/kurisu-runtime/' '/tools/kurisu-fvcheck/'
 
       - name: Mirror into repo
         run: |

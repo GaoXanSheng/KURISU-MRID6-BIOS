@@ -8,6 +8,16 @@
 > 蛟龙16PRO 2023 第三方BIOS
 
 **KURISU-MRID6-BIOS** 面对 R9 平台的第三方BIOS维护：[技术原理](docs/技术原理.md)
+
+## 文档索引
+
+| 文档 | 说明 |
+|---|---|
+| [技术原理](docs/技术原理.md) | 目标平台、重签顺序、32MB SPI 镜像布局与构建流程 |
+| [镜像格式与签名算法](docs/image-format.md) | 35.5MB 更新包布局与签名算法 |
+| [固件组件清单](docs/firmware-index.md) | 官方基准镜像固件组件清单 |
+| [FV04：KURISU 自定义卷（历史归档）](docs/fv04.md) | FV04 自定义卷、Loader 与恢复流程存档 |
+
 ## 支持项目开发
 
 如果你认可 KURISU-MRID6-BIOS 项目，
