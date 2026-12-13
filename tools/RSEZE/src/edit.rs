@@ -5,9 +5,9 @@ use std::path::Path;
 pub const PAYLOAD_LEN: usize = 0x2000000;
 pub const MAX_INNER_FV: usize = 0x1800000;
 const PAYLOAD_BASE_HINT: usize = 0x1000000;
-/// Project FV04: independent volume between FV1 and FV2.
+/// Project FV04: independent 4 MiB volume (`0x01680000..0x01A80000`, inside HFDM[39]).
 pub const FV04_OFF: usize = 0x0168_0000;
-pub const FV04_LEN: usize = 0x78_0000;
+pub const FV04_LEN: usize = 0x40_0000;
 const FV_BLOCK_MAP_OFF: usize = 0x38;
 
 #[derive(Serialize, Deserialize)]
@@ -598,6 +598,7 @@ pub fn rewrite_compressed(fd: &[u8], img: &Image, vol_idx: usize, new_inner: &[u
 
     let remain = fv_len - ffs_off - new_ffs_len;
     vol[ffs_off + new_ffs_len..ffs_off + new_ffs_len + remain].fill(0xFF);
+    let updated_used_size = sync_fv_ext_used_size(vol, ffs_off + new_ffs_len);
     fix_ffs_checksum(&mut out[v.off + ffs_off..v.off + ffs_off + new_ffs_len], 24);
     fix_fv_checksum(&mut out[v.off..v.off + fv_len], v.hdr_len);
 
@@ -649,7 +650,56 @@ pub fn rewrite_compressed(fd: &[u8], img: &Image, vol_idx: usize, new_inner: &[u
             ffs_size, ffs_hdr, sec_size
         ));
     }
+    if let Some((used_off, expected_used)) = updated_used_size {
+        let actual_used = le_u32(check_vol, used_off)
+            .ok_or("post-pack check: FV ext USED_SIZE field truncated")?;
+        if actual_used != expected_used {
+            return Err(format!(
+                "post-pack check: FV ext USED_SIZE 0x{:X} != expected 0x{:X}",
+                actual_used, expected_used
+            ));
+        }
+    }
     Ok(out)
+}
+
+/// Update `EFI_FV_EXT_TYPE_USED_SIZE_TYPE` (entry type `0x0003`, size `8`) in the
+/// FV extended header when present. Per UEFI PI 1.7 Vol. 3 §3.2.1.4, `UsedSize`
+/// is the 8-byte-aligned number of bytes used from the start of the FV header
+/// (e.g. `(0x80 + ffs_size + 7) & ~7` for FV1 at `0x107D000`).
+fn sync_fv_ext_used_size(vol: &mut [u8], used_end: usize) -> Option<(usize, u32)> {
+    if vol.len() < 0x38 {
+        return None;
+    }
+    let ext_off = u16::from_le_bytes([vol[0x34], vol[0x35]]) as usize;
+    if ext_off == 0 || ext_off.checked_add(20)? > vol.len() {
+        return None;
+    }
+    let ext_size = u32::from_le_bytes([
+        vol[ext_off + 16],
+        vol[ext_off + 17],
+        vol[ext_off + 18],
+        vol[ext_off + 19],
+    ]) as usize;
+    let ext_end = ext_off.checked_add(ext_size)?;
+    if ext_size < 20 || ext_end > vol.len() {
+        return None;
+    }
+    let mut p = ext_off + 20;
+    while p + 4 <= ext_end {
+        let entry_size = u16::from_le_bytes([vol[p], vol[p + 1]]) as usize;
+        let entry_type = u16::from_le_bytes([vol[p + 2], vol[p + 3]]);
+        if entry_size < 4 || p.checked_add(entry_size)? > ext_end {
+            break;
+        }
+        if entry_type == 0x0003 && entry_size == 8 {
+            let aligned = ((used_end + 7) & !7) as u32;
+            vol[p + 4..p + 8].copy_from_slice(&aligned.to_le_bytes());
+            return Some((p + 4, aligned));
+        }
+        p += entry_size;
+    }
+    None
 }
 
 pub fn apply_edit(fd: &[u8], img: &Image, vol_idx: usize, edit: &Edit) -> Result<Vec<u8>, String> {

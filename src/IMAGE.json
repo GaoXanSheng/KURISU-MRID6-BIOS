@@ -35,7 +35,7 @@
     {
       "index": null,
       "off": 23592960,
-      "len": 7864320,
+      "len": 4194304,
       "kind": "raw-new",
       "path": "../work/release/FV04.bin"
     }
