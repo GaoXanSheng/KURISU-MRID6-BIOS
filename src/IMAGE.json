@@ -31,13 +31,6 @@
       "len": 1048576,
       "kind": "raw",
       "path": "FV03.bin"
-    },
-    {
-      "index": null,
-      "off": 23592960,
-      "len": 4194304,
-      "kind": "raw-new",
-      "path": "../work/release/FV04.bin"
     }
   ]
 }
