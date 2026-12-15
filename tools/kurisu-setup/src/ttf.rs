@@ -6,7 +6,7 @@
 use alloc::collections::BTreeMap;
 use alloc::vec;
 use alloc::vec::Vec;
-use ab_glyph::{Font, FontVec, GlyphId, PxScale, ScaleFont};
+use ab_glyph::{Font, FontRef, FontVec, GlyphId, PxScale, ScaleFont};
 
 const MAX_CACHE_ENTRIES: usize = 1024;
 
@@ -20,8 +20,13 @@ pub struct RasterGlyph {
     pub alpha: Vec<u8>,
 }
 
+enum FontData {
+    Owned(FontVec),
+    Static(FontRef<'static>),
+}
+
 pub struct FontEngine {
-    font: Option<FontVec>,
+    font: Option<FontData>,
     cache: BTreeMap<(char, u16), Option<RasterGlyph>>,
 }
 
@@ -36,7 +41,15 @@ impl FontEngine {
     pub fn from_ttf_bytes(bytes: Vec<u8>) -> Option<Self> {
         let font = FontVec::try_from_vec(bytes).ok()?;
         Some(Self {
-            font: Some(font),
+            font: Some(FontData::Owned(font)),
+            cache: BTreeMap::new(),
+        })
+    }
+
+    pub fn from_static_ttf(bytes: &'static [u8]) -> Option<Self> {
+        let font = FontRef::try_from_slice(bytes).ok()?;
+        Some(Self {
+            font: Some(FontData::Static(font)),
             cache: BTreeMap::new(),
         })
     }
@@ -54,8 +67,12 @@ impl FontEngine {
         let Some(ref font) = self.font else {
             return (px_size as i32 * 4) / 5;
         };
-        let scaled = font.as_scaled(PxScale::from(px_size as f32));
-        libm::ceilf(scaled.ascent()) as i32
+        let scale = PxScale::from(px_size as f32);
+        let a = match font {
+            FontData::Owned(f) => f.as_scaled(scale).ascent(),
+            FontData::Static(f) => f.as_scaled(scale).ascent(),
+        };
+        libm::ceilf(a) as i32
     }
 
     /// Rasterizes `ch` at `px_size` pixels. Returns `None` if no TTF is loaded or the glyph is
@@ -73,59 +90,65 @@ impl FontEngine {
     }
 
     fn rasterize_uncached(&self, ch: char, px_size: u16) -> Option<RasterGlyph> {
-        let font = self.font.as_ref()?;
-        let gid = font.glyph_id(ch);
-        // GlyphId(0) is .notdef; allow whitespace to succeed with empty bitmap.
-        if gid == GlyphId(0) && !ch.is_whitespace() {
-            return None;
+        match self.font.as_ref()? {
+            FontData::Owned(f) => rasterize_with_font(f, ch, px_size),
+            FontData::Static(f) => rasterize_with_font(f, ch, px_size),
         }
-        let scale = PxScale::from(px_size as f32);
-        let scaled = font.as_scaled(scale);
-        let adv = libm::ceilf(scaled.h_advance(gid)).max(1.0) as usize;
-
-        let glyph = gid.with_scale(scale);
-        let Some(outlined) = font.outline_glyph(glyph) else {
-            return Some(RasterGlyph {
-                width: 0,
-                height: 0,
-                x_off: 0,
-                y_off: 0,
-                advance: adv,
-                alpha: Vec::new(),
-            });
-        };
-
-        let bb = outlined.px_bounds();
-        let w = libm::ceilf(bb.width()).max(0.0) as usize;
-        let h = libm::ceilf(bb.height()).max(0.0) as usize;
-        if w == 0 || h == 0 || w > 128 || h > 128 {
-            return Some(RasterGlyph {
-                width: 0,
-                height: 0,
-                x_off: 0,
-                y_off: 0,
-                advance: adv,
-                alpha: Vec::new(),
-            });
-        }
-
-        let mut alpha = vec![0u8; w * h];
-        outlined.draw(|x, y, cov| {
-            let xi = x as usize;
-            let yi = y as usize;
-            if xi < w && yi < h {
-                let c = (cov * 255.0 + 0.5).clamp(0.0, 255.0) as u8;
-                alpha[yi * w + xi] = c;
-            }
-        });
-
-        Some(RasterGlyph {
-            width: w,
-            height: h,
-            x_off: libm::floorf(bb.min.x) as i32,
-            y_off: libm::floorf(bb.min.y) as i32,
-            advance: adv,
-            alpha,
-        })
     }
+}
+
+fn rasterize_with_font<F: Font>(font: &F, ch: char, px_size: u16) -> Option<RasterGlyph> {
+    let gid = font.glyph_id(ch);
+    // GlyphId(0) is .notdef; allow whitespace to succeed with empty bitmap.
+    if gid == GlyphId(0) && !ch.is_whitespace() {
+        return None;
+    }
+    let scale = PxScale::from(px_size as f32);
+    let scaled = font.as_scaled(scale);
+    let adv = libm::ceilf(scaled.h_advance(gid)).max(1.0) as usize;
+
+    let glyph = gid.with_scale(scale);
+    let Some(outlined) = font.outline_glyph(glyph) else {
+        return Some(RasterGlyph {
+            width: 0,
+            height: 0,
+            x_off: 0,
+            y_off: 0,
+            advance: adv,
+            alpha: Vec::new(),
+        });
+    };
+
+    let bb = outlined.px_bounds();
+    let w = libm::ceilf(bb.width()).max(0.0) as usize;
+    let h = libm::ceilf(bb.height()).max(0.0) as usize;
+    if w == 0 || h == 0 || w > 128 || h > 128 {
+        return Some(RasterGlyph {
+            width: 0,
+            height: 0,
+            x_off: 0,
+            y_off: 0,
+            advance: adv,
+            alpha: Vec::new(),
+        });
+    }
+
+    let mut alpha = vec![0u8; w * h];
+    outlined.draw(|x, y, cov| {
+        let xi = x as usize;
+        let yi = y as usize;
+        if xi < w && yi < h {
+            let c = (cov * 255.0 + 0.5).clamp(0.0, 255.0) as u8;
+            alpha[yi * w + xi] = c;
+        }
+    });
+
+    Some(RasterGlyph {
+        width: w,
+        height: h,
+        x_off: libm::floorf(bb.min.x) as i32,
+        y_off: libm::floorf(bb.min.y) as i32,
+        advance: adv,
+        alpha,
+    })
 }

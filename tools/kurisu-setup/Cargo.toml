@@ -12,6 +12,10 @@ path = "src/lib.rs"
 name = "kurisu-setup"
 path = "src/main.rs"
 
+[features]
+default = ["embed-assets"]
+embed-assets = []
+
 [dependencies]
 ab_glyph = { version = "0.2", default-features = false, features = ["libm"] }
 libm = "0.2"

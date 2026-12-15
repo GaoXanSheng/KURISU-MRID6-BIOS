@@ -384,6 +384,37 @@ fn main() {
         // Keyboard
         for key in window.get_keys_pressed(KeyRepeat::Yes) {
             dirty = true;
+            if app.is_editing_numeric() {
+                match key {
+                    Key::Escape => {
+                        app.handle_escape();
+                    }
+                    Key::Enter | Key::NumPadEnter => {
+                        app.activate_enter();
+                    }
+                    Key::Backspace => {
+                        app.handle_numeric_char('\x08');
+                    }
+                    Key::Key0 | Key::NumPad0 => { app.handle_numeric_char('0'); }
+                    Key::Key1 | Key::NumPad1 => { app.handle_numeric_char('1'); }
+                    Key::Key2 | Key::NumPad2 => { app.handle_numeric_char('2'); }
+                    Key::Key3 | Key::NumPad3 => { app.handle_numeric_char('3'); }
+                    Key::Key4 | Key::NumPad4 => { app.handle_numeric_char('4'); }
+                    Key::Key5 | Key::NumPad5 => { app.handle_numeric_char('5'); }
+                    Key::Key6 | Key::NumPad6 => { app.handle_numeric_char('6'); }
+                    Key::Key7 | Key::NumPad7 => { app.handle_numeric_char('7'); }
+                    Key::Key8 | Key::NumPad8 => { app.handle_numeric_char('8'); }
+                    Key::Key9 | Key::NumPad9 => { app.handle_numeric_char('9'); }
+                    Key::A => { app.handle_numeric_char('A'); }
+                    Key::B => { app.handle_numeric_char('B'); }
+                    Key::C => { app.handle_numeric_char('C'); }
+                    Key::D => { app.handle_numeric_char('D'); }
+                    Key::E => { app.handle_numeric_char('E'); }
+                    Key::F => { app.handle_numeric_char('F'); }
+                    _ => dirty = false,
+                }
+                continue;
+            }
             match key {
                 Key::Up => app.move_up(),
                 Key::Down => app.move_down(),
@@ -416,10 +447,28 @@ fn main() {
                         app.toggle_focus();
                     }
                 }
+                Key::Key0 | Key::NumPad0 => { if !app.handle_numeric_char('0') { dirty = false; } }
+                Key::Key1 | Key::NumPad1 => { if !app.handle_numeric_char('1') { dirty = false; } }
+                Key::Key2 | Key::NumPad2 => { if !app.handle_numeric_char('2') { dirty = false; } }
+                Key::Key3 | Key::NumPad3 => { if !app.handle_numeric_char('3') { dirty = false; } }
+                Key::Key4 | Key::NumPad4 => { if !app.handle_numeric_char('4') { dirty = false; } }
+                Key::Key5 | Key::NumPad5 => { if !app.handle_numeric_char('5') { dirty = false; } }
+                Key::Key6 | Key::NumPad6 => { if !app.handle_numeric_char('6') { dirty = false; } }
+                Key::Key7 | Key::NumPad7 => { if !app.handle_numeric_char('7') { dirty = false; } }
+                Key::Key8 | Key::NumPad8 => { if !app.handle_numeric_char('8') { dirty = false; } }
+                Key::Key9 | Key::NumPad9 => { if !app.handle_numeric_char('9') { dirty = false; } }
+                Key::A => { if !app.handle_numeric_char('A') { dirty = false; } }
+                Key::B => { if !app.handle_numeric_char('B') { dirty = false; } }
+                Key::C => { if !app.handle_numeric_char('C') { dirty = false; } }
+                Key::D => { if !app.handle_numeric_char('D') { dirty = false; } }
+                Key::E => { if !app.handle_numeric_char('E') { dirty = false; } }
+                Key::F => { if !app.handle_numeric_char('F') { dirty = false; } }
                 Key::H => app.toggle_hidden(),
                 Key::L => app.toggle_language(),
-                Key::Equal | Key::NumPadPlus | Key::F8 => app.adjust_scale(0.25),
-                Key::Minus | Key::NumPadMinus | Key::F7 => app.adjust_scale(-0.25),
+                Key::Equal | Key::NumPadPlus => app.adjust_selected_item(1),
+                Key::Minus | Key::NumPadMinus => app.adjust_selected_item(-1),
+                Key::F8 => app.adjust_scale(0.25),
+                Key::F7 => app.adjust_scale(-0.25),
                 Key::F9 => {
                     let msg = if app.lang_zh {
                         String::from("[桌面预览] 真机按 F9 将一键进入原厂 Insyde H2O Setup。")

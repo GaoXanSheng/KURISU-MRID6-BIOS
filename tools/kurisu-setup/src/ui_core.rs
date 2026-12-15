@@ -18,7 +18,7 @@ use crate::canvas::{
 };
 use crate::category::{filter_by_category, CategoryId, FormSetEntry, ALL_CATEGORIES};
 use crate::hii_pkg::{RawGuid, StringTable};
-use crate::ifr::{Form, FormSet, OneOfOption, Question, QuestionKind};
+use crate::ifr::{Form, FormSet, OneOfOption, Question, QuestionKind, ValueSize};
 use crate::override_pack::OverridePack;
 use crate::ttf::FontEngine;
 
@@ -94,7 +94,21 @@ enum HitAction {
     DropdownPick(usize),
     ToggleCheckBox(usize),
     NumericStep(usize, i32),
+    EditNumeric(usize),
     EnterRef(usize),
+}
+
+#[derive(Clone, Debug)]
+pub struct NumericEditState {
+    pub vis_idx: usize,
+    pub q_idx: usize,
+    pub buf: String,
+    pub hex: bool,
+    pub min: u64,
+    pub max: u64,
+    pub size: ValueSize,
+    pub step: u64,
+    pub replace_on_first: bool,
 }
 
 #[derive(Clone, Debug)]
@@ -127,6 +141,12 @@ pub struct UiCore<C: ConfigBackend, B: BootBackend> {
     pub item_cursor: usize,
     pub item_scroll: usize,
     pub dropdown: Option<DropdownState>,
+    pub numeric_edit: Option<NumericEditState>,
+    numeric_edit_box: Rect,
+    last_item_rows: usize,
+    last_fs_rows: usize,
+    last_boot_rows: usize,
+    last_file_rows: usize,
 
     // Boot Manager state
     pub boot_entries: Vec<BootEntry>,
@@ -205,6 +225,12 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             item_cursor: 0,
             item_scroll: 0,
             dropdown: None,
+            numeric_edit: None,
+            numeric_edit_box: Rect::default(),
+            last_item_rows: 16,
+            last_fs_rows: 16,
+            last_boot_rows: 16,
+            last_file_rows: 16,
             boot_entries: Vec::new(),
             boot_loaded: false,
             boot_cursor: 0,
@@ -255,6 +281,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn adjust_scale(&mut self, delta: f32) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.dropdown = None;
         self.scale_manual = true;
         self.ui_scale = (self.ui_scale + delta).clamp(0.75, 3.0);
@@ -285,6 +314,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
     pub fn reset_form_selection(&mut self) {
         self.dropdown = None;
+        self.numeric_edit = None;
         self.form_stack.clear();
         self.item_cursor = 0;
         self.item_scroll = 0;
@@ -371,6 +401,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn toggle_focus(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.dropdown = None;
         self.confirm_discard_exit = false;
         self.focus = match self.focus {
@@ -380,6 +413,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn toggle_hidden(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.dropdown = None;
         self.show_hidden = !self.show_hidden;
         self.item_cursor = 0;
@@ -399,6 +435,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn toggle_language(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.dropdown = None;
         self.lang_zh = !self.lang_zh;
         let msg = if self.lang_zh {
@@ -411,6 +450,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
     pub fn open_category(&mut self, cat_idx: usize) {
         self.dropdown = None;
+        self.numeric_edit = None;
         self.view_mode = ViewMode::Settings;
         self.cat_idx = cat_idx.min(ALL_CATEGORIES.len() - 1);
         self.fs_cursor = 0;
@@ -443,6 +483,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
     pub fn open_boot_manager(&mut self) {
         self.dropdown = None;
+        self.numeric_edit = None;
         self.view_mode = ViewMode::BootManager;
         if !self.boot_loaded {
             self.refresh_boot_entries();
@@ -494,6 +535,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
     pub fn open_boot_from_file(&mut self) {
         self.dropdown = None;
+        self.numeric_edit = None;
         self.view_mode = ViewMode::BootFromFile;
         if !self.volumes_loaded {
             self.refresh_volumes();
@@ -637,7 +679,247 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         UiEvent::None
     }
 
+    fn ensure_item_visible(&mut self) {
+        let rows = self.last_item_rows.max(1);
+        if self.item_cursor < self.item_scroll {
+            self.item_scroll = self.item_cursor;
+        } else if self.item_cursor >= self.item_scroll + rows {
+            self.item_scroll = self.item_cursor + 1 - rows;
+        }
+    }
+
+    fn ensure_fs_visible(&mut self) {
+        let rows = self.last_fs_rows.max(1);
+        if self.fs_cursor < self.fs_scroll {
+            self.fs_scroll = self.fs_cursor;
+        } else if self.fs_cursor >= self.fs_scroll + rows {
+            self.fs_scroll = self.fs_cursor + 1 - rows;
+        }
+    }
+
+    fn ensure_boot_visible(&mut self) {
+        let rows = self.last_boot_rows.max(1);
+        if self.boot_cursor < self.boot_scroll {
+            self.boot_scroll = self.boot_cursor;
+        } else if self.boot_cursor >= self.boot_scroll + rows {
+            self.boot_scroll = self.boot_cursor + 1 - rows;
+        }
+    }
+
+    fn ensure_file_visible(&mut self) {
+        let rows = self.last_file_rows.max(1);
+        if self.file_cursor < self.file_scroll {
+            self.file_scroll = self.file_cursor;
+        } else if self.file_cursor >= self.file_scroll + rows {
+            self.file_scroll = self.file_cursor + 1 - rows;
+        }
+    }
+
+    pub fn is_editing_numeric(&self) -> bool {
+        self.numeric_edit.is_some()
+    }
+
+    pub fn begin_numeric_edit(&mut self, vis_idx: usize, initial_char: Option<char>) -> bool {
+        let vis = self.visible_question_indices();
+        let Some(&q_idx) = vis.get(vis_idx) else {
+            return false;
+        };
+        let Some(fs_idx) = self.current_formset_index() else {
+            return false;
+        };
+        let Some(form_id) = self.form_stack.last().copied() else {
+            return false;
+        };
+        let Some(q) = self.form_sets[fs_idx]
+            .form_set
+            .find_form(form_id)
+            .and_then(|f| f.questions.get(q_idx))
+            .cloned()
+        else {
+            return false;
+        };
+        if q.grayout {
+            return false;
+        }
+        let QuestionKind::Numeric { size, min, max, step, hex } = q.kind else {
+            return false;
+        };
+        if let Some(ch) = initial_char {
+            let valid = if hex {
+                ch.is_ascii_hexdigit()
+            } else {
+                ch.is_ascii_digit()
+            };
+            if !valid {
+                return false;
+            }
+        }
+        let fs = &self.form_sets[fs_idx].form_set;
+        let dp = &self.form_sets[fs_idx].device_path;
+        let Some(cur) = self.config.read_value(fs, dp, &q) else {
+            let msg = if self.lang_zh {
+                String::from("无法编辑：该变量区不可读取。")
+            } else {
+                String::from("Cannot edit: VarStore not readable.")
+            };
+            self.set_status(msg, true);
+            return false;
+        };
+        let (buf, replace_on_first) = match initial_char {
+            Some(ch) => {
+                let mut s = String::new();
+                s.push(if hex { ch.to_ascii_uppercase() } else { ch });
+                (s, false)
+            }
+            None => {
+                let s = if hex {
+                    format!("{:X}", cur)
+                } else {
+                    format!("{}", cur)
+                };
+                (s, true)
+            }
+        };
+        self.focus = FocusPane::Items;
+        self.item_cursor = vis_idx;
+        self.ensure_item_visible();
+        self.dropdown = None;
+        self.confirm_discard_exit = false;
+        self.numeric_edit = Some(NumericEditState {
+            vis_idx,
+            q_idx,
+            buf,
+            hex,
+            min,
+            max,
+            size,
+            step,
+            replace_on_first,
+        });
+        let msg = if self.lang_zh {
+            if hex {
+                format!("十六进制输入 [0x{:X}..0x{:X}]：直接键入，Enter 确认，ESC 取消。", min, max)
+            } else {
+                format!("数值输入 [{}..{}]：直接键入，Enter 确认，ESC 取消。", min, max)
+            }
+        } else if hex {
+            format!("Hex input [0x{:X}..0x{:X}]: type digits, Enter to apply, ESC to cancel.", min, max)
+        } else {
+            format!("Numeric input [{}..{}]: type digits, Enter to apply, ESC to cancel.", min, max)
+        };
+        self.set_status(msg, false);
+        true
+    }
+
+    pub fn handle_numeric_char(&mut self, ch: char) -> bool {
+        if let Some(ref mut ed) = self.numeric_edit {
+            if ch == '\x08' {
+                ed.replace_on_first = false;
+                ed.buf.pop();
+                return true;
+            }
+            let valid = if ed.hex {
+                ch.is_ascii_hexdigit()
+            } else {
+                ch.is_ascii_digit()
+            };
+            if valid {
+                if ed.replace_on_first {
+                    ed.buf.clear();
+                    ed.replace_on_first = false;
+                }
+                if ed.buf.len() < 20 {
+                    ed.buf.push(if ed.hex { ch.to_ascii_uppercase() } else { ch });
+                }
+            }
+            return true;
+        }
+        if self.view_mode == ViewMode::Settings
+            && self.focus == FocusPane::Items
+            && self.dropdown.is_none()
+            && ch.is_ascii_hexdigit()
+        {
+            return self.begin_numeric_edit(self.item_cursor, Some(ch));
+        }
+        false
+    }
+
+    pub fn commit_numeric_edit(&mut self) {
+        let Some(ed) = self.numeric_edit.take() else {
+            return;
+        };
+        if ed.buf.is_empty() {
+            let msg = if self.lang_zh {
+                String::from("已取消数值输入。")
+            } else {
+                String::from("Numeric edit cancelled.")
+            };
+            self.set_status(msg, false);
+            return;
+        }
+        let radix = if ed.hex { 16 } else { 10 };
+        let parsed = match u64::from_str_radix(&ed.buf, radix) {
+            Ok(v) => v,
+            Err(_) => {
+                if ed.buf.chars().all(|c| c.is_digit(radix)) {
+                    u64::MAX
+                } else {
+                    let msg = if self.lang_zh {
+                        String::from("数值格式无效，已取消。")
+                    } else {
+                        String::from("Invalid numeric format.")
+                    };
+                    self.set_status(msg, true);
+                    return;
+                }
+            }
+        };
+        let clamped = parsed.clamp(ed.min, ed.max);
+        let Some(fs_idx) = self.current_formset_index() else {
+            return;
+        };
+        let Some(form_id) = self.form_stack.last().copied() else {
+            return;
+        };
+        let Some(q) = self.form_sets[fs_idx]
+            .form_set
+            .find_form(form_id)
+            .and_then(|f| f.questions.get(ed.q_idx))
+            .cloned()
+        else {
+            return;
+        };
+        if q.grayout {
+            return;
+        }
+        let fs = &self.form_sets[fs_idx].form_set;
+        let dp = &self.form_sets[fs_idx].device_path;
+        if self.config.write_value(fs, dp, &q, clamped) {
+            let dirty = self.config.dirty_store_count();
+            let msg = if self.lang_zh {
+                format!("已暂存修改，按 F10 通过 RouteConfig/NVRAM 保存（{} 个待保存）。", dirty)
+            } else {
+                format!("Staged edit. Press F10 to save ({} dirty).", dirty)
+            };
+            self.set_status(msg, false);
+        }
+    }
+
+    pub fn cancel_numeric_edit(&mut self) {
+        if self.numeric_edit.take().is_some() {
+            let msg = if self.lang_zh {
+                String::from("已取消数值输入。")
+            } else {
+                String::from("Numeric edit cancelled.")
+            };
+            self.set_status(msg, false);
+        }
+    }
+
     pub fn move_up(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.confirm_discard_exit = false;
         match self.view_mode {
             ViewMode::FrontPage => {
@@ -651,6 +933,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                     } else {
                         self.boot_cursor - 1
                     };
+                    self.ensure_boot_visible();
                 }
                 return;
             }
@@ -662,6 +945,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                         } else {
                             self.file_cursor - 1
                         };
+                        self.ensure_file_visible();
                     }
                 } else if !self.volumes.is_empty() {
                     self.vol_cursor = if self.vol_cursor == 0 {
@@ -683,6 +967,11 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 } else {
                     dd.cursor - 1
                 };
+                if dd.cursor < dd.scroll {
+                    dd.scroll = dd.cursor;
+                } else if dd.cursor >= dd.scroll + 8 {
+                    dd.scroll = dd.cursor + 1 - 8;
+                }
             }
             return;
         }
@@ -695,6 +984,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                     } else {
                         self.fs_cursor - 1
                     };
+                    self.ensure_fs_visible();
                     self.reset_form_selection();
                 }
             }
@@ -706,12 +996,16 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                     } else {
                         self.item_cursor - 1
                     };
+                    self.ensure_item_visible();
                 }
             }
         }
     }
 
     pub fn move_down(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.confirm_discard_exit = false;
         match self.view_mode {
             ViewMode::FrontPage => {
@@ -721,6 +1015,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             ViewMode::BootManager => {
                 if !self.boot_entries.is_empty() {
                     self.boot_cursor = (self.boot_cursor + 1) % self.boot_entries.len();
+                    self.ensure_boot_visible();
                 }
                 return;
             }
@@ -728,6 +1023,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 if self.file_focus_right {
                     if !self.fs_entries.is_empty() {
                         self.file_cursor = (self.file_cursor + 1) % self.fs_entries.len();
+                        self.ensure_file_visible();
                     }
                 } else if !self.volumes.is_empty() {
                     self.vol_cursor = (self.vol_cursor + 1) % self.volumes.len();
@@ -741,6 +1037,11 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         if let Some(ref mut dd) = self.dropdown {
             if !dd.options.is_empty() {
                 dd.cursor = (dd.cursor + 1) % dd.options.len();
+                if dd.cursor < dd.scroll {
+                    dd.scroll = dd.cursor;
+                } else if dd.cursor >= dd.scroll + 8 {
+                    dd.scroll = dd.cursor + 1 - 8;
+                }
             }
             return;
         }
@@ -749,6 +1050,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 let len = self.current_category_formsets().len();
                 if len > 0 {
                     self.fs_cursor = (self.fs_cursor + 1) % len;
+                    self.ensure_fs_visible();
                     self.reset_form_selection();
                 }
             }
@@ -756,12 +1058,16 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 let len = self.visible_question_indices().len();
                 if len > 0 {
                     self.item_cursor = (self.item_cursor + 1) % len;
+                    self.ensure_item_visible();
                 }
             }
         }
     }
 
     pub fn move_left(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.confirm_discard_exit = false;
         match self.view_mode {
             ViewMode::FrontPage => {
@@ -799,6 +1105,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn move_right(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.confirm_discard_exit = false;
         match self.view_mode {
             ViewMode::FrontPage => {
@@ -831,7 +1140,13 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn activate_enter(&mut self) -> UiEvent {
-        self.confirm_discard_exit = false;
+        if self.numeric_edit.is_some() {
+            self.commit_numeric_edit();
+            return UiEvent::None;
+        }
+        if !(self.view_mode == ViewMode::FrontPage && self.front_cursor == 0) {
+            self.confirm_discard_exit = false;
+        }
         match self.view_mode {
             ViewMode::FrontPage => return self.activate_front_tile(self.front_cursor),
             ViewMode::BootManager => {
@@ -874,6 +1189,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                     Some(QuestionKind::OneOf { .. }) => {
                         self.open_dropdown_for_vis(self.item_cursor);
                     }
+                    Some(QuestionKind::Numeric { .. }) => {
+                        self.begin_numeric_edit(self.item_cursor, None);
+                    }
                     _ => {
                         self.adjust_selected_item(1);
                     }
@@ -903,6 +1221,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         else {
             return;
         };
+        if q.grayout {
+            return;
+        }
         let QuestionKind::OneOf { options, .. } = &q.kind else {
             return;
         };
@@ -929,13 +1250,15 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
         self.focus = FocusPane::Items;
         self.item_cursor = vis_idx;
+        self.numeric_edit = None;
+        let init_scroll = if cur_idx >= 8 { cur_idx + 1 - 8 } else { 0 };
         self.dropdown = Some(DropdownState {
             vis_idx,
             q_idx,
             anchor,
             options: options.clone(),
             cursor: cur_idx,
-            scroll: 0,
+            scroll: init_scroll,
         });
     }
 
@@ -972,6 +1295,10 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn handle_escape(&mut self) -> bool {
+        if self.numeric_edit.is_some() {
+            self.cancel_numeric_edit();
+            return false;
+        }
         if self.dropdown.is_some() {
             self.dropdown = None;
             return false;
@@ -1028,6 +1355,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn save_changes(&mut self) {
+        if self.numeric_edit.is_some() {
+            return;
+        }
         self.dropdown = None;
         let dirty = self.config.dirty_store_count();
         if dirty == 0 {
@@ -1068,6 +1398,13 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn adjust_selected_item(&mut self, delta: i32) {
+        if self.view_mode != ViewMode::Settings
+            || self.focus != FocusPane::Items
+            || self.dropdown.is_some()
+            || self.numeric_edit.is_some()
+        {
+            return;
+        }
         self.adjust_item_by_vis(self.item_cursor, delta);
     }
 
@@ -1091,6 +1428,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         else {
             return;
         };
+        if q.grayout {
+            return;
+        }
         let fs = &self.form_sets[fs_idx].form_set;
         let dp = &self.form_sets[fs_idx].device_path;
         let Some(cur) = self.config.read_value(fs, dp, &q) else {
@@ -1165,6 +1505,10 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn on_mouse_right_click(&mut self) {
+        if self.numeric_edit.is_some() {
+            self.cancel_numeric_edit();
+            return;
+        }
         if self.dropdown.is_some() {
             self.dropdown = None;
         } else if self.view_mode == ViewMode::BootFromFile {
@@ -1184,7 +1528,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     }
 
     pub fn on_mouse_scroll(&mut self, delta_lines: i32) {
-        if delta_lines == 0 {
+        if delta_lines == 0 || self.numeric_edit.is_some() {
             return;
         }
         if let Some(ref mut dd) = self.dropdown {
@@ -1200,26 +1544,25 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             return;
         }
 
+        let step = delta_lines.unsigned_abs() as usize;
         match self.view_mode {
             ViewMode::BootManager => {
                 let len = self.boot_entries.len();
-                if len > 0 {
-                    if delta_lines < 0 {
-                        self.boot_scroll = (self.boot_scroll + 1).min(len.saturating_sub(1));
-                    } else {
-                        self.boot_scroll = self.boot_scroll.saturating_sub(1);
-                    }
+                let max_scroll = len.saturating_sub(self.last_boot_rows.max(1));
+                if delta_lines < 0 {
+                    self.boot_scroll = (self.boot_scroll + step).min(max_scroll);
+                } else {
+                    self.boot_scroll = self.boot_scroll.saturating_sub(step);
                 }
                 return;
             }
             ViewMode::BootFromFile => {
                 let len = self.fs_entries.len();
-                if len > 0 {
-                    if delta_lines < 0 {
-                        self.file_scroll = (self.file_scroll + 1).min(len.saturating_sub(1));
-                    } else {
-                        self.file_scroll = self.file_scroll.saturating_sub(1);
-                    }
+                let max_scroll = len.saturating_sub(self.last_file_rows.max(1));
+                if delta_lines < 0 {
+                    self.file_scroll = (self.file_scroll + step).min(max_scroll);
+                } else {
+                    self.file_scroll = self.file_scroll.saturating_sub(step);
                 }
                 return;
             }
@@ -1229,23 +1572,19 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
         if self.left_pane_rect.contains(self.mouse_x, self.mouse_y) {
             let len = self.current_category_formsets().len();
-            if len > 0 {
-                if delta_lines < 0 {
-                    self.fs_scroll = (self.fs_scroll + 1).min(len.saturating_sub(1));
-                } else {
-                    self.fs_scroll = self.fs_scroll.saturating_sub(1);
-                }
+            let max_scroll = len.saturating_sub(self.last_fs_rows.max(1));
+            if delta_lines < 0 {
+                self.fs_scroll = (self.fs_scroll + step).min(max_scroll);
+            } else {
+                self.fs_scroll = self.fs_scroll.saturating_sub(step);
             }
         } else {
             let len = self.visible_question_indices().len();
-            if len > 0 {
-                let step = delta_lines.unsigned_abs() as usize;
-                if delta_lines < 0 {
-                    self.item_scroll = (self.item_scroll + step).min(len.saturating_sub(1));
-                    self.item_cursor = self.item_cursor.max(self.item_scroll);
-                } else {
-                    self.item_scroll = self.item_scroll.saturating_sub(step);
-                }
+            let max_scroll = len.saturating_sub(self.last_item_rows.max(1));
+            if delta_lines < 0 {
+                self.item_scroll = (self.item_scroll + step).min(max_scroll);
+            } else {
+                self.item_scroll = self.item_scroll.saturating_sub(step);
             }
         }
     }
@@ -1253,10 +1592,17 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
     pub fn on_mouse_down(&mut self, x: i32, y: i32) -> UiEvent {
         self.mouse_x = x;
         self.mouse_y = y;
-        self.confirm_discard_exit = false;
+
+        if self.numeric_edit.is_some() {
+            if !self.numeric_edit_box.contains(x, y) {
+                self.cancel_numeric_edit();
+            }
+            return UiEvent::None;
+        }
 
         // 1. If dropdown overlay is open, handle it exclusively
         if self.dropdown.is_some() {
+            self.confirm_discard_exit = false;
             for (r, act) in self.dropdown_zones.clone() {
                 if r.contains(x, y) {
                     if let HitAction::DropdownPick(idx) = act {
@@ -1284,8 +1630,13 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         }
 
         let Some(action) = hit else {
+            self.confirm_discard_exit = false;
             return UiEvent::None;
         };
+
+        if !matches!(action, HitAction::ExitBtn | HitAction::FrontTile(0)) {
+            self.confirm_discard_exit = false;
+        }
 
         match action {
             HitAction::GoFrontPage => {
@@ -1428,6 +1779,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 self.item_cursor = vi;
                 self.adjust_item_by_vis(vi, delta);
             }
+            HitAction::EditNumeric(vi) => {
+                self.begin_numeric_edit(vi, None);
+            }
             HitAction::EnterRef(vi) => {
                 self.focus = FocusPane::Items;
                 self.item_cursor = vi;
@@ -1452,6 +1806,8 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         self.hit_zones.clear();
         self.dropdown_zones.clear();
         self.dropdown_box = Rect::default();
+        self.numeric_edit_box = Rect::default();
+        let overlay_open = self.dropdown.is_some() || self.numeric_edit.is_some();
 
         // 1. Wallpaper background (cached Cover-fit)
         if let Some(ref bg) = self.background {
@@ -1556,7 +1912,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             let tw = lw + scale_u(22, sc);
             let tr = Rect::new(hx, tab_y, tw, tab_h);
             let active = self.view_mode == mode;
-            let hovered = tr.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+            let hovered = tr.contains(self.mouse_x, self.mouse_y) && !overlay_open;
 
             if active {
                 canvas.fill_round_rect_alpha(tr.x, tr.y, tr.w, tr.h, rad_pill, crimson, 240);
@@ -1631,7 +1987,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             let bw_btn = lw + scale_u(14, sc);
             rx = rx.saturating_sub(bw_btn);
             let br = Rect::new(rx, scale_u(12, sc), bw_btn, scale_u(26, sc));
-            let hov = br.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+            let hov = br.contains(self.mouse_x, self.mouse_y) && !overlay_open;
             let (bg_c, fg_c, brd_c) = if highlight && act == HitAction::SaveF10 {
                 (nixie, rgb(0x18, 0x0A, 0x08), nixie)
             } else if highlight && act == HitAction::ToggleHidden {
@@ -1720,7 +2076,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             let tw = lw + scale_u(18, sc);
             let tr = Rect::new(sx, body_y, tw, scale_u(26, sc));
             let active = i == self.cat_idx;
-            let hovered = tr.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+            let hovered = tr.contains(self.mouse_x, self.mouse_y) && !overlay_open;
             canvas.fill_round_rect_alpha(
                 tr.x,
                 tr.y,
@@ -1761,7 +2117,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             let vx = pad + ui_total_w.saturating_sub(v_w);
             if vx > sx + scale_u(8, sc) {
                 let vr = Rect::new(vx, body_y, v_w, scale_u(26, sc));
-                let vhov = vr.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+                let vhov = vr.contains(self.mouse_x, self.mouse_y) && !overlay_open;
                 canvas.fill_round_rect_alpha(
                     vr.x,
                     vr.y,
@@ -1837,9 +2193,11 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         let row_h = line_height_scaled(f_body, sc);
         let list_top = left_rect.y + pane_hdr_h + scale_u(8, sc);
         let max_rows = set_h.saturating_sub(pane_hdr_h + scale_u(16, sc)) / row_h;
+        self.last_fs_rows = max_rows.max(1);
         let fs_list = self.current_category_formsets();
-        if self.fs_scroll >= fs_list.len() {
-            self.fs_scroll = 0;
+        let max_fs_scroll = fs_list.len().saturating_sub(max_rows.max(1));
+        if self.fs_scroll > max_fs_scroll {
+            self.fs_scroll = max_fs_scroll;
         }
 
         for (slot, &fs_idx) in fs_list
@@ -1857,7 +2215,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                 row_h.saturating_sub(scale_u(4, sc)),
             );
             let selected = vi == self.fs_cursor;
-            let hov = r_rect.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+            let hov = r_rect.contains(self.mouse_x, self.mouse_y) && !overlay_open;
             if selected {
                 canvas.fill_round_rect_alpha(
                     r_rect.x,
@@ -2033,16 +2391,14 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
 
         // Settings Items List + Web Controls
         let vis = self.visible_question_indices();
+        self.last_item_rows = max_rows.max(1);
         if !vis.is_empty() {
             if self.item_cursor >= vis.len() {
                 self.item_cursor = vis.len() - 1;
             }
-            if max_rows > 0 {
-                if self.item_cursor < self.item_scroll {
-                    self.item_scroll = self.item_cursor;
-                } else if self.item_cursor >= self.item_scroll + max_rows {
-                    self.item_scroll = self.item_cursor + 1 - max_rows;
-                }
+            let max_item_scroll = vis.len().saturating_sub(max_rows.max(1));
+            if self.item_scroll > max_item_scroll {
+                self.item_scroll = max_item_scroll;
             }
         } else {
             self.item_cursor = 0;
@@ -2078,7 +2434,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                     let abs_idx = self.item_scroll + slot;
                     let r_rect = Rect::new(row_x, ry, row_w, row_h.saturating_sub(scale_u(4, sc)));
                     let selected = abs_idx == self.item_cursor && self.focus == FocusPane::Items;
-                    let hov = r_rect.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+                    let hov = r_rect.contains(self.mouse_x, self.mouse_y) && !overlay_open;
                     let q = &form.questions[q_idx];
 
                     if selected || hov {
@@ -2199,7 +2555,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                             };
                             let dd_r = Rect::new(ctrl_x, cy, ctrl_w, ch);
                             let dd_hov =
-                                dd_r.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+                                dd_r.contains(self.mouse_x, self.mouse_y) && !overlay_open;
                             let dd_open = self
                                 .dropdown
                                 .as_ref()
@@ -2289,10 +2645,23 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                                 .push((sw_r, HitAction::ToggleCheckBox(abs_idx)));
                         }
                         QuestionKind::Numeric { hex, .. } => {
-                            let val_txt = match self.config.read_value(&fs_clone, &dp_clone, q) {
-                                Some(v) if *hex => format!("0x{:X}", v),
-                                Some(v) => format!("{}", v),
-                                None => String::from("N/A"),
+                            let editing_this = self
+                                .numeric_edit
+                                .as_ref()
+                                .filter(|e| e.vis_idx == abs_idx)
+                                .cloned();
+                            let val_txt = if let Some(ref ed) = editing_this {
+                                if *hex {
+                                    format!("0x{}_", ed.buf)
+                                } else {
+                                    format!("{}_", ed.buf)
+                                }
+                            } else {
+                                match self.config.read_value(&fs_clone, &dp_clone, q) {
+                                    Some(v) if *hex => format!("0x{:X}", v),
+                                    Some(v) => format!("{}", v),
+                                    None => String::from("N/A"),
+                                }
                             };
                             let btn_w = scale_u(26, sc);
                             let minus_r = Rect::new(ctrl_x, cy, btn_w, ch);
@@ -2304,7 +2673,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                                 ch,
                             );
                             for (br, sym, delta) in [(minus_r, "-", -1), (plus_r, "+", 1)] {
-                                let bh = br.contains(self.mouse_x, self.mouse_y);
+                                let bh = br.contains(self.mouse_x, self.mouse_y)
+                                    && !overlay_open
+                                    && !q.grayout;
                                 canvas.fill_round_rect_alpha(
                                     br.x,
                                     br.y,
@@ -2329,15 +2700,61 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
                                 self.hit_zones
                                     .push((br, HitAction::NumericStep(abs_idx, delta)));
                             }
-                            canvas.fill_round_rect_alpha(
-                                mid_v.x, mid_v.y, mid_v.w, mid_v.h, rad_pill, ctrl_bg, 210,
-                            );
+                            let mid_hov = mid_v.contains(self.mouse_x, self.mouse_y)
+                                && !overlay_open
+                                && !q.grayout;
+                            if editing_this.is_some() {
+                                self.numeric_edit_box = mid_v;
+                                canvas.fill_round_rect_alpha(
+                                    mid_v.x,
+                                    mid_v.y,
+                                    mid_v.w,
+                                    mid_v.h,
+                                    rad_pill,
+                                    rgb(0x4E, 0x20, 0x28),
+                                    245,
+                                );
+                                canvas.stroke_round_rect_alpha(
+                                    mid_v.x, mid_v.y, mid_v.w, mid_v.h, rad_pill, nixie, 250,
+                                );
+                            } else {
+                                canvas.fill_round_rect_alpha(
+                                    mid_v.x,
+                                    mid_v.y,
+                                    mid_v.w,
+                                    mid_v.h,
+                                    rad_pill,
+                                    if mid_hov { ctrl_hover } else { ctrl_bg },
+                                    210,
+                                );
+                                if mid_hov || is_mod {
+                                    canvas.stroke_round_rect_alpha(
+                                        mid_v.x,
+                                        mid_v.y,
+                                        mid_v.w,
+                                        mid_v.h,
+                                        rad_pill,
+                                        if mid_hov { crimson_hi } else { ok_col },
+                                        190,
+                                    );
+                                }
+                                if !q.grayout {
+                                    self.hit_zones
+                                        .push((mid_v, HitAction::EditNumeric(abs_idx)));
+                                }
+                            }
                             canvas.draw_text_utf8(
                                 mid_v.x + scale_u(10, sc),
                                 mid_v.y + scale_u(3, sc),
                                 mid_v.w.saturating_sub(scale_u(12, sc)),
                                 &val_txt,
-                                if is_mod { ok_col } else { ivory },
+                                if editing_this.is_some() {
+                                    nixie
+                                } else if is_mod {
+                                    ok_col
+                                } else {
+                                    ivory
+                                },
                                 f_small,
                                 &mut self.font,
                             );
@@ -2506,7 +2923,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
             let bw_b = lw + scale_u(20, sc);
             frx = frx.saturating_sub(bw_b);
             let br = Rect::new(frx, foot_y + scale_u(18, sc), bw_b, scale_u(28, sc));
-            let hov = br.contains(self.mouse_x, self.mouse_y) && self.dropdown.is_none();
+            let hov = br.contains(self.mouse_x, self.mouse_y) && !overlay_open;
             canvas.fill_round_rect_alpha(
                 br.x,
                 br.y,
@@ -3069,6 +3486,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         let list_y = area.y + hdr_h + scale_u(12, sc);
         let row_h = scale_u(44, sc);
         let max_rows = area.h.saturating_sub(hdr_h + scale_u(24, sc)) / row_h;
+        self.last_boot_rows = max_rows.max(1);
 
         if self.boot_entries.is_empty() {
             let empty_msg = if zh {
@@ -3091,12 +3509,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         if self.boot_cursor >= self.boot_entries.len() {
             self.boot_cursor = self.boot_entries.len() - 1;
         }
-        if max_rows > 0 {
-            if self.boot_cursor < self.boot_scroll {
-                self.boot_scroll = self.boot_cursor;
-            } else if self.boot_cursor >= self.boot_scroll + max_rows {
-                self.boot_scroll = self.boot_cursor + 1 - max_rows;
-            }
+        let max_boot_scroll = self.boot_entries.len().saturating_sub(max_rows.max(1));
+        if self.boot_scroll > max_boot_scroll {
+            self.boot_scroll = max_boot_scroll;
         }
 
         let entries = self.boot_entries.clone();
@@ -3458,6 +3873,7 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         );
 
         let max_rows = right_r.h.saturating_sub(hdr_h + scale_u(20, sc)) / row_h;
+        self.last_file_rows = max_rows.max(1);
         if self.fs_entries.is_empty() {
             let empty_msg = if zh {
                 "当前目录为空。"
@@ -3479,12 +3895,9 @@ impl<C: ConfigBackend, B: BootBackend> UiCore<C, B> {
         if self.file_cursor >= self.fs_entries.len() {
             self.file_cursor = self.fs_entries.len() - 1;
         }
-        if max_rows > 0 {
-            if self.file_cursor < self.file_scroll {
-                self.file_scroll = self.file_cursor;
-            } else if self.file_cursor >= self.file_scroll + max_rows {
-                self.file_scroll = self.file_cursor + 1 - max_rows;
-            }
+        let max_file_scroll = self.fs_entries.len().saturating_sub(max_rows.max(1));
+        if self.file_scroll > max_file_scroll {
+            self.file_scroll = max_file_scroll;
         }
 
         let entries = self.fs_entries.clone();

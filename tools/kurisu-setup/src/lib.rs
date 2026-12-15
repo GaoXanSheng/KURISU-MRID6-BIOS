@@ -273,4 +273,346 @@ mod tests {
         assert_eq!(entry.device_path, vec![0x7F, 0xFF, 0x04, 0x00]);
         assert_eq!(entry.optional_data, vec![0xAA, 0xBB]);
     }
+
+    #[derive(Default)]
+    struct TestConfig {
+        vals: alloc::collections::BTreeMap<u16, u64>,
+        dirty: alloc::collections::BTreeSet<u16>,
+    }
+
+    impl ui_core::ConfigBackend for TestConfig {
+        fn read_value(&mut self, _fs: &ifr::FormSet, _dp: &[u8], q: &ifr::Question) -> Option<u64> {
+            Some(*self.vals.get(&q.question_id).unwrap_or(&10))
+        }
+
+        fn write_value(
+            &mut self,
+            _fs: &ifr::FormSet,
+            _dp: &[u8],
+            q: &ifr::Question,
+            value: u64,
+        ) -> bool {
+            self.vals.insert(q.question_id, value);
+            self.dirty.insert(q.question_id);
+            true
+        }
+
+        fn is_modified(&self, _fs: &ifr::FormSet, q: &ifr::Question) -> bool {
+            self.dirty.contains(&q.question_id)
+        }
+
+        fn dirty_store_count(&self) -> usize {
+            self.dirty.len()
+        }
+
+        fn discard_all(&mut self) {
+            self.dirty.clear();
+        }
+
+        fn commit_all(&mut self) -> ui_core::CommitSummary {
+            let n = self.dirty.len();
+            self.dirty.clear();
+            ui_core::CommitSummary {
+                routed: n,
+                nvram_fallback: 0,
+                failed: 0,
+                last_err: 0,
+            }
+        }
+    }
+
+    #[derive(Default)]
+    struct TestBoot {
+        entries: Vec<boot_types::BootEntry>,
+    }
+
+    impl boot_types::BootBackend for TestBoot {
+        fn list_boot_entries(&mut self) -> Vec<boot_types::BootEntry> {
+            self.entries.clone()
+        }
+
+        fn boot_entry(&mut self, _entry: &boot_types::BootEntry) -> Result<(), u64> {
+            Ok(())
+        }
+
+        fn list_volumes(&mut self) -> Vec<boot_types::FsVolume> {
+            Vec::new()
+        }
+
+        fn list_dir(&mut self, _vol_idx: usize, _path: &str) -> Result<Vec<boot_types::FsEntry>, u64> {
+            Ok(Vec::new())
+        }
+
+        fn boot_efi_file(&mut self, _vol_idx: usize, _full_path: &str) -> Result<(), u64> {
+            Ok(())
+        }
+
+        fn launch_vendor_formset(&mut self, _formset_guid: hii_pkg::RawGuid) -> Result<(), u64> {
+            Ok(())
+        }
+    }
+
+    fn make_test_app(questions: Vec<ifr::Question>, boot_entries: Vec<boot_types::BootEntry>) -> ui_core::UiCore<TestConfig, TestBoot> {
+        let mut strings = hii_pkg::StringTable::default();
+        let mut en = alloc::collections::BTreeMap::new();
+        en.insert(1, alloc::string::String::from("Test FormSet"));
+        en.insert(2, alloc::string::String::from("Main Form"));
+        en.insert(3, alloc::string::String::from("Item"));
+        strings.langs.insert(alloc::string::String::from("en-US"), en);
+
+        let form_set = ifr::FormSet {
+            guid: hii_pkg::RawGuid([1; 16]),
+            title_id: 1,
+            help_id: 0,
+            var_stores: Vec::new(),
+            forms: vec![ifr::Form {
+                form_id: 1,
+                title_id: 2,
+                suppressed: false,
+                questions,
+            }],
+        };
+
+        let entry = category::FormSetEntry {
+            form_set,
+            strings,
+            category: category::CategoryId::PerformanceAmd,
+            device_path: Vec::new(),
+        };
+
+        let mut app = ui_core::UiCore::new(
+            vec![entry],
+            TestConfig::default(),
+            TestBoot { entries: boot_entries },
+            ttf::FontEngine::empty(),
+            override_pack::OverridePack::default(),
+        );
+        app.open_category(1);
+        app.focus = ui_core::FocusPane::Items;
+        app
+    }
+
+    #[test]
+    fn numeric_edit_decimal_and_hex_and_grayout() {
+        let qs = vec![
+            ifr::Question {
+                prompt_id: 3,
+                help_id: 0,
+                question_id: 1,
+                var_store_id: 1,
+                var_offset: 0,
+                suppressed: false,
+                grayout: false,
+                kind: ifr::QuestionKind::Numeric {
+                    size: ifr::ValueSize::U16,
+                    min: 5,
+                    max: 100,
+                    step: 1,
+                    hex: false,
+                },
+            },
+            ifr::Question {
+                prompt_id: 3,
+                help_id: 0,
+                question_id: 2,
+                var_store_id: 1,
+                var_offset: 2,
+                suppressed: false,
+                grayout: false,
+                kind: ifr::QuestionKind::Numeric {
+                    size: ifr::ValueSize::U16,
+                    min: 0,
+                    max: 0xFF,
+                    step: 1,
+                    hex: true,
+                },
+            },
+            ifr::Question {
+                prompt_id: 3,
+                help_id: 0,
+                question_id: 3,
+                var_store_id: 1,
+                var_offset: 4,
+                suppressed: false,
+                grayout: true,
+                kind: ifr::QuestionKind::Numeric {
+                    size: ifr::ValueSize::U8,
+                    min: 0,
+                    max: 50,
+                    step: 1,
+                    hex: false,
+                },
+            },
+        ];
+
+        let mut app = make_test_app(qs, Vec::new());
+
+        assert!(app.handle_numeric_char('2'));
+        assert!(app.is_editing_numeric());
+        app.handle_numeric_char('5');
+        app.handle_numeric_char('\x08');
+        app.handle_numeric_char('0');
+        let scale_before = app.ui_scale;
+        app.move_down();
+        app.adjust_scale(0.5);
+        assert_eq!(app.item_cursor, 0);
+        assert_eq!(app.ui_scale, scale_before);
+        app.activate_enter();
+        assert!(!app.is_editing_numeric());
+        assert_eq!(app.config.vals.get(&1), Some(&20));
+
+        app.activate_enter();
+        assert!(app.is_editing_numeric());
+        app.handle_numeric_char('9');
+        app.handle_numeric_char('9');
+        app.handle_numeric_char('9');
+        app.activate_enter();
+        assert_eq!(app.config.vals.get(&1), Some(&100));
+
+        app.activate_enter();
+        app.handle_numeric_char('7');
+        assert!(!app.handle_escape());
+        assert!(!app.is_editing_numeric());
+        assert_eq!(app.config.vals.get(&1), Some(&100));
+
+        app.move_down();
+        assert_eq!(app.item_cursor, 1);
+        assert!(app.handle_numeric_char('a'));
+        app.handle_numeric_char('f');
+        app.activate_enter();
+        assert_eq!(app.config.vals.get(&2), Some(&0xAF));
+
+        app.move_down();
+        assert_eq!(app.item_cursor, 2);
+        app.adjust_selected_item(1);
+        assert!(!app.begin_numeric_edit(2, None));
+        assert_eq!(app.config.vals.get(&3), None);
+    }
+
+    #[test]
+    fn scroll_wheel_decoupled_from_cursor_and_dropdown_scroll() {
+        let mut qs = Vec::new();
+        let opts: Vec<ifr::OneOfOption> = (0..12)
+            .map(|i| ifr::OneOfOption {
+                option_str_id: 3,
+                flags: 0,
+                value: i as u64,
+            })
+            .collect();
+        qs.push(ifr::Question {
+            prompt_id: 3,
+            help_id: 0,
+            question_id: 1,
+            var_store_id: 1,
+            var_offset: 0,
+            suppressed: false,
+            grayout: false,
+            kind: ifr::QuestionKind::OneOf {
+                size: ifr::ValueSize::U8,
+                options: opts,
+            },
+        });
+        for i in 2..=30 {
+            qs.push(ifr::Question {
+                prompt_id: 3,
+                help_id: 0,
+                question_id: i,
+                var_store_id: 1,
+                var_offset: i,
+                suppressed: false,
+                grayout: false,
+                kind: ifr::QuestionKind::CheckBox,
+            });
+        }
+        let boots: Vec<boot_types::BootEntry> = (0..25)
+            .map(|i| boot_types::BootEntry {
+                id: i as u16,
+                attributes: 1,
+                description: alloc::format!("Boot {}", i),
+                device_path: Vec::new(),
+                optional_data: Vec::new(),
+            })
+            .collect();
+
+        let mut app = make_test_app(qs, boots);
+        let mut canvas = canvas::Canvas::new(1280, 720, canvas::rgb(0, 0, 0));
+        app.render_to_canvas(&mut canvas);
+
+        app.mouse_x = 600;
+        app.mouse_y = 300;
+        app.on_mouse_scroll(-3);
+        assert_eq!(app.item_cursor, 0);
+        assert_eq!(app.item_scroll, 3);
+        app.render_to_canvas(&mut canvas);
+        assert_eq!(app.item_scroll, 3);
+
+        app.move_down();
+        assert_eq!(app.item_cursor, 1);
+        assert_eq!(app.item_scroll, 1);
+
+        app.item_cursor = 0;
+        app.open_dropdown_for_vis(0);
+        let dd_init = app.dropdown.as_ref().expect("dropdown open");
+        assert_eq!(dd_init.cursor, 10);
+        assert_eq!(dd_init.scroll, 3);
+        for _ in 0..10 {
+            app.move_up();
+        }
+        let dd_top = app.dropdown.as_ref().expect("dropdown open");
+        assert_eq!(dd_top.cursor, 0);
+        assert_eq!(dd_top.scroll, 0);
+        for _ in 0..9 {
+            app.move_down();
+        }
+        let dd = app.dropdown.as_ref().expect("dropdown open");
+        assert_eq!(dd.cursor, 9);
+        assert_eq!(dd.scroll, 2);
+        app.dropdown = None;
+
+        app.open_boot_manager();
+        app.render_to_canvas(&mut canvas);
+        app.on_mouse_scroll(-2);
+        assert_eq!(app.boot_cursor, 0);
+        assert_eq!(app.boot_scroll, 2);
+        app.render_to_canvas(&mut canvas);
+        assert_eq!(app.boot_scroll, 2);
+    }
+
+    #[test]
+    fn mouse_double_click_confirm_discard_exit() {
+        use ui_core::ConfigBackend;
+        let qs = vec![ifr::Question {
+            prompt_id: 3,
+            help_id: 0,
+            question_id: 1,
+            var_store_id: 1,
+            var_offset: 0,
+            suppressed: false,
+            grayout: false,
+            kind: ifr::QuestionKind::CheckBox,
+        }];
+        let mut app = make_test_app(qs, Vec::new());
+        app.adjust_selected_item(1);
+        assert_eq!(app.config.dirty_store_count(), 1);
+
+        app.view_mode = ui_core::ViewMode::FrontPage;
+        let mut canvas = canvas::Canvas::new(1280, 720, canvas::rgb(0, 0, 0));
+        app.render_to_canvas(&mut canvas);
+
+        let exit_x = 1230;
+        let exit_y = 688;
+        assert_eq!(app.on_mouse_down(exit_x, exit_y), ui_core::UiEvent::None);
+        assert!(app.confirm_discard_exit);
+        assert_eq!(app.on_mouse_down(exit_x, exit_y), ui_core::UiEvent::RequestExit);
+        assert_eq!(app.config.dirty_store_count(), 0);
+    }
+
+    #[test]
+    fn static_embedded_font_loads_cjk() {
+        static FONT_BYTES: &[u8] = include_bytes!("../dist/kurisu-font-subset.ttf");
+        let mut engine = ttf::FontEngine::from_static_ttf(FONT_BYTES).expect("load static font");
+        assert!(engine.is_loaded());
+        let g = engine.rasterize('中', 18).expect("rasterize CJK glyph");
+        assert!(g.width > 0 && g.height > 0);
+    }
 }
